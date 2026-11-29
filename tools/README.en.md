@@ -136,6 +136,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 
 | Directory | Tool | Description |
 |---|---|---|
+| [qjs](qjs/README.en.md) | qjs | Try expressions and functions interactively in Qt’s JavaScript engine. Load a QML file and change properties to see how its bindings respond. |
 | [qmlprop](qmlprop/README.en.md) | qmlprop | Inspect the properties, methods, enumerators, inheritance relationships, and other details of QML types. |
 | [qmlprofileranalyzer](qmlprofileranalyzer/USER_GUIDE.en.md) | qmlprofileranalyzer | A command-line tool for analyzing QML Profiler `.qtd` and `.qzt` traces. Inspect summaries, hotspots, and event hierarchies, compare two traces, and convert between the two formats. |
 
@@ -153,6 +154,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 |---|---|---|
 | [dateorder](dateorder/USER_GUIDE.en.md) | younger / older | Check whether files are ordered by modification time. |
 | [dtree](dtree/USER_GUIDE.en.md) | dtree | Display a directory structure as a tree with branch lines. |
+| [latest](latest/README.en.md) | latest | List regular files directly inside a directory by modification time. Print the newest file or select a range by rank. |
 | [now](now/USER_GUIDE.en.md) | now | Display the current date and time in various formats. |
 | [tl](tl/USER_GUIDE.en.md) | tl | Automatically detect Japanese or English and translate into the other language. |
 

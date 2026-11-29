@@ -14,9 +14,9 @@ generative AI.
 
 | Area | Contents | Start here |
 |---|---|---|
-| Tools | Executable tools and libraries for applications | [Tools by purpose](tools/README.en.md) |
+| Tools | Tools and libraries for applications. Try JavaScript for QML with [qjs](tools/qjs/README.en.md) or find recently modified files with [latest](tools/latest/README.en.md). | [Tools by purpose](tools/README.en.md) |
 | Workflows | Procedures, instructions, and templates to copy and apply | [Workflow catalogue](workflows/README.en.md) |
-| Docs | Learning and reference material, with reading routes to existing guides | [Documentation and reading order](docs/README.en.md) |
+| Docs | Guides and reference material. [QStringView and Related Views](docs/development/qstringview/README.en.md) includes Qt/C++ examples organized by chapter. | [Documentation and reading order](docs/README.en.md) |
 
 ## Featured: Interactive Qt/C++
 

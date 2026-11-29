@@ -1,0 +1,2 @@
+add_executable(example_03_encoding_basics main.cpp)
+target_link_libraries(example_03_encoding_basics PRIVATE Qt6::Core)

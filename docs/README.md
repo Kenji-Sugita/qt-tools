@@ -16,6 +16,8 @@
 
 ## 新しく収録した資料
 
+- [QStringView と関連ビュー（章別サンプル付き）](development/qstringview/README.md)
+
 - [AI時代、プログラマーの価値はどこへ移るか](perspectives/programmer-value/README.md)
 
 - [Qt Creator MCP Serverの導入・設定・操作](development/qtcreator-mcp/README.md)

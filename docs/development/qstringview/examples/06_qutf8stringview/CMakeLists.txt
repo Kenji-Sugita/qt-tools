@@ -1,0 +1,2 @@
+add_executable(example_06_qutf8stringview main.cpp)
+target_link_libraries(example_06_qutf8stringview PRIVATE Qt6::Core)

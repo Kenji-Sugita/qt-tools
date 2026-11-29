@@ -14,9 +14,9 @@ Python/Bash によるツールや、生成 AI を利用した Qt 開発を支援
 
 | 系統 | 内容 | 入口 |
 |---|---|---|
-| Tools | 実行するツール、アプリへ組み込むライブラリー | [用途別ツール一覧](tools/README.md) |
+| Tools | 実行するツール、アプリへ組み込むライブラリー。[qjs](tools/qjs/README.md) で QML 用の JavaScript を試す、[latest](tools/latest/README.md) で最近更新したファイルを探すなど | [用途別ツール一覧](tools/README.md) |
 | Workflows | コピー・適用して使う手順、指示、テンプレート | [ワークフロー一覧](workflows/README.md) |
-| Docs | 読んで学ぶ・判断する資料と、既存資料への読書案内 | [文書一覧と読む順番](docs/README.md) |
+| Docs | 読んで学ぶ・判断する資料と読書案内。[QStringView と関連ビュー](docs/development/qstringview/README.md) には章別の Qt/C++ サンプルを収録 | [文書一覧と読む順番](docs/README.md) |
 
 ## Featured: Interactive Qt/C++
 

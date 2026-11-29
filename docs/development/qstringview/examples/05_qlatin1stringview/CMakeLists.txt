@@ -1,0 +1,2 @@
+add_executable(example_05_qlatin1stringview main.cpp)
+target_link_libraries(example_05_qlatin1stringview PRIVATE Qt6::Core)

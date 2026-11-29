@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""List regular files by modification time, newest first by default (not recursively)."""
+
+import argparse
+import errno
+import io
+import os
+import re
+import stat
+import sys
+from contextlib import contextmanager
+from datetime import datetime
+
+
+# Match modern Python's default decimal conversion limit on older versions.
+MAX_RANK_DIGITS = 4300
+
+
+def parse_operands(first=None, directory=None):
+    target = "." if directory is None else directory
+    if first is None:
+        return target, 1, 1
+
+    ranks = re.fullmatch(r"(-?[0-9]+)(?:-([0-9]+))?", first)
+    if directory is None and first and not ranks:
+        return first, 1, 1
+
+    message = "use a positive count N or an inclusive range START-END"
+    if not ranks:
+        raise ValueError(message)
+    if any(len(part.lstrip("-")) > MAX_RANK_DIGITS for part in ranks.groups() if part):
+        raise ValueError(f"counts and ranks are limited to {MAX_RANK_DIGITS} digits")
+    try:
+        start, end = (1, int(ranks[1])) if ranks[2] is None else (int(ranks[1]), int(ranks[2]))
+    except ValueError:
+        raise ValueError(message) from None
+    if start < 1 or end < start:
+        raise ValueError(message)
+    return target, start, end
+
+
+def escape_terminal_path(path):
+    pieces = []
+    for char in path:
+        if char == "\\":
+            pieces.append("\\\\")
+        elif char.isprintable():
+            pieces.append(char)
+        else:
+            pieces.append(repr(char)[1:-1])
+    return "".join(pieces)
+
+
+def discard_pending_output(stream):
+    # Prevent Python from retrying a failed flush during interpreter shutdown.
+    with open(os.devnull, "wb") as sink:
+        os.dup2(sink.fileno(), stream.fileno())
+
+
+def diagnostic(message):
+    if sys.stderr is not None:
+        try:
+            print(message, file=sys.stderr, flush=True)
+        except OSError:
+            discard_pending_output(sys.stderr)
+
+
+@contextmanager
+def output_stream(stream=None):
+    stream = sys.stdout if stream is None else stream
+    if stream is None:
+        raise OSError(errno.EBADF, "standard output is closed")
+
+    # Under python -u, a raw write can accept only part of a record.
+    # BufferedWriter handles short writes. Keep each completed record prompt.
+    unbuffered = isinstance(stream.buffer, io.RawIOBase)
+    if unbuffered:
+        stream = open(stream.fileno(), "w", buffering=1, closefd=False,
+                      encoding=stream.encoding, errors=stream.errors)
+    try:
+        yield stream
+        stream.flush()
+    except OSError:
+        discard_pending_output(stream)
+        raise
+    finally:
+        if unbuffered:
+            stream.close()
+
+
+class LatestArgumentParser(argparse.ArgumentParser):
+    def print_help(self, file=None):
+        with output_stream(file) as output:
+            output.write(self.format_help())
+
+    def error(self, message):
+        diagnostic(f"{self.format_usage()}{self.prog}: error: {message}")
+        self.exit(2)
+
+
+def run():
+    parser = LatestArgumentParser(
+        description=__doc__,
+        allow_abbrev=False,
+        usage="%(prog)s [-a] [-l] [-r] [-0] [DIRECTORY]\n"
+              "       %(prog)s [-a] [-l] [-r] [-0] N|START-END [DIRECTORY]",
+        epilog="With DIRECTORY alone, show its newest file (or its oldest with -r). "
+               "Use ./2 for a directory named 2. Directories and symbolic links "
+               "are excluded from results. Equal times are sorted by name.",
+    )
+    parser.add_argument(
+        "first", nargs="?", metavar="N|START-END",
+        help="first N files or ranks START through END, starting at 1 (default: 1)",
+    )
+    parser.add_argument(
+        "directory", nargs="?", metavar="DIRECTORY",
+        help="directory to list (default: ., the current directory)",
+    )
+    parser.add_argument("-a", "--all", action="store_true", help="include hidden files")
+    parser.add_argument(
+        "-l", "--long", action="store_true",
+        help="prefix each path with its local modification time (YYYY-MM-DD HH:MM:SS) and a tab",
+    )
+    parser.add_argument("-r", "--reverse", action="store_true", help="rank files oldest first")
+    parser.add_argument(
+        "-0", "--null", action="store_true", help="write filesystem-encoded records terminated by NUL",
+    )
+    argv = sys.argv[1:]
+    # Keep operands after -- literal on Python versions whose intermixed
+    # parser can otherwise parse them a second time as options.
+    stop = argv.index("--") if "--" in argv else len(argv)
+    # Validate a whole group before argparse can act on -h. Python 3.7
+    # also needs the flags separated when long-option abbreviation is off.
+    short_flags = "ahlr0"
+    arguments = []
+    for arg in argv[:stop]:
+        if len(arg) > 2 and arg.startswith("-") and arg[1] in short_flags:
+            tokens = []
+            for flag in arg[1:]:
+                if flag not in short_flags:
+                    parser.error(f"unknown flag {flag!r} in {arg!r}")
+                tokens.append("-" + flag)
+        else:
+            tokens = [arg]
+        arguments.extend(tokens)
+        if "-h" in tokens or "--help" in tokens:
+            break
+    args = parser.parse_intermixed_args(arguments)
+    operands = [value for value in (args.first, args.directory) if value is not None]
+    operands.extend(argv[stop + 1:])
+    if len(operands) > 2:
+        parser.error("expected at most a count or range and a directory")
+    try:
+        directory, start, end = parse_operands(*operands)
+    except ValueError as error:
+        parser.error(str(error))
+
+    try:
+        files = []
+        with os.scandir(directory) as entries:
+            for entry in entries:
+                if not args.all and entry.name.startswith("."):
+                    continue
+                try:
+                    info = entry.stat(follow_symlinks=False)
+                except FileNotFoundError:
+                    # A file may disappear while the directory is being listed.
+                    continue
+                if stat.S_ISREG(info.st_mode):
+                    files.append((info.st_mtime_ns, entry.name))
+    except OSError as error:
+        diagnostic(f"latest: {error}")
+        return 1
+
+    if args.reverse:
+        files.sort()  # (mtime_ns, name), both ascending
+    else:
+        files.sort(key=lambda item: (-item[0], item[1]))
+    with output_stream() as output:
+        terminal = not args.null and output.isatty()
+        for mtime_ns, name in files[start - 1:end]:
+            path = os.path.join(directory, name)
+            record = escape_terminal_path(path) if terminal else path
+            if args.long:
+                modified = datetime.fromtimestamp(mtime_ns // 1_000_000_000)
+                record = f"{modified:%Y-%m-%d %H:%M:%S}\t{record}"
+            if args.null:
+                output.buffer.write(os.fsencode(record) + b"\0")
+                if output.line_buffering:
+                    output.flush()
+            else:
+                try:
+                    print(record, file=output)
+                except UnicodeEncodeError as error:
+                    output.flush()
+                    diagnostic(f"latest: cannot display {ascii(path)} using {error.encoding}")
+                    return 1
+    return 0
+
+
+def main():
+    try:
+        return run()
+    except OSError as error:
+        if isinstance(error, BrokenPipeError):
+            return 0
+        diagnostic(f"latest: {error}")
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

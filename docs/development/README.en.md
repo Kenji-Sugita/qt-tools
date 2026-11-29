@@ -4,6 +4,8 @@
 
 ## Published Materials
 
+- [QStringView and Related Views](qstringview/README.en.md) — A Japanese guide with Qt 6 examples on string and byte views, the lifetime of the underlying data, and the choice of API parameter types.
+
 - [Qt Creator MCP Server: Installation, Setup and Use](qtcreator-mcp/README.en.md)
 
 - [Non-Determinism in AI Code Generation](ai-codegen-reproducibility/README.en.md)

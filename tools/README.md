@@ -144,6 +144,7 @@ ObjectSelector と組み合わせるほか、
 
 | Directory | Tool | Description |
 |---|---|---|
+| [qjs](qjs/README.md) | qjs | Qt の JavaScript エンジンで式や関数を対話的に試します。QML ファイルを読み込み、プロパティーを変更してバインディングの動作も確認できます |
 | [qmlprop](qmlprop/README.md) | qmlprop | QML 型のプロパティー、メソッド、列挙子、継承関係などを調査します |
 | [qmlprofileranalyzer](qmlprofileranalyzer/USER_GUIDE.md) | qmlprofileranalyzer | QML Profiler の `.qtd` / `.qzt` トレースを解析するコマンドラインツールです。概要・ホットスポット・イベントの親子関係の確認、2 つのトレースの比較、形式の相互変換に対応します |
 
@@ -163,6 +164,7 @@ ObjectSelector と組み合わせるほか、
 |---|---|---|
 | [dateorder](dateorder/USER_GUIDE.md) | younger / older | ファイルが更新日時順に並んでいるかを判定します |
 | [dtree](dtree/USER_GUIDE.md) | dtree | ディレクトリー構造を枝線付きのツリーとして表示します |
+| [latest](latest/README.md) | latest | ディレクトリー直下の通常ファイルから、更新日時が最新の1件や、指定した順位範囲のパスを取り出します |
 | [now](now/USER_GUIDE.md) | now | 現在日時をさまざまな形式で表示します |
 | [tl](tl/USER_GUIDE.md) | tl | 日本語と英語を自動判定して相互翻訳します |
 

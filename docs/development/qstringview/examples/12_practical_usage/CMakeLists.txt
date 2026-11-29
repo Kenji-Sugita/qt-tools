@@ -1,0 +1,2 @@
+add_executable(example_12_practical_usage main.cpp)
+target_link_libraries(example_12_practical_usage PRIVATE Qt6::Core)
