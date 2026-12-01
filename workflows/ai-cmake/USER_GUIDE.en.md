@@ -11,13 +11,16 @@ genpdf:
 
 # CMake Instruction File User Guide for Generative AI
 
-This guide explains how to use `agents/AGENTS.md` and `agents/AGENTS.cmake.md` to
+This guide explains how to use the [project instructions](agents/AGENTS.en.md) and
+[shared CMake instructions](agents/AGENTS.cmake.en.md) to
 standardize how generative AI creates and modifies Qt 6 `CMakeLists.txt` files.
 
 Examples primarily use Codex, but the CMake policies in `AGENTS.cmake.md` also
 apply to other generative AI tools. When using another tool, have it read
 `AGENTS.cmake.md` and ask it to follow those instructions when creating or
 modifying `CMakeLists.txt`.
+
+See the [instruction file README](agents/README.en.md) for the 33 supported patterns and installation examples.
 
 ## 1. Purpose
 
@@ -190,22 +193,23 @@ your-project/
 
 ### 5.1 Copy AGENTS.md
 
-Copy this repository's `agents/AGENTS.md` to the working repository root.
+Copy the English project instructions to the working repository root as `AGENTS.md`.
+If that file already contains project rules, merge the relevant instructions into it.
 
 Example:
 
 ```text
-agents/AGENTS.md -> your-project/AGENTS.md
+agents/AGENTS.en.md -> your-project/AGENTS.md
 ```
 
 ### 5.2 Install AGENTS.cmake.md as ~/AGENTS.cmake.md
 
-Copy `agents/AGENTS.cmake.md` into your home directory.
+Copy the English CMake instructions into your home directory as `AGENTS.cmake.md`.
 
 Example:
 
 ```text
-agents/AGENTS.cmake.md -> ~/AGENTS.cmake.md
+agents/AGENTS.cmake.en.md -> ~/AGENTS.cmake.md
 ```
 
 ### 5.3 Check the Reference in AGENTS.md

@@ -116,21 +116,21 @@ You can combine it with ObjectSelector or use it independently by passing any
 
 | Directory | Tool | Description |
 |---|---|---|
-| [cling](cling/README.en.txt) | Qt Cling / qtcling | Run Qt/C++ interactively through Cling. |
-| [icpp](icpp/README.md) | icpp | A REPL wrapper for practical use of Cling and Qt Cling. |
+| [cling](cling/README.en.txt) | Qt Cling / qtcling | Run Qt/C++ interactively through Cling. [PDF guide](cling/USER_GUIDE.en.pdf) |
+| [icpp](icpp/README.md) | icpp | A REPL wrapper for practical use of Cling and Qt Cling. [PDF guide](icpp/USER_GUIDE.en.pdf) |
 
 ### Qt Object Inspection
 
 | Directory | Tool | Description |
 |---|---|---|
-| [objectselector](objectselector/USER_GUIDE.en.md) | ObjectSelector | Select `QObject` and `QWidget` instances on screen or from an object tree. |
-| [propertyeditor](propertyeditor/README.en.md) | PropertyEditor | View and edit `QObject` properties. |
+| [objectselector](objectselector/USER_GUIDE.en.md) | ObjectSelector | Select `QObject` and `QWidget` instances on screen or from an object tree. [PDF guide](objectselector/USER_GUIDE.en.pdf) |
+| [propertyeditor](propertyeditor/README.en.md) | PropertyEditor | View and edit `QObject` properties. [PDF guide](propertyeditor/USER_GUIDE.en.pdf) |
 
 ### Qt Widgets Layouts
 
 | Directory | Tool | Description |
 |---|---|---|
-| [anker-layout](anker-layout/README.en.md) | Anker Layout | A `QLayout` implementation providing Motif `XmForm`-style attachments for Qt Widgets. Position widgets relative to form edges, other widgets, or proportional positions. |
+| [anker-layout](anker-layout/README.en.md) | Anker Layout | A `QLayout` implementation providing Motif `XmForm`-style attachments for Qt Widgets. Position widgets relative to form edges, other widgets, or proportional positions. [PDF guide](anker-layout/USER_GUIDE.en.pdf) |
 
 ### QML Tools
 
@@ -138,7 +138,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 |---|---|---|
 | [qjs](qjs/README.en.md) | qjs | Try expressions and functions interactively in Qt’s JavaScript engine. Load a QML file and change properties to see how its bindings respond. |
 | [qmlprop](qmlprop/README.en.md) | qmlprop | Inspect the properties, methods, enumerators, inheritance relationships, and other details of QML types. |
-| [qmlprofileranalyzer](qmlprofileranalyzer/USER_GUIDE.en.md) | qmlprofileranalyzer | A command-line tool for analyzing QML Profiler `.qtd` and `.qzt` traces. Inspect summaries, hotspots, and event hierarchies, compare two traces, and convert between the two formats. |
+| [qmlprofileranalyzer](qmlprofileranalyzer/README.en.md) | qmlprofileranalyzer | A command-line tool for analyzing QML Profiler `.qtd` and `.qzt` traces. Inspect summaries, hotspots, and event hierarchies, compare two traces, and convert between the two formats. |
 
 ### Documents, Images and Diagrams
 
@@ -146,14 +146,14 @@ You can combine it with ObjectSelector or use it independently by passing any
 |---|---|---|
 | [markdown](markdown/USER_GUIDE.en.md) | genpdf | Generate PDF documents and slides from Markdown. |
 | [cutter](cutter/USER_GUIDE.en.md) | cutter | Crop images using numeric parameters, with support for making backgrounds transparent. |
-| [whiteboard](whiteboard/whiteboard-app/USER_GUIDE.en.md) | WhiteboardApp | A whiteboard for creating and editing explanatory diagrams, with support for multiple pages, PNG/SVG export, and MCP. |
+| [whiteboard](whiteboard/whiteboard-app/USER_GUIDE.en.md) | WhiteboardApp | A whiteboard for creating and editing explanatory diagrams, with support for multiple pages, PNG/SVG export, and MCP. [PDF guide](whiteboard/whiteboard-app/USER_GUIDE.en.pdf) |
 
 ### General-purpose Command-line Utilities
 
 | Directory | Tool | Description |
 |---|---|---|
-| [dateorder](dateorder/USER_GUIDE.en.md) | younger / older | Check whether files are ordered by modification time. |
-| [dtree](dtree/USER_GUIDE.en.md) | dtree | Display a directory structure as a tree with branch lines. |
+| [dateorder](dateorder/USER_GUIDE.en.md) | younger / older | Check whether files are ordered by modification time. [PDF guide](dateorder/USER_GUIDE.en.pdf) |
+| [dtree](dtree/USER_GUIDE.en.md) | dtree | Display a directory structure as a tree with branch lines. [PDF guide](dtree/USER_GUIDE.en.pdf) |
 | [latest](latest/README.en.md) | latest | List regular files directly inside a directory by modification time. Print the newest file or select a range by rank. |
 | [now](now/USER_GUIDE.en.md) | now | Display the current date and time in various formats. |
 | [tl](tl/USER_GUIDE.en.md) | tl | Automatically detect Japanese or English and translate into the other language. |
@@ -162,7 +162,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 
 | Directory | Tool | Description |
 |---|---|---|
-| [LaserPointer](LaserPointer/README.en.md) | LaserPointer | Highlight areas on screen with a laser spot, with dragging, cursor tracking, blinking, and trails. |
+| [LaserPointer](LaserPointer/README.en.md) | LaserPointer | Highlight areas on screen with a laser spot, with dragging, cursor tracking, blinking, and trails. [PDF guide](LaserPointer/USER_GUIDE.en.pdf) |
 | [seminartimer](seminartimer/USER_GUIDE.en.md) | SeminarTimer | A timer that displays the time remaining for seminars, exercises, breaks, and similar activities. |
 
 For creating explanatory diagrams and sharing them on screen, see WhiteboardApp under [Documents, Images and Diagrams](#documents-images-and-diagrams).
@@ -172,7 +172,7 @@ For creating explanatory diagrams and sharing them on screen, see WhiteboardApp 
 | Directory | Tool | Description |
 |---|---|---|
 | [qeyes](qeyes/README.en.md) | Qeyes | A desktop accessory that reimplements the classic Xeyes using Qt Widgets. |
-| [vu-stereo](vu-stereo/README.en.md) | VuStereo | Display macOS system audio playback levels on analog-style VU meters. |
+| [vu-stereo](vu-stereo/README.en.md) | VuStereo | Display macOS system audio playback levels on analog-style VU meters. [PDF guide](vu-stereo/USER_GUIDE.en.pdf) |
 
 
 ## MCP Learning and Specification-Based Examples

@@ -7,11 +7,17 @@
 
 ## 現在の状態
 
+- 2026-12-01 に GitHub 公開用の英語化対象179件をそろえた。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
+  - [NEXT.md 実践ガイドの英語原稿](workflows/work-templates/next_md_practice_guide.en.md)と[英語 PDF](workflows/work-templates/next_md_practice_guide.en.pdf)を追加した。英語 PDF は全体で74タイトル・77ファイル。Whiteboard とアプリ生成ワークフローが共有する3タイトルは両方の配布先に置いた。
+  - 英語の配布 ZIP は QStringView、仕様三点セット、一般業務向け AI 練習帳、VuStereo の4件。残りの資料には、テンプレート、セミナーの進行資料、ツールの操作例・早見表などがある。
+  - 対象179件の英語版がそろい、英語化に伴う文書・PDF・索引のリポジトリー内参照1,250件と、英語 ZIP 4件の CRC を確認した。
+
 - 2026-11-29: Sites 正本 `618894e` から選定した3件を取り込み、日英 README・各索引・`PUBLICATION_MAP.md` を更新した。
   - [qjs](tools/qjs/README.md) を QML Tools に追加。配布 ZIP、ソース、JavaScript と QML のサンプル各10本、利用ガイドと比較資料の英訳を収録した。展開時の補正はテスト説明書の相対リンク1か所。macOS ARM64・Qt 6.12.0 でビルドし、統合テスト1件が成功した。
   - [QStringView と関連ビュー](docs/development/qstringview/README.md) は日本語原稿・PDF・配布 ZIP・章別サンプルを収録し、日英 README から案内した。同じ環境で第2〜14章のサンプル13本すべてをビルド・実行した。
   - [latest](tools/latest/README.md) を汎用コマンドラインツールに追加。実行ファイルと日本語ガイドを正本からコピーし、英語ガイドを追加した。実行権限、更新日時の順序・順位範囲・NUL 区切りなど11ケースを確認した。
   - 上記3件の配布ファイルを正本と照合し、収録資料と索引にある相対リンク235件の参照先を確認した。
+  - コミット `f6eb2cd` に収録し、12月1日に GitHub の `main` と一致することを確認した。
 
 - 2026-11-24: Sites正本 `618894e`（4ツールの配布更新は `9365591`）を公開用へ同期した。着手前にGitHubの `8f2f471` までfast-forwardし、対外紹介の記録を保持した。
   - qtcling・icpp・ObjectSelector・PropertyEditorのQt 6.12.0対応を反映。起動スクリプト、関連テスト、日英利用ガイド、日本語PDF、配布ZIPを更新した。製品版番号は維持。
@@ -104,7 +110,7 @@
 
 ## 次にやること
 
-- 公開の依頼があれば、11月29日に追加した3件を GitHub へ push し、リモートの `main` と公開したコミットが一致することを確認する。
+- 公開の依頼があれば、英語版を収録したコミットを GitHub へ push し、リモートの `main` と一致することを確認する。トップ README から英語版一覧と実践ガイドの英語 PDF を開いて確認する。
 
 - ROOT Forumの承認後、利用者の依頼に応じてログイン・返信可否を確認し、juangburgos向け下書きを公開返信用に短縮する。実際の投稿は対象と文面に対する利用者の指示に従う。
 - アプリ生成ワークフローと `work-templates` のREADME紹介、Anker Layoutの公開はGitHubへ反映済み。今回の公開依頼に追加作業はない。
@@ -112,7 +118,7 @@
 
 ## 未完了
 
-- 11月29日の3件はローカルで取り込み・検証済み。GitHub への反映は公開指示待ち。
+- 12月1日にそろえた英語版はローカルでの検証まで完了。GitHub への反映は公開指示待ち。
 - ROOT Forumへの紹介は承認待ちで未投稿。メール2通も宛先未確認のため未送信。YouTubeへの今回の紹介は完了。
 - 構成変更の実装・検証は完了。GitHubへの反映結果は今回のコミットとリモートの `main` で確認する。未解決リンクなど既存の課題は `backlog.md` を参照する。
 
@@ -124,7 +130,7 @@
 ## 注意
 
 - README 更新時と翻訳文書の継続方針は `DECISIONS.md` を参照する。
-- 翻訳対象は README.en.md の直接のリンク先、追加依頼の `USER_GUIDE.md` 8件、および `work-templates` の英語版テンプレート4件。各ガイド内で参照する補助文書や版別の `USER_GUIDE-<version>.md` までは再帰的に翻訳していない。
+- 翻訳は英語 README の直接のリンク先、利用ガイド8件、work-templates のテンプレート4件から始めた。12月1日に追加した補助文書・PDF・配布資料の範囲は[日英の資料一覧](verification/english-publications/README.md)で確認できる。
 - `tools/whiteboard/app-generation-workflow/USER_GUIDE.en.md` は同じ場所の日本語原文（0.1.0）に対応する。別ディレクトリーの `workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.en.md`（0.2.3）とは版が異なる。
 - `work-templates` の軽量な構成と英語版の配置・コピー時の命名方針は `DECISIONS.md` を参照する。日英 README のコピー例では、`WORK_TEMPLATES_DIR` を実際の `work-templates` ディレクトリーのパスへ置き換える。
 

@@ -219,7 +219,7 @@ icpp[qtcling]> .inspect
 
 ## 4.9 GUI Lesson Previews
 
-`lessons/icpp-gui` provides practice material for first-time Qt GUI users in icpp. While `verification/` is for automated checks, `lessons/icpp-gui/` is for learning through hands-on use. Change into each lesson directory and follow its README in icpp.
+`lessons/icpp-gui` provides practice material for first-time Qt GUI users in icpp. While `verification/` is for automated checks, `lessons/icpp-gui/` is for learning through hands-on use. Start with the [English lesson index](lessons/icpp-gui/README.en.md), then change into a lesson directory and follow its English README in icpp.
 
 You begin by displaying a small QWidget, then gradually progress through separating headers and implementations, signals/slots, `Q_OBJECT`, Designer UI, resources, translations, and the inspector.
 
@@ -563,8 +563,6 @@ icpp[qtcling]> second->raise();
 icpp[qtcling]> .clean
 icpp[qtcling]> .generated
 ```
-
-<div class="page-break"></div>
 
 **Expected Result**
 

@@ -92,7 +92,7 @@ To grant permission:
 
 Audio monitoring may not become active until the application is restarted after permission is granted.
 
-See `SIGNING.md` for code signing and distribution notes.
+See [the code signing guide](SIGNING.en.md) for code signing and distribution notes.
 
 # 6. Audio Input Method
 
@@ -271,7 +271,7 @@ The window position is also saved, so the next launch restores its last location
 
 Audio samples received from ScreenCaptureKit are used only to calculate the left and right channel levels in dBFS and are not retained afterward.
 
-See `PRIVACY.md` for details.
+See [the privacy policy](PRIVACY.en.md) for details.
 
 # 14. Signing and Distribution
 
@@ -279,7 +279,7 @@ macOS Screen Recording permission is tied to the application's bundle identifier
 
 For this reason, even development builds of `VuStereo` are signed with a stable local code signing certificate.
 
-See `SIGNING.md` for specific procedures involving signing, `macdeployqt`, `.zip`, and `.dmg`.
+See [the code signing guide](SIGNING.en.md) for specific procedures involving signing, `macdeployqt`, `.zip`, and `.dmg`.
 
 Key points:
 
@@ -304,7 +304,7 @@ Check that:
 
 Screen Recording permission depends on the bundle identifier and code signature, not just the application name.
 
-If permission stops working after a rebuild, follow `SIGNING.md` to check the signing state.
+If permission stops working after a rebuild, follow [the code signing guide](SIGNING.en.md) to check the signing state.
 
 ## 15.3 The Application Cannot Be Opened
 

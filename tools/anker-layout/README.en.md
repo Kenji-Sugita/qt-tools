@@ -72,14 +72,15 @@ Code for interactive use with Qt Cling / icpp is included in `iccp/`. See the [i
 
 ## Guides and Distribution
 
-- [User Guide in English](USER_GUIDE.en.md)
+- [User Guide in English](USER_GUIDE.en.md) · [Illustrated PDF in English](USER_GUIDE.en.pdf)
 - [Original User Guide in Japanese](USER_GUIDE.md)
 - [Illustrated User Guide in Japanese (PDF)](USER_GUIDE.pdf)
+- [Mermaid edition in English](USER_GUIDE_MERMAID.en.md) / [PDF](USER_GUIDE_MERMAID.en.pdf)
 - [Mermaid edition in Japanese (Markdown)](USER_GUIDE_MERMAID.md) / [PDF](USER_GUIDE_MERMAID.pdf)
 - [Original distribution ZIP](anker-layout.zip)
 
 The standard Markdown guide uses genpdf's `!dot` syntax. See the PDFs for the rendered diagrams.
 
-This directory contains the source, examples, tests, and guides extracted from the Sites distribution ZIP. The ZIP and PDFs are preserved unchanged from that distribution. The public READMEs, English translations, and instructions in `iccp/` have been added or adapted for this repository.
+This directory contains the source, examples, tests, and guides extracted from the Sites distribution ZIP. The original ZIP and Japanese PDFs are preserved from that distribution. The public READMEs, English translations, and instructions in `iccp/` have been added or adapted for this repository.
 
 Avoid circular attachments. Set initial geometry for `attachSelf()` before calling `addWidget()`. Depending on the offset sign, `attachOppositeForm()` can position a widget outside the form; see the guide for details.

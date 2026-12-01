@@ -95,8 +95,8 @@ between requirements, specifications, and implementation.
 ### Getting Started
 
 Read the [User Guide](app-generation-workflow/app-generation-workflow/USER_GUIDE.en.md).
-Copy the repository's inner `app-generation-workflow/app-generation-workflow/`
-directory to `app-generation-workflow/` in your working location. Prepare a `.txt`
+[Prepare an English working copy](app-generation-workflow/app-generation-workflow/README.en.md#prepare-an-english-working-copy)
+to install the procedures and templates under the names used by the workflow. Prepare a `.txt`
 file containing your requirements (`requirement.txt` in this example), then
 start with an instruction to AI such as:
 

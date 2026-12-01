@@ -26,6 +26,8 @@ genpdf:
 
 # WhiteboardApp User Guide
 
+Quick reference: [WhiteboardApp controls (PNG)](whiteboard-cheatsheet.en.png) · [SVG](whiteboard-cheatsheet.en.svg).
+
 ## Overview
 
 WhiteboardApp is a Qt Widgets application for explanatory diagrams, technical
@@ -188,7 +190,7 @@ The following 16 tools are exposed:
 `overwrite: true`. Each batch is one Undo operation. Diagram application is
 automatically approved in all modes. Other changes and image-file saves display
 a confirmation dialog; rejecting it leaves the document unchanged. See
-`docs/mcp_diagram_capabilities.md` for supported diagrams.
+the [MCP diagram guide](../docs/mcp_diagram_capabilities.en.md) for supported diagrams.
 
 When asking Codex to draw in WhiteboardApp, explicitly request WhiteboardApp's
 MCP tools rather than HTML or `visualize`. Example:
@@ -836,3 +838,17 @@ termination or crash may lose changes made since the last successful save.
 
 Some application instructions say Ctrl. Tool selection, copying, pasting,
 grouping, and similar operations also support Command.
+
+## Specifications and Implementation
+
+The [pre-specification notes](source_memo.en.md) record the application's requirements.
+The [use-case](specs/01_usecase_spec.en.md), [UI](specs/02_ui_spec.en.md), and
+[business-layer](specs/03_business_spec.en.md) specifications describe how those
+requirements translate into behavior. The [implementation design](implementation_design.en.md),
+[implementation constraints](implementation_constraints.en.md), and
+[implementation prompt](prompts/implementation_prompt.en.md) accompany the source.
+
+The bundled [Qt development slides](../docs/qt_ai_workflow_slides.en.pdf),
+[Qt testing slides](../docs/qt_ai_test_workflow_slides.en.pdf), and
+[Copilot completion guide](../docs/copilot_completion_guide.en.pdf) explain the
+development and testing workflow.

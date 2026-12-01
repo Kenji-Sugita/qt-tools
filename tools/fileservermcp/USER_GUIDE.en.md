@@ -1,8 +1,19 @@
+---
+genpdf:
+  format: book
+  title: fileservermcp User Guide
+  subtitle: File downloads with the SSE MCP server
+  author: SRA, Inc.
+  version: 0.1.0
+  date: 2026-05-18
+  page_numbers: true
+---
+
 # fileservermcp User Guide
 
 [日本語](USER_GUIDE.md) / [Project](README.en.md)
 
-English guidance corresponding to the Japanese guide revised on November 13, 2026. The commands, JSON examples and section order follow the original. No English PDF is generated.
+English guidance corresponding to the Japanese guide revised on November 13, 2026. The commands, JSON examples and section order follow the original.
 
 # Overview
 

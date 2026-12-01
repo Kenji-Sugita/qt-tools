@@ -1,0 +1,52 @@
+# requirement.txt
+
+This file is the recommended template for organizing your requirements before drafting the pre-specification notes.
+You can provide requirements in any format, but filling out these sections can help reduce open issues.
+
+## Purpose of the App
+
+
+## Intended Users
+
+
+## App Type
+
+
+## What You Want to Do
+
+
+## Information to Enter
+
+
+## Information to Display or Output
+
+
+## Main Operations
+
+
+## Operations by State and Conflicts Between Operations
+
+Fill out this section if the app involves complex interactions, editing tools, manipulation of shapes or objects, gameplay, dragging, shortcuts, or state transitions.
+Example states include creating, selected, editing, extending, closed, and open.
+If this section does not apply, enter “None”.
+
+
+## Differences Across Operating Systems and Input Devices
+
+Fill out this section if behavior may vary by operating system or input device, such as for shortcuts, modifier keys, right-clicking, touch, or pen input.
+If this section does not apply, enter “None”.
+
+
+## Rules to Follow
+
+
+## Errors, Exceptions, and Boundary Values
+
+
+## Representative Examples and Expected Results
+
+
+## Features Outside the Scope
+
+
+## Open Issues

@@ -478,7 +478,7 @@ a revisit trace. Investigate causes afterward with `hotspots` and `ranges` on ea
 
 Reference:
 
-- `docs/TRACE_COMPARISON_GUIDE.md`
+- [TRACE_COMPARISON_GUIDE.en.md](docs/TRACE_COMPARISON_GUIDE.en.md)
 
 Approach:
 
@@ -595,8 +595,8 @@ Notes:
 
 The distribution includes a report analyzing sample traces:
 
-- `samples/SAMPLES_TRACE_REPORT.md`
-- `samples/SAMPLES_TRACE_REPORT.pdf`
+- [SAMPLES_TRACE_REPORT.en.md](samples/SAMPLES_TRACE_REPORT.en.md)
+- [SAMPLES_TRACE_REPORT.en.pdf](samples/SAMPLES_TRACE_REPORT.en.pdf)
 
 It provides analysis examples for:
 
@@ -618,9 +618,9 @@ When you have a `.qzt` file and its corresponding source code:
 
 Related documents:
 
-- `docs/SAMEGAME_QZT_PROCEDURE.md`
-- `docs/QZT_EVALUATION_WORK_INSTRUCTIONS.md`
-- `docs/QZT_EVALUATION_AGENT_INSTRUCTIONS.md`
+- [SAMEGAME_QZT_PROCEDURE.en.md](docs/SAMEGAME_QZT_PROCEDURE.en.md)
+- [QZT_EVALUATION_WORK_INSTRUCTIONS.en.md](docs/QZT_EVALUATION_WORK_INSTRUCTIONS.en.md)
+- [QZT_EVALUATION_AGENT_INSTRUCTIONS.en.md](docs/QZT_EVALUATION_AGENT_INSTRUCTIONS.en.md)
 
 # 14. Usage Notes
 
@@ -653,3 +653,11 @@ For details, see:
 
 - `docs/STATUS.md`
 - `docs/ROADMAP.md`
+
+## Supplementary instructions
+
+- [Trace formats](docs/FORMAT.en.md)
+- [MCP usage notes](docs/mcp_qmlprofileranalyzer_capabilities.en.md)
+- [QZT evaluation request template](docs/QZT_EVALUATION_REQUEST_TEMPLATE.en.md)
+- [QML demo procedure](docs/DEMO_PROCEDURE.en.md)
+- [Executable demo procedure](docs/EXECUTABLE_DEMO_PROCEDURE.en.md)

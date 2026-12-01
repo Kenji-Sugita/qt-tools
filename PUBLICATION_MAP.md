@@ -52,11 +52,20 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 - Whiteboardの現行ソースZIPは `tools/whiteboard/whiteboard-app/` に対応する。アプリ生成ワークフローの内側の配布本体は `workflows/app-generation-workflow/app-generation-workflow/` に対応する。 / These nested distribution roots remain unchanged.
 - 新規の横断文書は `docs/` のカテゴリーへ資料単位で配置し、各資料のREADMEへ正本の場所を記録する。 / Add new cross-project documents as self-contained resources under the appropriate docs category and record their canonical source in their README.
 - 日本語・英語・PDF・付属物は資料ごとにまとめる。 / Keep languages, PDFs, and supporting files together.
+- 公開する日本語版の正本は `~/Sites`。GitHub 用の英訳、英語 PDF、英語の付属資料はこのリポジトリーで管理し、日本語版の改訂時に照合する。英語 README から対応する英語資料にリンクする。
+- Maintain the Japanese distribution in `~/Sites`. Maintain English text, PDFs and supporting materials here, review them when the Japanese edition changes, and link to them from the English README.
+- [日英の公開資料対応表 / Japanese and English publication inventory](verification/english-publications/README.md) は、同じ内容の PDF を1件と数える。VuStereo の日本語 PDF は配布 ZIP 内にある。 / Duplicate copies of the same PDF count once. The Japanese VuStereo PDF is inside its release archive.
+- 英語 Markdown の PDF を再生成するには / To rebuild an English PDF with public GitHub links: `python3 verification/english-publications/render_pdf.py path/to/guide.en.md` (requires `genpdf` on PATH). The two single-page concept sheets in `workflows/app-generation-workflow/docs/` use their respective `generate_*.py --english` commands. Qeyes stage PDFs combine the documents in the order listed in [the assembly instructions](tools/qeyes/docs/pdf/AGENTS.md).
 - 同じ本文を複数箇所にコピーせず、索引から参照する。 / Link from indexes instead of duplicating documents.
 - 古いGitHub URLやcheckout直下のパスは変更される。過去版はGit履歴で参照できる。 / Old GitHub URLs and checkout-relative paths change; Git history preserves earlier layouts.
 - 過去のPDF・ZIP内のパスは配布時点の記録として残す。 / Paths inside existing PDFs and ZIPs describe their original distribution.
 
 ## GitHub公開用の文書補正 / GitHub-only Documentation Corrections
+
+- icpp 技術記事の英語 HTML には公開元の記事で使った11点の画面図を `tools/icpp/article-images/` に同梱した。図の制作元は `~/src/tools/icpp/article-images/icpp/`。仕組み・操作の比較図と生成ファイルの例は英語の表とテキストで掲載した。
+- The English icpp article includes 11 illustrations from the original article. The component diagram, workflow comparison and generated-files example are available as English tables and text.
+- QML Profiler の英語の SameGame 資料は、ローカルにインストールした例へのリンクを Qt 6.10.2 の公開ソースへのリンクにした。アプリ生成の事例集で参照する未収録デモは、制作時の参照ファイル名として記載した。
+- The English SameGame materials link to the Qt 6.10.2 example sources. The application workflow case studies identify unpublished demo files by their historical paths.
 
 - qjs の配布 ZIP を展開した際に、`tools/qjs/tests/README.md` から同梱のテストスクリプトを参照するリンクを相対パスにした。 / The extracted qjs test README uses a relative link to the included test script.
 

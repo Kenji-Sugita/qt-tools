@@ -16,7 +16,7 @@ Browse by topic, then follow links to project guides. Documents have one home; i
 
 ## Featured Publications
 
-- [QStringView and Related Views (Japanese guide with Qt/C++ examples)](development/qstringview/README.en.md)
+- [QStringView and Related Views (guide with Qt/C++ examples)](development/qstringview/README.en.md)
 
 - [Where Programmer Value Moves in the AI Era](perspectives/programmer-value/README.en.md)
 

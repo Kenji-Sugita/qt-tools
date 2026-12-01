@@ -652,8 +652,8 @@ For `/work/specs/guide.md`, these refer to:
 
 # Included Samples
 
-- `examples/book.md`: Document sample
-- `examples/slides.md`: Slide sample
+- [Book example](examples/book.en.md)
+- [Slide example](examples/slides.en.md)
 
 # Notes
 
@@ -661,3 +661,9 @@ For `/work/specs/guide.md`, these refer to:
 - Documents using `!footer{...}` require `pypdf`.
 - `!incremental-list` may shift positions depending on the layout.
 - Missing startup dependencies are identified in error messages.
+
+## Editor snippets
+
+- [Editor snippet installation and triggers](SNIPPETS.en.md)
+- [Using YASnippet with Emacs](EMACS_YASNIPPET_GUIDE.en.md)
+- [Using neosnippet with Vim](VIM_NEOSNIPPET_GUIDE.en.md)

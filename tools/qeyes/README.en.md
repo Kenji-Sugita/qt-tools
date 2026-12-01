@@ -43,7 +43,11 @@ $ ./build/qeyes
 ## Related Documents
 
 - [English User Guide](USER_GUIDE.en.md)
-- Documentation index: `docs/README.md`
+- [Documentation index](docs/README.en.md) · [PDF](docs/pdf/README.en.pdf)
+- [Reading order and project stages](docs/READING_ORDER.en.md)
+- [Applying AI tools across the development process](docs/consulting/README.en.md)
+- [Prompts used for the Qeyes workflow](CODEX_PROMPT_FLOW.en.md)
+- [Project implementation rules](docs/foundation/qeyes/AGENTS.en.md)
 - User Guide 1.0: `docs/guides/USER_GUIDE-1.0.md`
 - User Guide 1.1: `docs/guides/USER_GUIDE-1.1.md`
 - User Guide 1.2: `docs/guides/USER_GUIDE-1.2.md`

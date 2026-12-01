@@ -9,6 +9,6 @@
 ## Existing Resources
 
 - [Work context templates](../../workflows/work-templates/README.en.md)
-- [Teacher–Worker coordination (Japanese)](../../workflows/app-generation-workflow/docs/teacher_worker_coordination.md)
+- [Teacher–Worker coordination](../../workflows/app-generation-workflow/docs/teacher_worker_coordination.en.md)
 
 This is a reading index. The linked documents remain with their projects. New material will be added here after publication review.

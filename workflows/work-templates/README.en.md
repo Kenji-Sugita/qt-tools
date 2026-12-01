@@ -6,7 +6,7 @@ and design decisions to keep `NEXT.md` manageable and prevent important decision
 from being lost. The aim is to restore work context from the repository even
 when the host, development environment, or AI session changes.
 
-For day-to-day recording, resuming work, and handoffs, see the [NEXT.md practical guide (PDF, Version 0.1, Japanese)](next_md_practice_guide.pdf).
+For day-to-day recording, resuming work, and handoffs, see the [NEXT.md practical guide](next_md_practice_guide.en.md) or [download the English PDF (Version 0.1)](next_md_practice_guide.en.pdf).
 
 ## Background
 
@@ -45,11 +45,11 @@ English templates live alongside the unchanged Japanese templates in this direct
 Copy them to the standard filenames shown above so existing references continue to work.
 The rest of this README uses those installed filenames.
 
-The [NEXT.md improvement history (Japanese)](NEXT_HISTORY.md) records how the
+The [NEXT.md improvement history](NEXT_HISTORY.en.md) records how the
 template evolved. It is reference material and is not copied into new projects.
 The authoritative file is `/Users/sugita/Sites/work-templates/NEXT_HISTORY.md`;
-the file in this directory is a copy. Update the authoritative file first, then
-synchronize this copy. `/Users/sugita/prj/ai/next.md-seminar/NEXT_HISTORY.md` is
+the Japanese file in this directory is a copy. Update the authoritative file first,
+then synchronize the Japanese copy and its English translation. `/Users/sugita/prj/ai/next.md-seminar/NEXT_HISTORY.md` is
 another copy for seminar materials. Commit identifiers and Git commands in the
 history refer to the repository containing the authoritative source.
 

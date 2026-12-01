@@ -1,0 +1,404 @@
+# App Generation Workflow Seminar Presenter Notes
+
+Purpose:
+
+- Display these notes on the computer beside you during the seminar and refer to them as you speak.
+- Reuse this template across projects. Replace the items in square brackets before the session.
+- Prioritize keeping the demo moving over reading the script word for word.
+- If an AI response or build is taking too long, switch to the recovery checkpoint instead of continuing to troubleshoot.
+
+Session details:
+
+- Project: [Project name]
+- Date and time: [Session date and time]
+- Demo topic: [Demo topic]
+- Working directory: [Working directory]
+- Configure command: [Configure command]
+- Build command: [Build command]
+- Run command: [Run command]
+- How to display the progress slides: [Switch views on the same PC / Keep the slides visible on a separate screen]
+
+Agenda:
+
+- Pre-demo walkthrough: 8 minutes
+- Demo: 30 minutes
+- Post-demo walkthrough: 7 minutes
+- Q&A: 15 minutes
+
+Time management:
+
+- Start the demo within 8 minutes of the session start.
+- Finish building and running the app within 38 minutes of the session start.
+- Start Q&A 45 minutes into the session.
+- If any demo step runs 2 minutes behind schedule, switch to the next recovery checkpoint.
+
+Slides:
+
+- `seminars/app-generation-workflow/seminar_slides.en.pdf`
+- PDF page 1 is the cover.
+- The main slides begin on PDF page 2.
+
+## 1. Pre-Demo Walkthrough — 8 Minutes
+
+Slides: PDF pages 2-6
+
+First, let's go over today's agenda.
+We'll spend 8 minutes on the introduction, 30 minutes on the demo, 7 minutes on the follow-up, and the final 15 minutes on Q&A.
+During the demo, we'll trace how decisions recorded in the requirements show up when the app runs.
+
+Today I'll walk through the app generation workflow by taking a set of requirements
+and turning it into a working app.
+
+How quickly AI generates code is only part of what we'll look at today.
+Pay attention to which documents capture the decisions in the requirements and in what order we give those documents to the AI.
+
+When you generate code directly from requirements, the AI fills in whatever the requirements leave unspecified.
+That includes acceptable input ranges, how errors are displayed, how state is managed, and which features are out of scope.
+Those decisions may differ from what you intended.
+
+If you fix only the code that diverges from your intent, the underlying decision never makes it into the documents.
+The same problem comes back the next time you generate the code.
+
+So we take the requirements through several stages before implementation.
+
+First, we review the requirements definition.
+Next, we create the pre-specification notes.
+From those notes, we create the three-document set: the use-case specification, the UI specification, and the business-layer specification.
+We use the reviewed three-document set to create an implementation prompt, then generate the code,
+build it, and run the app.
+
+The three-document set describes the same app from different perspectives.
+
+The use-case specification covers what users want to accomplish and what they do.
+The UI specification covers screens, inputs, what the app displays, and UI states.
+The business-layer specification covers processing rules such as calculations, constraints, and input validation.
+
+Separating these concerns makes it easier to spot when business rules get buried in UI discussions
+or when implementation convenience changes how users interact with the app.
+
+Today's demo takes us from requirements through building and running the app.
+After the demo, I'll explain where testing, implementation review, and design documentation fit into the workflow.
+
+## 2. Demo — 30 Minutes
+
+Slides: PDF pages 7-14
+
+### 2.1 Start the Demo — 1 Minute
+
+Slide: PDF page 7
+
+Now we're going to build [Demo topic].
+
+Pay attention to how one business rule from the requirements carries through to the specifications,
+the code, and the app's behavior, regardless of how much code is generated.
+
+Switch from the slides to the demo PC here.
+
+From here on, show the relevant slide for no more than 10 seconds at the start of each step. Point out where you are
+and what needs to happen before you move on, then return to the demo screen. Include this time in each step's time allotment.
+If it takes more than 10 seconds in rehearsal, keep the progress slides visible on a separate screen.
+
+### 2.2 Present the Requirements — 1 Minute
+
+Slide: PDF page 8
+
+Show PDF page 8, point out that this is step 1 of the demo, then switch to the requirements file.
+
+File to open: [Requirements file]
+
+We've already gone over the requirements with the person responsible for the project.
+Let's briefly review the purpose, users, inputs, what the app displays, key user actions, business rules, what's out of scope, and open issues.
+
+Skip the full read-through.
+Point out one business rule to follow throughout the demo.
+
+### 2.3 Requirements Definition Review — 3 Minutes
+
+Slide: PDF page 9
+
+Show PDF page 9, point out that this is step 2 of the demo, then switch to the AI interface.
+
+We'll ask the AI to review the requirements definition.
+
+We'll have it flag gaps, contradictions, places where it would have to make assumptions, and open issues.
+The AI's suggestions are proposals for review.
+A person reviews them and incorporates only the approved changes into the requirements.
+
+If the AI hasn't finished producing its review within 2 minutes, switch to `01_reviewed_requirement/`.
+
+### 2.4 Pre-Specification Notes — 4 Minutes
+
+Slide: PDF page 10
+
+Show PDF page 10, point out that this is step 3 of the demo, then switch to the AI interface.
+
+We'll create the pre-specification notes from the finalized requirements.
+
+The pre-specification notes collect the material we'll need to write the formal specifications.
+They organize the app's purpose and users, inputs and what the app displays, user actions, business rules, what's out of scope, and open issues.
+
+Here we'll check just three things: the business rule we're following in the demo, what's out of scope, and the open issues.
+
+Next, we'll ask the AI to check for discrepancies with the requirements, omissions, and internal contradictions.
+A person reviews the findings and applies only the approved corrections.
+In the demo, we'll focus on the business rule we're following and any major issues that block work on the three-document set.
+
+If generation or AI review hasn't finished within 3 minutes, switch to `02_source_memo/`.
+
+### 2.5 Three-Document Set — 5 Minutes
+
+Slide: PDF page 11
+
+Show PDF page 11, point out that this is step 4 of the demo, then switch to the AI interface.
+
+We'll create the three-document set from the pre-specification notes.
+
+We'll skip the full read-through of all three documents.
+
+In the use-case specification, we'll check the key user actions and their outcomes.
+In the UI specification, we'll check input states and how errors are displayed.
+In the business-layer specification, we'll check the business rule we're following and its boundary values.
+
+We'll check that the three documents agree.
+We'll ask the AI to look for contradictions within and across the three documents and for anything missing from the pre-specification notes.
+A person reviews the findings. If anything conflicts, we return to the pre-specification notes before proceeding to implementation.
+In the demo, we'll check only the business rule we're following and any major contradictions.
+
+If generation or AI review hasn't finished within 4 minutes,
+switch to `03_three_key_documents/`.
+
+### 2.6 Implementation Prompt — 3 Minutes
+
+Slide: PDF page 12
+
+Show PDF page 12, point out that this is step 5 of the demo, then switch to the AI interface.
+
+We'll create the implementation prompt from the reviewed three-document set.
+
+The specifications define what the implementation must satisfy.
+The implementation prompt tells the AI which documents to consult, which working directory to use,
+and which constraints to follow during implementation.
+
+We'll check the working directory, reference documents, what to implement, what's out of scope, and the build requirements.
+
+If generation hasn't finished within 2 minutes, switch to `04_implementation_prompt/`.
+
+### 2.7 Code Generation — 6 Minutes
+
+Slide: PDF page 13
+
+Show PDF page 13, point out that this is step 6 of the demo, then switch to the AI interface.
+
+We'll generate the code using the implementation prompt.
+
+While we wait, we'll look at the generated directory structure.
+We'll check whether the UI and business logic are separate and whether the AI has added any external dependencies
+that the requirements don't call for.
+
+If code generation hasn't finished within 5 minutes, switch to `05_generated_source/`.
+
+### 2.8 Build and Run — 7 Minutes
+
+Slide: PDF page 14
+
+Show PDF page 14, point out that this is the final demo step and explain what counts as completion,
+then switch to the terminal.
+
+Configure command: [Configure command]
+Build command: [Build command]
+Run command: [Run command]
+
+First, we'll configure the project and build it.
+
+If we hit a build error, we'll fix it only if it's a simple mistake we can diagnose within 1 minute.
+If the cause needs investigation, we'll switch to `06_built_application/`.
+
+Once the app is running, we'll check three things.
+
+- Valid input or a normal user action
+- Invalid input or an exceptional condition
+- Input or a user action that exercises the business rule we've been following
+
+Getting the app to run is only part of what we're demonstrating.
+The decision recorded in the requirements carried through the specifications and code and showed up in the app's behavior.
+
+At 38 minutes from the start of the session, end the demo and return to the slides, even if the demo is still in progress.
+
+## 3. Post-Demo Walkthrough — 7 Minutes
+
+Slides: PDF pages 15-21
+
+### 3.1 Review the Demo Results — 1 Minute
+
+Slide: PDF page 15
+
+Let's recap what each step of the demo accomplished in the workflow.
+
+Confirming the requirements reduces how much the AI has to infer.
+Reviewing the requirements definition puts decisions about gaps, contradictions, and open issues back in human hands.
+The pre-specification notes provide the basis for those decisions.
+The three-document set separates user needs and actions, the UI, and business rules.
+The implementation prompt carries the reviewed specifications into implementation.
+Code generation produces deliverables within the agreed constraints.
+Building and running the app lets us check whether the generated result is acceptable.
+
+Now let's look at the later steps we didn't cover in the demo.
+
+### 3.2 After a Successful Build — 1 Minute
+
+Slide: PDF page 16
+
+The app is running, and there are still steps left in the workflow.
+
+Next, we use the three-document set, the implementation prompt, and the implementation code to create
+ automated tests and a manual checklist.
+Use the reviewed specifications as well as the code to establish the expected results.
+
+We then check the implementation against the specifications.
+If we find a major discrepancy, we return to the specifications before creating the implementation design contract or the application design document.
+
+### 3.3 Correcting a Mismatch With Intent — 1 Minute
+
+Slide: PDF page 17
+
+When the result differs from what we intended, the fix can go beyond the code.
+
+First, check whether the requirements themselves match what we intended.
+If the requirements are wrong, start by fixing them.
+If the requirements are correct, make corrections in this order: pre-specification notes, three-document set,
+implementation prompt, and code.
+
+That carries the decision forward to the next round of generation.
+
+### 3.4 Adapt the Workflow to the Project — 1 Minute
+
+Slide: PDF page 18
+
+The amount of documentation can vary by project.
+
+For small projects, keep the documents short.
+For large projects, split the pre-specification notes into smaller parts and break generation into smaller units.
+For existing code, start by reverse-generating the three-document set.
+For a library with no UI, use header definitions or VDM-SL alongside the workflow.
+
+### 3.5 Adopt Parts of the Workflow in an Existing Process — 1 Minute
+
+Slide: PDF page 19
+
+You can adopt the workflow in stages.
+
+If the requirements have many gaps, start with a requirements definition review.
+If UI details and business rules are mixed together, use the three-document set.
+If fixes are being made only in the code, add the workflow for correcting mismatches with intent.
+
+Pick one problem you're facing now and apply the part of the workflow that addresses it.
+
+### 3.6 Roles for Ongoing Use — 1 Minute
+
+Slide: PDF page 20
+
+We've seen how to use the app generation workflow.
+When you use it repeatedly, separate the role that builds the workflow from the role that uses it.
+
+The team or agent that builds the workflow maintains the steps, boundaries, and evaluation criteria that can be reused across tasks.
+The team or agent that uses it focuses on the requirements, specifications, and code for each project.
+Using the same context carries over assumptions made during generation and prevents independent evaluation of the deliverables.
+
+We call the role that builds the workflow the Teacher and the role that uses it the Worker.
+A person collects and evaluates individual issues and passes along to the Teacher only those that require a shared fix.
+Today we covered the app generation workflow that the Worker uses.
+
+### 3.7 Summary — 1 Minute
+
+Slide: PDF page 21
+
+Let's recap.
+
+Work through decisions in stages before generating code from the requirements.
+Use the pre-specification notes and the three-document set to reduce how much the AI has to infer.
+After a successful build, test and review the implementation.
+When the result differs from what you intended, go back to where the decision was made and fix it there first.
+
+Start by trying the workflow on one small feature in your project before rolling it out more broadly.
+
+## 4. Q&A — 15 Minutes
+
+Slide: PDF page 22
+
+Let's open it up for questions.
+
+Feel free to ask about anything we covered today.
+You can also ask which small feature to start with in your own project, where the workflow fits into your current process,
+or how much to delegate to the AI.
+
+### Anticipated Questions
+
+Q. Do I need pre-specification notes and a three-document set even for a small app?
+
+A. Keep the documentation lightweight. For a small app, keep each document short. Still,
+keep requirements, what's out of scope, key user actions, business rules, and verification methods distinct as you work through the steps.
+
+Q. Do we still need a human review after the AI review?
+
+A. Yes. AI can list gaps, contradictions, assumptions, and formatting issues, but a person must determine
+what's correct for the business and which specifications to adopt. A person reviews the AI's findings and
+incorporates only the approved changes into the documents.
+
+Q. Where do I start if I want to apply this to existing code?
+
+A. Reverse-generate the three-document set from the existing code and its runtime behavior. Have the AI review it first,
+then have a person review and confirm it as a record of the observed behavior. Use that record to write pre-specification notes
+for reviewing the reverse-generated specifications, and have the AI and then a person review those notes as well.
+Once a person decides which specifications to adopt, recreate the formal three-document set.
+
+Q. Why don't you write the tests at the same time you generate the code?
+
+A. If you write the tests alongside the implementation, you may copy the generated code's behavior into the tests
+and treat it as the expected result. After generating the code, compare the three-document set, the implementation prompt,
+and the implementation code to create the tests and manual checklist.
+
+Q. Can I use this for a library with no UI?
+
+A. Yes. You can apply the same principles and supplement the three-document set. Use header definitions
+for the public API. For important calculations and state transitions, use VDM-SL along with tools such as preconditions,
+postconditions, and invariants.
+
+Q. Do I need to replace my existing development process?
+
+A. You can keep your existing process and add individual steps wherever decisions are being missed.
+Examples include requirements definition review, the three-document set, and implementation review.
+
+Q. What happens if code generation doesn't finish during the demo?
+
+A. Save the completed state of each step in advance as a recovery checkpoint. If a step runs 2 minutes behind schedule,
+switch to the next checkpoint. During the demo, prioritize showing the flow from requirements to runtime behavior
+over troubleshooting the delay.
+
+Q. How do I assess the impact of adopting the workflow?
+
+A. Track generation speed, rework at the specification stage, major discrepancies, corrections caused by assumptions,
+recurring issues, and the time it takes to resume work. Compare similar tasks before and after adoption.
+
+Q. Do the Teacher and Worker need different types of AI?
+
+A. Both roles can use the same type of AI. The Teacher needs an independent context for building and maintaining
+ the workflow. Keep the roles' reference documents and working contexts separate instead of switching roles
+within the Worker's context.
+
+Q. Where do I go back to if the requirements change midway through?
+
+A. Update the source of truth with the revised requirements, then check the impact on the pre-specification notes,
+the three-document set, the implementation prompt, and the code, in that order. Fixing only the code means the next generation will revert
+to the old requirements, so propagate the change from its source through the downstream artifacts.
+
+Q. How do I check the quality of the generated code?
+
+A. A successful build and run are only part of acceptance. Use the three-document set, the implementation prompt,
+and the implementation code to create automated tests and a manual checklist, then check the implementation against the specifications.
+If you find a major discrepancy, go back to the upstream documents before proceeding to design documentation.
+
+Q. Which steps can I delegate to the AI?
+
+A. You can delegate generation, format checks, and identifying gaps and contradictions to the AI. People decide what's correct for the business,
+which specifications to adopt, what's out of scope, and whether to accept the deliverables. Require a person to approve the AI's output
+before passing it to the next step.

@@ -41,7 +41,7 @@ On macOS, QtCore, QtGui, QtWidgets, and event callbacks have been verified in te
 
 On Linux, `--show-config`, `--check`, and Qt application initialization have been verified in terminal-based `qtcling`.
 
-On native Windows 11 ARM64, REPL editing, history, Qt events, widgets, signals/slots, and Qt message output have been verified. See [`docs/windows-native-arm64.md`](docs/windows-native-arm64.md) for details.
+On native Windows 11 ARM64, REPL editing, history, Qt events, widgets, signals/slots, and Qt message output have been verified. See [the Windows ARM64 build notes](docs/windows-native-arm64.en.md) for details.
 
 `qtcling-gui`, `qtcling-project`, `qtcling.toml`, and the Qt Creator plugin concept are outside the user-facing scope of 1.2.0.
 
@@ -492,7 +492,7 @@ If only the Qt callback DLL changed, rerun just `cmake --build` and `Copy-Item` 
 - Access violation immediately after the logo: Apply the `getline()` fix in `patch/libedit-windows-arm64.patch`, then relink libedit and Cling.
 - Qt widgets appear but do not respond: Apply the latest `0002-llvm-lineeditor-periodic-callback.patch`, including the Windows LineEditor callback, and rebuild.
 
-See [`docs/windows-native-arm64.md`](docs/windows-native-arm64.md) for build configuration, pinned revisions, portable libedit fixes, the Windows-specific Qt callback DLL, and troubleshooting.
+See [the Windows ARM64 build notes](docs/windows-native-arm64.en.md) for build configuration, pinned revisions, portable libedit fixes, the Windows-specific Qt callback DLL, and troubleshooting.
 
 ## Distribution Contents
 

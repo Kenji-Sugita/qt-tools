@@ -6,11 +6,11 @@ Short prompts for review, output, comparison and scope. Instructions are disting
 
 ## Materials
 
-- [prompt_tips.md (Japanese)](prompt_tips.md)
-- [prompt_tips.pdf (Japanese)](prompt_tips.pdf)
+- [prompt_tips.en.md](prompt_tips.en.md)
+- [prompt_tips.en.pdf](prompt_tips.en.pdf)
 
 ## Canonical Source and Verification
 
 `~/Sites/technical-document/prompt_tips/`
 
-The Japanese originals and existing PDFs/ZIPs are unchanged copies of the Sites revision saved in ee33ffd on November 13, 2026. PDF generation and page inspection were completed in Sites; this publication checks identical copies and does not regenerate PDFs. The source materials are Japanese; this English README provides navigation and scope, not a full translation of the documents.
+The Japanese editions come from the Sites revision saved in `ee33ffd` on November 13, 2026. The English editions are maintained here for public distribution.

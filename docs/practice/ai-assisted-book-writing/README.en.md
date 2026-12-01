@@ -8,7 +8,7 @@ A practical guide to working with AI while the author decides the message, accep
 
 ## Documents
 
-- [Writing a Book with AI (Japanese)](ai-assisted-book-writing.md)
+- [Writing a Book with AI](ai-assisted-book-writing.en.md)
 
 ## Related Resources
 
@@ -18,4 +18,4 @@ A practical guide to working with AI while the author decides the message, accep
 
 `~/Sites/technical-document/ai-assisted-book-writing/`
 
-The article is unchanged from the canonical Sites source. These READMEs are public navigation additions.
+The Japanese article comes from Sites. The English translation is maintained here for public distribution.

@@ -87,7 +87,8 @@ is not saved, and the pointer starts at the center of the screen.
 ## Related Documents
 
 - [User Guide](USER_GUIDE.en.md): Settings, all shortcuts, and troubleshooting
+- [User Guide PDF (English)](USER_GUIDE.en.pdf)
 - [User Guide PDF (Japanese)](USER_GUIDE.pdf)
-- [Cheat Sheet PNG (Japanese)](laserpointer-cheatsheet.png) / [SVG](laserpointer-cheatsheet.svg)
+- [Cheat Sheet PNG](laserpointer-cheatsheet.en.png) / [SVG](laserpointer-cheatsheet.en.svg)
 
-![LaserPointer controls cheat sheet (Japanese)](laserpointer-cheatsheet.png)
+![LaserPointer controls cheat sheet](laserpointer-cheatsheet.en.png)

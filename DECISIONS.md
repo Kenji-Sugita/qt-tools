@@ -106,6 +106,11 @@
 - ObjectSelectorは同じアプリ内の選択用ライブラリー。PropertyEditorには選択コンポーネントが含まれ、単独のObjectSelectorの導入は必須ではない。
 - qtclingのWindows 11 ARM64対応を、補助ツール一式のWindows検証や過去のMinGW環境の問題解決と同一視しない。古い公開投稿から現在の利用意向や需要規模を断定しない。
 
+### 15. 公開資料の英語版の管理
+
+- 日本語の配布正本は `~/Sites` で管理する。外部の読者向けの英語本文、PDF、テンプレートなどの付属資料と英語版の配布 ZIP は、このリポジトリーで日本語版に対応づけて管理する。
+- 日本語版を改訂して取り込む際は、対応する英語本文・配布物と英語 README のリンクを一緒に確認する。資料ごとの日英対応は[英語版一覧](verification/english-publications/README.md)、正本の場所と公開用の補正は [PUBLICATION_MAP.md](PUBLICATION_MAP.md) に記録する。
+
 ## 不採用
 
 - `work-templates` を `ja/`、`en/` に分割する案は採用しない。利用者が重視する軽量でシンプルな構成を保つため、英語版を同じディレクトリーへ配置する。

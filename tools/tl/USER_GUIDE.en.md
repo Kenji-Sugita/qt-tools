@@ -19,7 +19,7 @@ Before use, ensure that:
 - You have a service account JSON key.
 - `GOOGLE_APPLICATION_CREDENTIALS` is set.
 
-See GOOGLE_FREE_SETUP.md for Google Cloud setup.
+See the [Google Cloud setup guide](GOOGLE_FREE_SETUP.en.md).
 
 Example environment variable:
 
@@ -177,5 +177,5 @@ They do not test live communication with Google Cloud.
 
 ## Related Documents
 
-- Specification: SPEC.md
-- Google Cloud setup: GOOGLE_FREE_SETUP.md
+- [Specification](SPEC.en.md)
+- [Google Cloud setup](GOOGLE_FREE_SETUP.en.md)

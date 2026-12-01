@@ -234,4 +234,15 @@ edit buffer, regardless of the current `.b` mode.
 Use `.a <code>` / `.append <code>` for one-shot execution that should also be
 appended to the edit buffer.
 
-See `USER_GUIDE.pdf` for the full guide.
+See the full English user guide in [Markdown](USER_GUIDE.en.md) or [PDF](USER_GUIDE.en.pdf).
+
+## Guides and lessons
+
+- [Qt Creator and icpp](QTCREATOR_GUIDE.en.md) · [PDF](QTCREATOR_GUIDE.en.pdf)
+- [Qt Creator MCP Server and icpp](QTCREATOR_MCP_ICPP_GUIDE.en.md) · [PDF](QTCREATOR_MCP_ICPP_GUIDE.en.pdf)
+- [VS Code, Copilot and icpp](VSCODE_COPILOT_GUIDE.en.md) · [PDF](VSCODE_COPILOT_GUIDE.en.pdf)
+- [Introducing icpp and qtcling (slides)](icpp-qtcling-overview-slides.en.md) · [PDF](icpp-qtcling-overview-slides.en.pdf)
+- [Hands-on Qt GUI lessons](lessons/icpp-gui/README.en.md)
+- [Lessons on Qt-generated files](lessons/qt-generated/README.en.md)
+- [MCP server capabilities](docs/mcp_icpp_capabilities.en.md)
+- [Technical article on interactive Qt/C++ development](icpp-qtcling-technical-article.en.md) · [HTML](icpp-qtcling-technical-article.en.html)

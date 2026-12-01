@@ -10,7 +10,8 @@ Top-level Files
 ---------------
 
 USER_GUIDE.md   User guide for qtcling 1.2.0.
-USER_GUIDE.pdf  PDF version of the user guide (Japanese).
+USER_GUIDE.en.pdf  English user guide (PDF).
+USER_GUIDE.pdf  Japanese user guide (PDF).
 build.sh        Fetches Cling/LLVM, applies patches, configures, and builds on macOS/Linux.
 install.sh      Installs macOS/Linux build results and the qtcling launcher.
 install-win.ps1 Installs the Windows 11 ARM64 version in the user's local application data.
@@ -49,3 +50,11 @@ Notes
 Building may create large local directories such as `build/`, `cling/`, and
 `llvm-project/`. They are omitted from the list above when absent. Do not delete
 them without checking whether they are needed.
+
+Additional guides
+-----------------
+
+Windows 11 ARM64 native build: docs/windows-native-arm64.en.md
+Qt Widgets tutorial notes: docs/tutorial/README.en.md
+Patch selection and order: patch/README.en.md
+Interactive qtcling patches: patch/qtcling-interactive/README.en.md

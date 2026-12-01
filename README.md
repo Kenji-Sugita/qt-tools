@@ -42,7 +42,7 @@ AIとの作業を始めるための [生成AIに伝わりやすいMarkdownの書
 各ツールに密接なガイドとサンプルは、そのプロジェクト内に置いています。
 横断的な読書案内は [docs/](docs/README.md)、Sites正本と公開先・旧配置の対応は [PUBLICATION_MAP.md](PUBLICATION_MAP.md) を参照してください。
 
-日英文書は同じ場所の `.md` と `.en.md`（ClingのREADMEは `.txt`）を使用します。
+日英文書は同じ場所の `.md` と `.en.md`（ClingのREADMEは `.txt`）を使用します。英語の PDF は `.en.pdf` の名前で掲載します。資料ごとのリンクは[英語版一覧](verification/english-publications/README.md)にあります。
 ルートの `NEXT.md`、`DECISIONS.md`、`backlog.md` はmaintainerの実運用用記録です。再利用用テンプレートは [work-templates](workflows/work-templates/README.md) にあります。
 
 

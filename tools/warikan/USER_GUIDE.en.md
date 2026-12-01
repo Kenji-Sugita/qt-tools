@@ -1,3 +1,13 @@
+---
+genpdf:
+  format: book
+  title: warikan User Guide
+  subtitle: Bill splitting and collection tracking
+  version: 1.0.1
+  date: 2026-11-08
+  page_numbers: true
+---
+
 # warikan User Guide
 
 [日本語](USER_GUIDE.md) / [Project](README.en.md)
@@ -15,13 +25,13 @@ Documentation/distribution version 1.0.1 aligns the distribution with the guide;
 - `src/index.html`: application entry point, opened in a browser.
 - `src/style.css`: presentation styles.
 - `src/app.js`: calculation, collection tracking and screen interactions.
-- `docs/01_usecase_spec.md`: use-case definitions/specification.
-- `docs/02_ui_spec.md`: UI specification.
-- `docs/03_business_spec.md`: business-layer specification.
-- `codex_prompt_without_zip.md`: implementation instructions for applying the three specifications in Codex.
+- [01_usecase_spec.en.md](docs/01_usecase_spec.en.md): use-case definitions/specification.
+- [02_ui_spec.en.md](docs/02_ui_spec.en.md): UI specification.
+- [03_business_spec.en.md](docs/03_business_spec.en.md): business-layer specification.
+- [codex_prompt_without_zip.en.md](codex_prompt_without_zip.en.md): implementation instructions for applying the three specifications in Codex.
 - `USER_GUIDE.md` and `USER_GUIDE.pdf`: Japanese user guide.
 - `USER_GUIDE.en.md`: this English guide, added for the public repository.
-- `warikan.txt`: original explanatory memo.
+- [warikan.en.txt](warikan.en.txt): original explanatory memo.
 - `warikan.png`: reference screen image.
 
 ## Prerequisites
@@ -30,9 +40,9 @@ A web browser is sufficient to run the app. No server, database or external libr
 
 ## Verification Flow
 
-1. Extract `warikan-release-20261108.zip` and open its `warikan/` directory, or use this checkout.
+1. Use the `tools/warikan/` directory of this checkout for the English documents. The original source distribution, `warikan-release-20261108.zip`, contains the app and Japanese materials under `warikan/`.
 2. Read the user guide.
-3. Read `docs/01_usecase_spec.md`, `docs/02_ui_spec.md` and `docs/03_business_spec.md`.
+3. Read [01_usecase_spec.en.md](docs/01_usecase_spec.en.md), [02_ui_spec.en.md](docs/02_ui_spec.en.md) and [03_business_spec.en.md](docs/03_business_spec.en.md).
 4. Open `src/index.html` in a browser.
 5. Check the representative calculation below.
 6. Press `集金管理へ進む` (proceed to collection management) and check collection-state changes.
@@ -105,6 +115,6 @@ For logic checks, `src/app.js` exports `calculateWarikan`, `createCollectionMemb
 
 ## Regeneration from the Three Specifications
 
-`warikan.txt` records an individual historical trial. Its duration and evaluation are not guarantees for current environments or regenerated results.
+[warikan.en.txt](warikan.en.txt) records an individual historical trial. Its duration and evaluation are not guarantees for current environments or regenerated results.
 
-To regenerate or update the app, provide `codex_prompt_without_zip.md` to Codex. Those instructions limit implementation to `src/`, prohibit changes to the three specifications under `docs/`, and prohibit creation of a distribution ZIP.
+To regenerate or update the app, provide [codex_prompt_without_zip.en.md](codex_prompt_without_zip.en.md) to Codex. Those instructions limit implementation to `src/`, prohibit changes to the three specifications under `docs/`, and prohibit creation of a distribution ZIP.

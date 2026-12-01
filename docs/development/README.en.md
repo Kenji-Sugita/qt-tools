@@ -4,7 +4,7 @@
 
 ## Published Materials
 
-- [QStringView and Related Views](qstringview/README.en.md) — A Japanese guide with Qt 6 examples on string and byte views, the lifetime of the underlying data, and the choice of API parameter types.
+- [QStringView and Related Views](qstringview/README.en.md) — A guide with Qt 6 examples on string and byte views, the lifetime of the underlying data, and the choice of API parameter types.
 
 - [Qt Creator MCP Server: Installation, Setup and Use](qtcreator-mcp/README.en.md)
 
@@ -16,7 +16,7 @@
 
 ## Existing Resources
 
-- [Review and rework (Japanese)](../../workflows/app-generation-workflow/app-generation-workflow/review_and_rework.md)
-- [Source notes and three specifications (Japanese)](../../workflows/app-generation-workflow/app-generation-workflow/three_key_documents_workflow.md)
+- [Review and rework](../../workflows/app-generation-workflow/app-generation-workflow/review_and_rework.en.md)
+- [Source notes and three specifications](../../workflows/app-generation-workflow/app-generation-workflow/three_key_documents_workflow.en.md)
 
 This is a reading index. The linked documents remain with their projects. New material will be added here after publication review.

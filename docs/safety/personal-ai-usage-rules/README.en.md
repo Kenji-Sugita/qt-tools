@@ -6,7 +6,7 @@ Ten rules covering scope, permissions, Git, diffs, network destinations, and ext
 
 ## Documents
 
-- [codex_safe_usage_rules.md (Japanese)](codex_safe_usage_rules.md)
+- [codex_safe_usage_rules.en.md](codex_safe_usage_rules.en.md)
 
 ## Related Resources
 
@@ -16,5 +16,5 @@ Ten rules covering scope, permissions, Git, diffs, network destinations, and ext
 
 `~/Sites/technical-document/codex/`
 
-The Japanese sources revised on November 13, 2026, and their existing distribution PDFs are unchanged from Sites. These READMEs are public navigation additions.
+The Japanese editions come from the Sites revision of November 13, 2026. The English editions are maintained here for public distribution.
 See the documents for the verification date and scope of product-specific information.

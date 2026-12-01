@@ -3,6 +3,8 @@
 A reimplementation of a lightweight property editor for Cling, using `QObject`,
 `QMetaObject`, and `QMetaProperty` without depending on Qt Designer internals.
 
+Read the user guide in [English Markdown](USER_GUIDE.en.md) or [PDF](USER_GUIDE.en.pdf).
+
 ## Reimplementation Approach
 
 In the previous version, change notifications were unreliable: properties such

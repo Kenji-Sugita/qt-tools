@@ -8,10 +8,10 @@ Read the main slides and use the companion for explanations by slide number. The
 
 ## Documents
 
-- [Main Slides: 29 Pages (Japanese)](seminar_slides.pdf)
-- [Slide Companion (Japanese)](seminar_slides_guide.md)
-- [Slide Companion: 14 Pages (Japanese)](seminar_slides_guide.pdf)
-- [Supplement: Concurrent NEXT.md Updates, 18 Pages (Japanese)](next-md-concurrency-slides.pdf)
+- Main slides — [Markdown](seminar_slides.en.md) · [PDF](seminar_slides.en.pdf)
+- [Slide Companion](seminar_slides_guide.en.md)
+- [Slide companion (PDF)](seminar_slides_guide.en.pdf)
+- Supplement on concurrent NEXT.md updates — [Markdown](next-md-concurrency-slides.en.md) · [PDF](next-md-concurrency-slides.en.pdf)
 
 ## Related Resources
 
@@ -21,4 +21,4 @@ Read the main slides and use the companion for explanations by slide number. The
 
 `~/Sites/technical-document/tech-seminar/next-md/`
 
-In the public copies, internal-host links point to the GitHub templates and the included supplement. One displayed URL in the main PDF and link destinations in both PDFs have changed; rendering of all other pages is preserved. The Sites originals are unchanged.
+The Japanese public copies adapt the original internal links for GitHub. The English decks and companion are translated for this repository and link to the public templates and supplement.

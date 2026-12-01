@@ -6,8 +6,8 @@ Practical notes on instructions, reviews, UI work, documentation, debugging, and
 
 ## Documents
 
-- [ai-usage-tips.md (Japanese)](ai-usage-tips.md)
-- [ai-usage-tips.pdf (Japanese)](ai-usage-tips.pdf)
+- [ai-usage-tips.en.md](ai-usage-tips.en.md)
+- [ai-usage-tips.en.pdf](ai-usage-tips.en.pdf)
 
 ## Related Resources
 
@@ -17,5 +17,5 @@ Practical notes on instructions, reviews, UI work, documentation, debugging, and
 
 `~/Sites/technical-document/ai-usage-tips/`
 
-The Japanese sources revised on November 13, 2026, and their existing distribution PDFs are unchanged from Sites. These READMEs are public navigation additions.
+The Japanese editions come from the Sites revision of November 13, 2026. The English editions are maintained here for public distribution.
 See the documents for the verification date and scope of product-specific information.

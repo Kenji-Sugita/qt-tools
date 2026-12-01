@@ -42,7 +42,7 @@ New documents: [Three-Specification Guides](docs/development/three-key-documents
 Keep project-specific guides and examples with their tools or workflows.
 Use [docs/](docs/README.en.md) for reading routes and [PUBLICATION_MAP.md](PUBLICATION_MAP.md) for Sites sources, published destinations, and previous locations.
 
-Japanese and English documents share directories, using `.md` and `.en.md` (`.txt` for Cling's README).
+Japanese and English documents share directories, using `.md` and `.en.md` (`.txt` for Cling's README). English PDFs use the suffix `.en.pdf`. Find individual guides, slides and templates in the [English editions index](verification/english-publications/README.md).
 The root `NEXT.md`, `DECISIONS.md`, and `backlog.md` are maintainer working records. Reusable templates are under [work-templates](workflows/work-templates/README.en.md).
 
 

@@ -8,7 +8,7 @@
 
 ## Existing Resources
 
-- [Coordinator concept (Japanese)](../../workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.md)
-- [Loop engineering concept (Japanese)](../../workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.md)
+- [Coordinator concept](../../workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.en.md)
+- [Loop engineering concept](../../workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.en.md)
 
 This is a reading index. The linked documents remain with their projects. New material will be added here after publication review.

@@ -11,6 +11,6 @@
 
 ## Existing Resources
 
-- [AI instruction examples (Japanese)](../../workflows/app-generation-workflow/docs/prompt_examples.md)
+- [AI instruction examples](../../workflows/app-generation-workflow/docs/prompt_examples.en.md)
 
 This index links to documents in this category and related project resources. Each document has one home and can be linked from multiple reading paths.

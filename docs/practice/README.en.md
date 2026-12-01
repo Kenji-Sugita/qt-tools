@@ -12,7 +12,7 @@
 
 ## Existing Resources
 
-- [Markdown editing with Vim (Japanese)](../../tools/markdown/VIM_NEOSNIPPET_GUIDE.md)
-- [Markdown editing with Emacs (Japanese)](../../tools/markdown/EMACS_YASNIPPET_GUIDE.md)
+- [Markdown editing with Vim](../../tools/markdown/VIM_NEOSNIPPET_GUIDE.en.md)
+- [Markdown editing with Emacs](../../tools/markdown/EMACS_YASNIPPET_GUIDE.en.md)
 
 This is a reading index. The linked documents remain with their projects. New material will be added here after publication review.

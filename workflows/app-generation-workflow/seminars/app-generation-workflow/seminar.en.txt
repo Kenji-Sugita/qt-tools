@@ -1,0 +1,40 @@
+--------------------------------------------------------------------------------
+
+Dear colleagues,
+
+Invitation to the App Generation Workflow Seminar
+
+When you give requirements directly to generative AI to generate code, the AI may make assumptions about ambiguous details, creating inconsistencies among the requirements, specifications, and implementation.
+
+This seminar introduces an app generation workflow that turns requirements into pre-specification notes, a use-case specification, a UI specification, a business-layer specification, and an implementation prompt. The workflow then takes you through generating, building, and running a Qt app.
+
+In a 30-minute demo, we’ll use a small example related to [Project name] to show how to go from requirements to a working app. We’ll also explain where testing, reviewing the implementation, feeding findings back into the specifications, and documenting the design fit into the workflow after code generation.
+
+■ Seminar Details
+
+Date and time: [Seminar date and time]
+Format: [Venue or online meeting]
+Audience: [Intended audience]
+Presenter: Kenji Sugita
+
+■ Agenda
+
+1. Overview of the app generation workflow
+   - Why the workflow avoids generating code directly from requirements
+   - The roles of the pre-specification notes and the three-document set
+
+2. Demo from requirements through build and execution
+   - Requirements definition review
+   - Pre-specification notes
+   - Use-case specification, UI specification, and business-layer specification
+   - Implementation prompt
+   - Generating, building, and running the code
+
+3. Steps after code generation and other ways to apply the workflow
+   - Testing, reviewing the implementation, and incorporating findings into the specifications
+   - Applying the workflow to large apps, existing code, and libraries without a UI
+   - Using parts of the workflow in an existing process
+
+4. Q&A
+
+Please join us to explore how you could apply this workflow to the projects you work on.

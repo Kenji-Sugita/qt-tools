@@ -41,8 +41,10 @@ specification set from those notes, then choose an implementation approach and
 create the application. To reduce unresolved questions, start by organizing the
 request with the recommended `templates/requirement.txt` template.
 
-This guide is the user entry point. `three_key_documents_workflow.md` is the
-authoritative procedure; consult it when detailed decisions are unclear.
+Start by [preparing an English working copy](README.en.md#prepare-an-english-working-copy).
+This installs English procedures and templates under the standard names used
+throughout this guide. Consult the [authoritative procedure](three_key_documents_workflow.en.md)
+when detailed decisions are unclear.
 
 Refer only to the workflow copied into the user's workspace, not copies in other
 locations. Treat that copy as a template and do not put application-specific content into it.
@@ -51,7 +53,7 @@ locations. Treat that copy as a template and do not put application-specific con
 
 Read this guide, followed by the authoritative procedure:
 
-- `three_key_documents_workflow.md`
+- [Procedure for the three-document set](three_key_documents_workflow.en.md)
 
 To give an AI the working context, use an instruction like:
 
@@ -139,7 +141,7 @@ Each relevant section starts with its **Output**.
 
 ## Deciding When to Start a Stage or Return for Rework
 
-Stage conditions are defined in `review_and_rework.md` in this directory.
+Stage conditions are defined in the [review and rework procedure](review_and_rework.en.md).
 Check G01–G14, covering requirements through operation, as well as the
 conditions for reverse generation and splitting notes. Before AI checks and
 any required human decisions, identify the authoritative sources, target scope

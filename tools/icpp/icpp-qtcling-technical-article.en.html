@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Qt/C++ development with icpp and qtcling</title>
+<style>
+body { max-width: 58rem; margin: 2rem auto; padding: 0 1.25rem; font: 1rem/1.55 system-ui, sans-serif; color: #202124; }
+h1, h2, h3 { line-height: 1.2; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1.5rem 0; }
+figcaption { margin: .6rem 0; }
+table { width: 100%; border-collapse: collapse; margin: .7rem 0; }
+th, td { border: 1px solid #acb7c1; padding: .55rem; text-align: left; vertical-align: top; }
+th { background: #eef3f8; }
+pre { overflow: auto; padding: .8rem; background: #f2f4f6; }
+</style>
+</head>
+<body>
+<main>
+<h1 id="icpp_qtcling">
+Using icpp + qtcling for Interactive Qt/C++ Development
+</h1>
+
+<p style="text-align: right;">(Published June 10, 2026)</p>
+
+<div><img src="https://www.sra.co.jp/Portals/0/images/qt/column/pexels-mikhail-nilov-7988747.png" alt="" /></div>
+
+<!--
+Figure preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-qtcling-overview.png
+Content: An architecture diagram showing icpp launching qtcling as a child process and supporting editing, rerunning, generation, and inspection.
+Use a simple architecture diagram with arrows rather than a screenshot.
+Keep the alt text on the img element below as is.
+-->
+<figure aria-label="Interactive Qt/C++ components">
+<figcaption>icpp runs qtcling as a child process for interactive Qt/C++ development.</figcaption>
+<table>
+<thead><tr><th>icpp</th><th>qtcling</th><th>Qt</th></tr></thead>
+<tbody><tr><td>REPL input, editing, history, help and multiple files</td><td>Cling and Qt evaluate C++ while processing Qt events</td><td>Qt Core, Qt GUI, Qt Widgets and development tools</td></tr></tbody>
+</table>
+<table>
+<thead><tr><th>Edit and rerun</th><th>Generate</th><th>Check</th><th>Inspect</th></tr></thead>
+<tbody><tr><td><code>.e</code> / <code>.r</code></td><td><code>.gen</code></td><td><code>.p</code> / <code>.ptype</code></td><td><code>.widgets</code> / <code>.inspect</code></td></tr></tbody>
+</table>
+</figure>
+<p class="alignCenter"><small>icpp + qtcling architecture</small></p>
+
+<p>
+icpp and qtcling are interactive tools that SRA developed to streamline Qt/C++ development and investigation.
+qtcling provides an environment for using Qt from the Cling C++ interpreter,
+and icpp is a REPL wrapper that makes qtcling easier to use.
+REPL stands for Read-Eval-Print Loop, an interactive execution environment that evaluates code as you enter it, displays the result, and prompts for the next input.
+You can try out Qt types and QWidget instances on the spot
+while editing and rerunning code, updating generated files, and inspecting objects.
+This also helps you learn Qt and C++ by exploring their behavior in small steps.
+</p>
+
+<p>
+In Qt/C++ development, even a quick check often means editing the source, rebuilding, and running the program again.
+icpp + qtcling is designed to bring these quick iterations into the REPL.
+</p>
+
+<p>
+The developers built icpp + qtcling for day-to-day work.
+They use it regularly to check Qt/C++ code, investigate QWidget behavior, and try out Designer UIs and resources.
+They have refined its features to shorten the cycle of trying something on a small scale and taking it back to the main project.
+</p>
+
+<p>
+This article explains how qtcling provides the foundation for running Qt/C++ interactively
+and how icpp supports day-to-day work on top of it.
+</p>
+
+<div class="borderBox green">
+<p class="alignCenter"><strong><span style="font-size: 18px;">Contents</span></strong></p>
+<ul>
+  <li><a href="#why_interactive_qt_cpp">Why Qt/C++ needs an interactive environment</a></li>
+  <li><a href="#what_is_qtcling">What is qtcling?</a></li>
+  <li><a href="#what_is_icpp">What is icpp?</a></li>
+  <li><a href="#requirements">Requirements</a></li>
+  <li><a href="#what_icpp_qtcling_can_do">What you can do with icpp + qtcling</a></li>
+  <li><a href="#minimal_usage">Basic usage: Checking Qt types, values, and type names interactively</a></li>
+  <li><a href="#interactive_widget">Keep using the REPL while a QWidget is visible</a></li>
+  <li><a href="#generated_files">Working with generated Qt files: Update the files you need with .gen</a></li>
+  <li><a href="#tool_workflow">Edit .ui / .qrc / .ts files with dedicated tools</a></li>
+  <li><a href="#inspect_widgets">Inspect QWidget / QObject instances with .inspect</a></li>
+  <li><a href="#qtcreator_workflow">Use icpp alongside Qt Creator</a></li>
+  <li><a href="#scope">Use cases and limits</a></li>
+  <li><a href="#summary">Summary</a></li>
+</ul>
+</div>
+
+<br />
+
+<h3 id="why_interactive_qt_cpp">Why Qt/C++ needs an interactive environment</h3>
+
+<p>
+In C++ / Qt development, even a quick API check or a prototype of a small GUI component often entails repeated rounds of editing, building, and running.
+Qt in particular has many features you may want to see in action,
+including QObject, signals and slots, properties, resources, translations, and Designer UIs.
+</p>
+
+<!--
+Figure preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-qtcling-workflow-comparison.png
+Content: A side-by-side comparison with the usual "Edit -> Build -> Run -> Check" loop on the left and the "Enter code in the REPL -> Check immediately" loop on the right.
+Use a diagram rather than a screenshot. This is for the article's introduction, so keep command details to a minimum.
+Keep the alt text on the img element below as is.
+-->
+<figure aria-label="Two ways to try a Qt change">
+<figcaption>Compare the usual build-and-run cycle with a short experiment in the REPL.</figcaption>
+<table>
+<thead><tr><th>Conventional development</th><th>icpp + qtcling</th></tr></thead>
+<tbody><tr><td>Edit → Build → Run → Check</td><td>Enter a REPL command → Check the value or type → Interact with the GUI</td></tr>
+<tr><td>Repeat the edit, build and run steps, operate the GUI and check the result each time.</td><td>Try a small change in the REPL. Edit files or run <code>.gen</code> when needed.</td></tr></tbody>
+</table>
+</figure>
+<p class="alignCenter"><small>Shortening the feedback loop</small></p>
+
+<p>
+An interactive environment lets you try things out in small steps before bringing them into the main project.
+This is useful for learning Qt and C++, exploring APIs, reviewing generated code, and prototyping GUI components.
+</p>
+
+<h3 id="what_is_qtcling">What is qtcling?</h3>
+
+<p>
+qtcling provides an environment for using Qt interactively from Cling's C++ REPL.
+It loads QtCore, QtGui, and QtWidgets so you can create and work with Qt objects and widgets directly in the REPL.
+</p>
+
+<p>
+After showing a Qt GUI, qtcling can continue processing Qt events while the REPL waits for input.
+This lets you interact with widgets on screen and check their state from the REPL.
+You can also call methods such as <code>setWindowTitle()</code> or <code>setText()</code>
+to change a visible widget on the spot.
+</p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/qtcling-repl-widget-running-console.png
+Content: A terminal showing qtcling or icpp[qtcling] waiting for input.
+Capture the input prompt to show that the REPL remains responsive after the GUI appears.
+Keep the alt text on the img element below as is.
+-->
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/qtcling-repl-widget-running-hello.png
+Content: The Hello widget displayed from qtcling or icpp[qtcling].
+Frame the shot so the QWidget created from the REPL is clearly visible on screen.
+Keep the alt text on the img element below as is.
+-->
+<div style="display: flex; gap: 16px; align-items: flex-start; justify-content: center; flex-wrap: wrap;">
+  <div style="flex: 1 1 420px; max-width: 560px;">
+    <img src="article-images/icpp-widget-and-repl-console.png" alt="Terminal showing continued REPL input in qtcling while a QWidget remains visible" style="width: 100%; height: auto;" />
+    <p class="alignCenter"><small>Entering commands in the REPL while a QWidget remains visible</small></p>
+  </div>
+  <div style="flex: 0 1 320px; max-width: 360px;">
+    <img src="article-images/qtcling-repl-widget-running-hello.png" alt="The Hello widget displayed from qtcling" style="width: 100%; height: auto;" />
+    <p class="alignCenter"><small>A QWidget displayed from the REPL</small></p>
+  </div>
+</div>
+
+<p>
+On Linux / WSL, libedit's line-editing support is important for processing Qt events while the REPL waits for input.
+On Ubuntu / WSL, installing <code>libedit-dev</code> before building qtcling
+helps it process GUI events such as button clicks while the REPL is waiting for input.
+</p>
+
+<h3 id="what_is_icpp">What is icpp?</h3>
+
+<p>
+icpp delegates C++ interpretation to cling or qtcling.
+It launches the interpreter as a child process and wraps it with REPL features for editing, rerunning code, managing multiple files, updating generated files,
+and displaying results.
+</p>
+
+<p>
+icpp uses qtcling by default, so you can immediately try out Qt types such as QString, QVariant, and QWidget.
+You can also add Qt modules that are not loaded by default as needed.
+For example, to check networking code, add the Qt Network headers and libraries.
+To try out C++ code that does not use Qt, you can explicitly select cling.
+</p>
+
+<h3 id="requirements">Requirements</h3>
+
+<p>
+This article covers icpp 1.0.1 and qtcling 1.0.1.
+icpp is intended for use on macOS or Linux.
+On Windows, the intended environment is Linux under WSL2 / WSLg on Windows 11.
+A native Windows version is planned.
+You need Qt 6, CMake 3.16 or later, and a working installation of cling or qtcling.
+</p>
+
+<p>
+When using qtcling, we recommend using the same Qt 6.x.y environment for icpp, qtcling, the Qt development tools,
+the helper library used by .inspect, and related components.
+Mixing Qt libraries or generated files from different minor releases in the same qtcling process can cause instability,
+even if they all come from Qt 6.
+</p>
+
+<p>
+GNU Readline or libedit provides input editing and command history.
+On Ubuntu 24.04 or WSL2, install <code>libedit-dev</code> before building to enable arrow-key editing and history navigation.
+If neither library is found, icpp falls back to standard input.
+</p>
+
+<p>
+To use <code>.inspect</code>, place the PropertyEditor shared library
+and the headers for ObjectPicker / ObjectTree / PropertyEditor where the icpp executable can find them.
+Use <code>property_editor.so</code> on Linux / WSL2 and <code>property_editor.dylib</code> on macOS.
+If necessary, specify the locations explicitly with <code>ICPP_PROPERTY_EDITOR_LIB</code> and <code>ICPP_PROPERTY_EDITOR_INCLUDE</code>.
+</p>
+
+<h3 id="what_icpp_qtcling_can_do">What you can do with icpp + qtcling</h3>
+
+<p>
+icpp + qtcling provides a REPL environment for quick Qt/C++ checks.
+Common uses are described below.
+</p>
+
+<p>
+A typical workflow is to write a few lines of QWidget code in a file and define <code>go()</code> as an entry point for the REPL.
+Call <code>go()</code> to create the widget, then call <code>show()</code> to display it.
+You can return to the REPL afterward and check the widget's state with the window still visible.
+</p>
+
+<p>
+For an example definition of <code>go()</code> and the steps to run it, see “Keep using the REPL while a QWidget is visible” below.
+If your code needs generated Qt files, update them with <code>.gen</code> before reevaluating the code.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Task</th>
+      <th>Main commands</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Display a value</td>
+      <td><code>.p</code></td>
+    </tr>
+    <tr>
+      <td>Check a type</td>
+      <td><code>.ptype</code></td>
+    </tr>
+    <tr>
+      <td>Edit and rerun files</td>
+      <td><code>.e</code>, <code>.add</code>, <code>.r</code></td>
+    </tr>
+    <tr>
+      <td>Update generated Qt files</td>
+      <td><code>.gen</code>, <code>.generated</code>, <code>.qt</code></td>
+    </tr>
+    <tr>
+      <td>Inspect visible widgets</td>
+      <td><code>.widgets</code>, <code>.inspect</code></td>
+    </tr>
+    <tr>
+      <td>Check the environment</td>
+      <td><code>.doctor</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="minimal_usage">Basic usage: Checking Qt types, values, and type names interactively</h3>
+
+<p>
+For a quick check, create a value of a Qt type, display it with <code>.p</code>, and check its type with <code>.ptype</code>.
+For example, you can quickly check the contents of a QStringList or QVariant.
+</p>
+
+<div class="sample-code-background">
+<div class="sample-code">
+<pre><code>icpp[qtcling]&gt; using namespace Qt::Literals::StringLiterals;
+icpp[qtcling]&gt; QLatin1StringView key = "Content-Type"_L1;
+icpp[qtcling]&gt; .ptype key
+QLatin1StringView (meta: QLatin1String)
+icpp[qtcling]&gt; QUtf8StringView view = u8"example";
+icpp[qtcling]&gt; .ptype view
+QUtf8StringView
+</code></pre>
+</div>
+</div>
+
+<p>
+When displaying a type, icpp prefers the public name you typically use in code over Qt's internal implementation name.
+This makes it easier to take what you verified in the REPL back to your source code.
+</p>
+
+<h3 id="interactive_widget">Keep using the REPL while a QWidget is visible</h3>
+
+<p>
+With icpp + qtcling, you can continue entering commands in the REPL after creating and displaying a QWidget.
+You can call methods on the visible widget or check its state.
+</p>
+
+<p>
+The screenshots use a small <code>Widget</code> class like the one below.
+<code>go()</code> is the entry point you call from the REPL. It simply returns the widget it creates.
+</p>
+
+<div class="sample-code-background">
+<div class="sample-code">
+<pre><code>// widget.cpp
+#include &lt;QHBoxLayout&gt;
+#include &lt;QLabel&gt;
+#include &lt;QLineEdit&gt;
+#include &lt;QPushButton&gt;
+#include &lt;QVBoxLayout&gt;
+#include &lt;QWidget&gt;
+
+class Widget : public QWidget {
+    Q_OBJECT
+
+public:
+    explicit Widget(QWidget *parent = nullptr) : QWidget(parent) {
+        titleLabel = new QLabel("Counter", this);
+        titleLabel-&gt;setAlignment(Qt::AlignCenter);
+
+        valueEdit = new QLineEdit(this);
+        valueEdit-&gt;setAlignment(Qt::AlignCenter);
+        valueEdit-&gt;setReadOnly(true);
+
+        auto *downButton = new QPushButton("Down", this);
+        auto *upButton = new QPushButton("Up", this);
+
+        connect(downButton, &amp;QPushButton::clicked, this, [this]() {
+            --count;
+            updateView();
+        });
+        connect(upButton, &amp;QPushButton::clicked, this, [this]() {
+            ++count;
+            updateView();
+        });
+
+        auto *layout = new QVBoxLayout(this);
+        layout-&gt;addWidget(titleLabel);
+        layout-&gt;addWidget(valueEdit);
+
+        auto *buttons = new QHBoxLayout;
+        buttons-&gt;addWidget(downButton);
+        buttons-&gt;addWidget(upButton);
+        layout-&gt;addLayout(buttons);
+
+        resize(360, 360);
+        updateView();
+    }
+
+private:
+    void updateView() {
+        valueEdit-&gt;setText(QString::number(count));
+        setWindowTitle(QString("Counter: %1").arg(count));
+    }
+
+    QLabel *titleLabel = nullptr;
+    QLineEdit *valueEdit = nullptr;
+    int count = 0;
+};
+
+Widget *go() {
+    return new Widget;
+}
+
+#include "widget.moc"
+</code></pre>
+</div>
+</div>
+
+<!--
+<div class="sample-code-background">
+<div class="sample-code">
+<pre><code>icpp[qtcling]&gt; .e widget.cpp
+icpp[qtcling]&gt; .gen
+icpp[qtcling]&gt; .r
+icpp[qtcling]&gt; static auto w = go();
+icpp[qtcling]&gt; w-&gt;show();
+icpp[qtcling]&gt; .widgets
+</code></pre>
+</div>
+</div>
+-->
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-widget-and-repl-console.png
+Content: The icpp[qtcling] terminal showing the output of .widgets.
+Use a terminal screenshot that shows how the REPL can access GUI state.
+Keep the alt text on the img element below as is.
+-->
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-widget-and-repl-counter.png
+Content: The Counter widget displayed from icpp.
+Use a screenshot that clearly shows the GUI that .widgets is checking.
+Keep the alt text on the img element below as is.
+-->
+<div style="display: flex; gap: 16px; align-items: flex-start; justify-content: center; flex-wrap: wrap;">
+  <div style="flex: 1 1 420px; max-width: 560px;">
+    <img src="article-images/qtcling-repl-widget-running-console.png" alt="Terminal showing .widgets used to check a visible QWidget displayed from icpp" style="width: 100%; height: auto;" />
+    <p class="alignCenter"><small>Checking a visible QWidget with .widgets</small></p>
+  </div>
+  <div style="flex: 0 1 320px; max-width: 360px;">
+    <img src="article-images/icpp-widget-and-repl-counter.png" alt="The Counter widget displayed from icpp" style="width: 100%; height: auto;" />
+    <p class="alignCenter"><small>The Counter widget being checked</small></p>
+  </div>
+</div>
+
+<h3 id="generated_files">Working with generated Qt files: Update the files you need with .gen</h3>
+
+<p>
+Ordinary Qt code sometimes needs more than C++ source files alone.
+Classes with Q_OBJECT and code that uses Designer UIs or resources depend on files generated by Qt.
+In icpp, you can use <code>.gen</code> to update all the required generated files in one step without managing the individual generation tools yourself.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Input</th>
+      <th>Generated file</th>
+      <th>Main purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>widget.h</code></td>
+      <td>C++ file for the meta-object system</td>
+      <td>Signals and slots, properties, and meta-object information</td>
+    </tr>
+    <tr>
+      <td><code>form.ui</code></td>
+      <td>C++ header for the UI</td>
+      <td>C++ header for a UI created in Qt Designer</td>
+    </tr>
+    <tr>
+      <td><code>resources.qrc</code></td>
+      <td>C++ file for resources</td>
+      <td>Resources such as images, text, and translation files</td>
+    </tr>
+  </tbody>
+</table>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-gen-generated-files.png
+Content: A terminal showing the results of running .gen, .generated, and .qt.
+Ideally, show that the generated Qt files have been updated and can be checked from icpp. Keep the names of the underlying tools in the background.
+Keep the alt text on the img element below as is.
+-->
+<figure aria-label="Qt-generated files in icpp">
+<pre><samp>icpp[qtcling]&gt; .qt
+qt: .ui: 1, .qrc: 1, .ts: 1, generated: 0, stale: 0
+icpp[qtcling]&gt; .gen
+Running moc: widget.h -&gt; moc_widget.cpp
+Running uic: form.ui -&gt; ui_form.h
+Running rcc: resources.qrc -&gt; qrc_resources.cpp
+icpp[qtcling]&gt; .generated
+moc_widget.cpp     up-to-date
+ui_form.h          up-to-date
+qrc_resources.cpp  up-to-date
+app_ja.qm          up-to-date</samp></pre>
+<figcaption>Check the status of the generated files. Regenerate and reevaluate them when necessary.</figcaption>
+</figure>
+<p class="alignCenter"><small>Working with generated Qt files using .gen and .generated</small></p>
+
+<p>
+icpp's <code>.gen</code> updates the required generated Qt files and, if needed, restarts the interpreter and reevaluates the registered files.
+Because the REPL has limits on redefining classes, starting a fresh interpreter session after generation makes for a more reliable workflow.
+</p>
+
+<h3 id="tool_workflow">Edit .ui / .qrc / .ts files with dedicated tools</h3>
+
+<p>
+icpp works alongside Qt Designer, Qt Creator's resource editor, and Qt Linguist.
+You edit and save your files in the dedicated tool, then update the generated files in icpp.
+</p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-designer-workflow.png
+Content: Combine a view of a .ui file being edited in Qt Designer with a terminal showing .designer / .gen being run in icpp.
+Combine them into one image if possible. If that is difficult, a screenshot of Designer alone is fine.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-designer-workflow.png" alt="Workflow for editing a .ui file in Qt Designer and returning to icpp to run .gen" /></div>
+<p class="alignCenter"><small>Switching between Qt Designer and icpp</small></p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-qrc-creator-workflow.png
+Content: A .qrc file being edited in Qt Creator's resource editor.
+If possible, also show the .qrc creator resources.qrc or .qtc resources.qrc command in icpp.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-qrc-creator-workflow.png" alt="Workflow for editing a .qrc file in Qt Creator's resource editor and updating the generated files in icpp" /></div>
+<p class="alignCenter"><small>Qt Creator's resource editor and .qrc files</small></p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-linguist-workflow.png
+Content: A .ts file being edited in Qt Linguist.
+If possible, show the sequence of lupdate, .linguist, lrelease, and .gen in the terminal to make the workflow clear.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-linguist-workflow.png" alt="Workflow for editing a .ts file in Qt Linguist and running lrelease and .gen in icpp" /></div>
+<p class="alignCenter"><small>Qt Linguist and translation resources</small></p>
+
+<p>
+For translations, run Qt's standard lupdate / lrelease commands explicitly.
+icpp uses the full command names so their options remain visible.
+</p>
+
+<h3 id="inspect_widgets">Inspect QWidget / QObject instances with .inspect</h3>
+
+<p>
+<code>.inspect</code> lets you select a visible top-level widget and examine the state of QObject / QWidget instances
+using PropertyEditor, Object Tree, and Object Picker.
+</p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-inspect-property-editor.png
+Content: PropertyEditor opened with .inspect, showing the selected widget's objectName, windowTitle, geometry, and other properties.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-inspect-property-editor.png" alt="Checking QWidget properties in PropertyEditor using icpp's .inspect command" /></div>
+<p class="alignCenter"><small>Viewing QWidget properties with .inspect</small></p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-inspect-object-tree.png
+Content: Object Tree showing the QObject hierarchy within a QWidget, including titleLabel, previewLabel, sizeSlider, and accentButton.
+A sample such as lessons/icpp-gui/12-inspect-widget would make this easy to see.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-inspect-object-tree.png" alt="Checking the QObject hierarchy within a QWidget in Object Tree using icpp's .inspect command" /></div>
+<p class="alignCenter"><small>Object Tree in .inspect</small></p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-inspect-picker.png
+Content: A label, slider, button, or other on-screen component being selected by clicking it directly with Object Picker.
+Ideally, capture the moment when the selected component is highlighted.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-inspect-picker.png" alt="Selecting an on-screen component with icpp's Object Picker" /></div>
+<p class="alignCenter"><small>Selecting an on-screen component with Object Picker</small></p>
+
+<p>
+Some GUI bugs are hard to identify by reading the code alone.
+Seeing objectName values, properties, and parent-child relationships at runtime makes it easier to spot mismatches between the UI and the references in your C++ code.
+</p>
+
+<h3 id="qtcreator_workflow">Use icpp alongside Qt Creator</h3>
+
+<p>
+icpp complements Qt Creator as a development tool.
+Qt Creator handles projects, CMake, kits, code completion, debugging, and testing,
+while icpp handles small Qt/C++ experiments, checks, file generation, and inspection.
+</p>
+
+<!--
+Screenshot preparation notes:
+Filename: /Portals/0/images/qt/column/icpp/icpp-qtcreator-side-by-side.png
+Content: Qt Creator and icpp side by side.
+Show a file such as widget.cpp being edited in Qt Creator and commands such as .gen, .r, and .inspect being run in icpp.
+Keep the alt text on the img element below as is.
+-->
+<div><img src="article-images/icpp-qtcreator-side-by-side.png" alt="Qt Creator and icpp side by side, with edits made in Qt Creator and quick checks run in icpp" /></div>
+<p class="alignCenter"><small>Using Qt Creator and icpp side by side</small></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Task</th>
+      <th>Primary tool</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Editing, building, debugging, and testing the main project</td>
+      <td>Qt Creator</td>
+    </tr>
+    <tr>
+      <td>Quick Qt/C++ API checks</td>
+      <td>icpp + qtcling</td>
+    </tr>
+    <tr>
+      <td>Editing .ui files</td>
+      <td>Qt Designer or Qt Creator</td>
+    </tr>
+    <tr>
+      <td>Editing .qrc files</td>
+      <td>Qt Creator's resource editor or a text editor</td>
+    </tr>
+    <tr>
+      <td>Editing translations in .ts files</td>
+      <td>Qt Linguist</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="scope">Use cases and limits</h3>
+
+<p>
+icpp + qtcling is suited to small Qt/C++ experiments, API checks, QWidget prototyping, reviewing generated code, and learning.
+Its scope excludes full-fledged build systems, runtime environments for applications in long-term use, and replacements for Qt Creator's project model.
+</p>
+
+<h3 id="summary">Summary</h3>
+
+<p>
+qtcling provides the foundation for running Qt/C++ in a REPL.
+icpp adds support for editing, rerunning code, generating files, and inspecting objects.
+</p>
+
+<p>
+icpp + qtcling complements Qt Creator.
+Developing the main project in Qt Creator and using icpp + qtcling for quick checks
+makes it easier to explore Qt/C++, build prototypes, and learn.
+</p>
+</main>
+</body>
+</html>

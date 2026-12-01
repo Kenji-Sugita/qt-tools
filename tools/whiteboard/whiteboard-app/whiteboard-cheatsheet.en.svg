@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1240" viewBox="0 0 1920 1240">
+  <defs>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="0.46" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#bae6fd" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#0f766e" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .base { font-family: "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", "Meiryo", sans-serif; fill: #1f2937; }
+      .title { font-size: 52px; font-weight: 800; fill: #0f172a; }
+      .subtitle { font-size: 24px; fill: #475569; }
+      .section { font-size: 30px; font-weight: 800; fill: #0f766e; }
+      .label { font-size: 22px; font-weight: 700; fill: #334155; }
+      .text { font-size: 18px; fill: #334155; }
+      .small { font-size: 16px; fill: #64748b; }
+      .key { font-size: 20px; font-weight: 800; fill: #0f172a; }
+      .keySmall { font-size: 18px; font-weight: 800; fill: #0f172a; }
+      .mono { font-family: "SF Mono", "Menlo", "Consolas", monospace; }
+      .card { fill: #ffffff; fill-opacity: 0.72; stroke: #94a3b8; stroke-opacity: 0.35; stroke-width: 1.5; }
+      .pill { fill: #e0f2fe; stroke: #0ea5e9; stroke-opacity: 0.45; stroke-width: 1; }
+      .accent { fill: #0f766e; }
+      .mutedLine { stroke: #cbd5e1; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1240" fill="#e2e8f0"/>
+  <rect x="72" y="54" width="1776" height="1132" rx="46" fill="url(#sheet)" filter="url(#shadow)"/>
+  <rect x="72" y="54" width="1776" height="1132" rx="46" fill="url(#grid)"/>
+  <rect x="92" y="74" width="1736" height="1092" rx="34" fill="none" stroke="url(#edge)" stroke-width="8"/>
+  <rect x="122" y="106" width="1676" height="1028" rx="24" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.55"/>
+
+  <circle cx="152" cy="620" r="15" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="1768" cy="620" r="15" fill="#ffffff" stroke="#94a3b8" stroke-width="4"/>
+  <path d="M134 168H360" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1560 168H1786" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+
+  <text class="base title" x="150" y="166">WhiteboardApp Controls</text>
+  <text class="base subtitle" x="152" y="204">A desk reference for drawing diagrams</text>
+  <text class="base small" x="1395" y="206">Version 1.3.0 / 1920 × 1080 canvas / 1–20 pages</text>
+
+  <g transform="translate(150 250)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#ccfbf1" fill-opacity="0.75"/>
+    <text class="base section" x="28" y="41">Choose a Tool</text>
+    <g transform="translate(28 88)">
+      <text class="base label" x="0" y="0">Select</text><text class="base keySmall mono" x="168" y="0">Ctrl+1</text>
+      <text class="base label" x="0" y="40">Pen</text><text class="base keySmall mono" x="168" y="40">Ctrl+2</text>
+      <text class="base label" x="0" y="80">Eraser</text><text class="base keySmall mono" x="168" y="80">Ctrl+3</text>
+      <text class="base label" x="0" y="120">Line</text><text class="base keySmall mono" x="168" y="120">Ctrl+4</text>
+      <text class="base label" x="0" y="160">Rectangle</text><text class="base keySmall mono" x="168" y="160">Ctrl+5</text>
+      <text class="base label" x="0" y="200">Circle</text><text class="base keySmall mono" x="168" y="200">Ctrl+6</text>
+    </g>
+    <g transform="translate(292 88)">
+      <text class="base label" x="0" y="0">Text</text><text class="base keySmall mono" x="120" y="0">Ctrl+7</text>
+      <text class="base label" x="0" y="40">Polyline</text><text class="base keySmall mono" x="120" y="40">Ctrl+8</text>
+      <text class="base label" x="0" y="80">Bézier</text><text class="base keySmall mono" x="120" y="80">Ctrl+9</text>
+      <text class="base label" x="0" y="120">Arc</text><text class="base keySmall mono" x="120" y="120">Ctrl+0</text>
+    </g>
+  </g>
+
+  <g transform="translate(710 250)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#dbeafe" fill-opacity="0.75"/>
+    <text class="base section" x="28" y="41">Select and Edit</text>
+    <text class="base text" x="28" y="86">Click an object to select it</text>
+    <text class="base text" x="28" y="120">Drag on empty space to select an area</text>
+    <text class="base text" x="28" y="154">Ctrl+click to add to the selection</text>
+    <text class="base text" x="28" y="188">Drag to move; drag a handle to resize</text>
+    <text class="base text" x="28" y="222">Drag the outer round handle to rotate</text>
+    <text class="base text" x="28" y="256">Shift: rotate in 15° steps; double-click: reset to 0°</text>
+    <text class="base text" x="28" y="290">Drag a line endpoint to reconnect or detach it</text>
+  </g>
+
+  <g transform="translate(1270 250)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#fef3c7" fill-opacity="0.8"/>
+    <text class="base section" x="28" y="41">Import / Export Images</text>
+    <text class="base label" x="28" y="94">Import an image</text>
+    <text class="base text" x="236" y="94">PNG / JPEG / BMP / SVG</text>
+    <text class="base text" x="28" y="136">Paste an image from the system clipboard</text>
+    <text class="base text" x="28" y="178">Drop an image file onto the canvas</text>
+    <line class="mutedLine" x1="28" y1="204" x2="472" y2="204"/>
+    <text class="base label" x="28" y="246">Export an image</text>
+    <text class="base text" x="236" y="246">PNG / SVG</text>
+    <text class="base text" x="28" y="288">Selection or all objects; clear or white background</text>
+  </g>
+
+  <g transform="translate(150 630)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#ede9fe" fill-opacity="0.75"/>
+    <text class="base section" x="28" y="41">Copy, Group and Scale</text>
+    <text class="base label" x="28" y="92">Copy / Paste</text><text class="base keySmall mono" x="270" y="92">Cmd+C / Cmd+V</text>
+    <text class="base label" x="28" y="130">Delete selection</text><text class="base keySmall mono" x="300" y="130">Delete</text>
+    <text class="base label" x="28" y="168">Group</text><text class="base keySmall mono" x="300" y="168">Ctrl+G</text>
+    <text class="base label" x="28" y="206">Ungroup</text><text class="base keySmall mono" x="300" y="206">Ctrl+Shift+G</text>
+    <text class="base label" x="28" y="244">Undo / Redo</text><text class="base keySmall mono" x="270" y="244">Cmd+Z / Cmd+Shift+Z</text>
+    <text class="base small" x="28" y="284">Resize selected shapes</text>
+    <text class="base small" x="28" y="312">Scale one shape, several shapes or a group by a factor</text>
+  </g>
+
+  <g transform="translate(710 630)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#dcfce7" fill-opacity="0.75"/>
+    <text class="base section" x="28" y="41">Stacking and Pages</text>
+    <text class="base label" x="28" y="96">Move forward</text><text class="base key mono" x="300" y="96">Ctrl+]</text>
+    <text class="base label" x="28" y="136">Move backward</text><text class="base key mono" x="300" y="136">Ctrl+[</text>
+    <text class="base label" x="28" y="176">Bring to front</text><text class="base key mono" x="300" y="176">Ctrl+Shift+]</text>
+    <text class="base label" x="28" y="216">Send to back</text><text class="base key mono" x="300" y="216">Ctrl+Shift+[</text>
+    <line class="mutedLine" x1="28" y1="240" x2="472" y2="240"/>
+    <text class="base label" x="28" y="278">Previous / Next page</text><text class="base keySmall mono" x="290" y="278">Alt+Left / Right</text>
+    <text class="base label" x="28" y="318">Add / Delete page</text><text class="base keySmall mono" x="290" y="318">Ctrl+Shift+N / BS</text>
+  </g>
+
+  <g transform="translate(1270 630)">
+    <rect class="card" width="500" height="330" rx="18"/>
+    <rect x="0" y="0" width="500" height="62" rx="18" fill="#fee2e2" fill-opacity="0.72"/>
+    <text class="base section" x="28" y="41">Styles and Connectors</text>
+    <text class="base text" x="28" y="94">Color: line or text</text>
+    <text class="base text" x="28" y="132">Fill: the shape’s interior color</text>
+    <text class="base text" x="28" y="170">Line: width, solid or dotted</text>
+    <text class="base text" x="28" y="208">Line ends: none, triangle, open or diamond</text>
+    <text class="base text" x="28" y="246">Font: available when text is selected</text>
+    <text class="base small" x="28" y="280">Reset style: restore the default style</text>
+    <text class="base small" x="28" y="312">Start or end a line on a shape to connect it</text>
+  </g>
+
+  <g transform="translate(150 1000)">
+    <rect class="pill" width="1620" height="122" rx="22"/>
+    <text class="base label" x="30" y="38">Save File</text>
+    <text class="base small mono" x="260" y="36">macOS: ~/Library/Application Support/WhiteboardApp/whiteboard.json</text>
+    <text class="base small mono" x="260" y="68">Linux: ~/.local/share/WhiteboardApp/whiteboard.json</text>
+    <text class="base small mono" x="260" y="100">Windows: AppData\Roaming\WhiteboardApp\whiteboard.json</text>
+  </g>
+
+  <g transform="translate(150 1152)">
+    <text class="base small" x="0" y="0">On macOS, use Command to copy and paste. You can also use Command for the other Ctrl shortcuts.</text>
+    <text class="base small" x="1370" y="0">WhiteboardApp Quick Reference</text>
+  </g>
+</svg>

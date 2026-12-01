@@ -6,15 +6,15 @@ A policy proposal for organizations, with the main guide, Windows supplement and
 
 ## Materials
 
-- [codex-safe-work-guide.md (Japanese)](codex-safe-work-guide.md)
-- [codex-safe-work-guide.pdf (Japanese)](codex-safe-work-guide.pdf)
-- [codex-safe-work-guide-windows.md (Japanese)](codex-safe-work-guide-windows.md)
-- [codex-safe-work-guide-windows.pdf (Japanese)](codex-safe-work-guide-windows.pdf)
-- [codex-safe-work-guide-intro-slides.md (Japanese)](codex-safe-work-guide-intro-slides.md)
-- [codex-safe-work-guide-intro-slides.pdf (Japanese)](codex-safe-work-guide-intro-slides.pdf)
+- [codex-safe-work-guide.en.md](codex-safe-work-guide.en.md)
+- [codex-safe-work-guide.en.pdf](codex-safe-work-guide.en.pdf)
+- [codex-safe-work-guide-windows.en.md](codex-safe-work-guide-windows.en.md)
+- [codex-safe-work-guide-windows.en.pdf](codex-safe-work-guide-windows.en.pdf)
+- [codex-safe-work-guide-intro-slides.en.md](codex-safe-work-guide-intro-slides.en.md)
+- [codex-safe-work-guide-intro-slides.en.pdf](codex-safe-work-guide-intro-slides.en.pdf)
 
 ## Canonical Source and Verification
 
 `~/Sites/technical-document/codex-safe-work-guide/`
 
-The Japanese originals and existing PDFs/ZIPs are unchanged copies of the Sites revision saved in ee33ffd on November 13, 2026. PDF generation and page inspection were completed in Sites; this publication checks identical copies and does not regenerate PDFs. The source materials are Japanese; this English README provides navigation and scope, not a full translation of the documents.
+The Japanese editions come from the Sites revision saved in `ee33ffd` on November 13, 2026. The English editions are maintained here for public distribution.

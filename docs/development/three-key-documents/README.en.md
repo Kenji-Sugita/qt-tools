@@ -8,17 +8,17 @@ Start with the user guide to choose a route: code generation for new work, rever
 
 ## Documents
 
-- [Start Here (Japanese)](USER_GUIDE.md)
-- [Start Here PDF (Japanese)](USER_GUIDE.pdf)
-- [File Structure Guide (Japanese)](FILE_STRUCTURE_GUIDE.md)
-- [File Structure PDF (Japanese)](FILE_STRUCTURE_GUIDE.pdf)
-- [Generate Code from Three Specifications (Japanese)](three-key-code-generation/three-key-code-generation-guide.md)
-- [Code Generation PDF (Japanese)](three-key-code-generation/three-key-code-generation-guide.pdf)
-- [Recover Specifications from Existing Code (Japanese)](three-key-reverse-generation/three-key-reverse-generation-guide.md)
-- [Reverse Generation PDF (Japanese)](three-key-reverse-generation/three-key-reverse-generation-guide.pdf)
-- [Migrate Using Three Specifications (Japanese)](three-key-migration/three-key-migration-guide.md)
-- [Migration PDF (Japanese)](three-key-migration/three-key-migration-guide.pdf)
-- [Original Distribution ZIP (Japanese)](threekeydoctolargesystem-docs.zip)
+- [Start Here](USER_GUIDE.en.md)
+- [Start Here PDF](USER_GUIDE.en.pdf)
+- [File Structure Guide](FILE_STRUCTURE_GUIDE.en.md)
+- [File Structure PDF](FILE_STRUCTURE_GUIDE.en.pdf)
+- [Generate Code from Three Specifications](three-key-code-generation/three-key-code-generation-guide.en.md)
+- [Code Generation PDF](three-key-code-generation/three-key-code-generation-guide.en.pdf)
+- [Recover Specifications from Existing Code](three-key-reverse-generation/three-key-reverse-generation-guide.en.md)
+- [Reverse Generation PDF](three-key-reverse-generation/three-key-reverse-generation-guide.en.pdf)
+- [Migrate Using Three Specifications](three-key-migration/three-key-migration-guide.en.md)
+- [Migration PDF](three-key-migration/three-key-migration-guide.en.pdf)
+- [English distribution (ZIP)](threekeydoctolargesystem-docs.en.zip)
 
 ## Related Resources
 
@@ -28,4 +28,4 @@ Start with the user guide to choose a route: code generation for new work, rever
 
 `~/Sites/technical-document/threekeydoctolargesystem/`
 
-The directory layout follows the inner distribution directory. Documents, PDFs, and ZIP are unchanged from the canonical distribution. These READMEs are public navigation additions.
+The layout follows the original distribution. The Japanese documents, PDFs, and archive come from Sites. This repository also provides the English documents, PDFs, and archive.

@@ -6,8 +6,8 @@ A guide to organizing goals, targets, requirements, constraints, and output form
 
 ## Documents
 
-- [markdown-for-ai.md (Japanese)](markdown-for-ai.md)
-- [markdown-for-ai.pdf (Japanese)](markdown-for-ai.pdf)
+- [markdown-for-ai.en.md](markdown-for-ai.en.md)
+- [markdown-for-ai.en.pdf](markdown-for-ai.en.pdf)
 
 ## Related Resources
 
@@ -17,5 +17,5 @@ A guide to organizing goals, targets, requirements, constraints, and output form
 
 `~/Sites/technical-document/markdown/`
 
-The Japanese sources revised on November 13, 2026, and their existing distribution PDFs are unchanged from Sites. These READMEs are public navigation additions.
+The Japanese editions come from the Sites revision of November 13, 2026. The English editions are maintained here for public distribution.
 See the documents for the verification date and scope of product-specific information.

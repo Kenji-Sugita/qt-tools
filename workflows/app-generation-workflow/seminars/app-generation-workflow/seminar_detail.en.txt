@@ -1,0 +1,117 @@
+# App Generation Workflow Seminar — Detailed Draft
+
+## Purpose
+
+This document outlines the material for a 60-minute seminar to be held multiple times for each project.
+Use `seminar.en.txt` for the announcement and `seminar_presenter_notes.en.txt` for the spoken script to consult on a second computer during the seminar.
+Use `seminar_plan.en.md` for the detailed run of show and preparation.
+
+Update the project name, session date and time, demo topic, and build method for each session.
+
+## Agenda
+
+- Pre-demo explanation (8 minutes)
+- Demo from requirements through code generation, build, and execution (30 minutes)
+- Post-demo explanation (7 minutes)
+- Q&A (15 minutes)
+
+## Key Points
+
+- When code is generated directly from requirements, AI assumptions can easily become part of the specification.
+- The pre-specification notes organize the requirements, out-of-scope items, and open issues, and identify where to record decisions.
+- The three-document set treats user actions, the UI, and business rules separately.
+- The implementation prompt carries the reviewed specifications into implementation.
+- After a successful build, testing, review of the implementation results, and updates to the specifications still follow.
+- When the implementation diverges from the intended behavior, check the requirements and correct the mismatch where the decision originated, then carry the correction through to the code.
+- Adapt the workflow to the project’s size, its existing code, and whether it has a UI.
+
+## Pre-Demo Explanation (8 Minutes)
+
+### The Problem
+
+When generating code directly from requirements, AI has to fill in missing details. Those assumptions may diverge
+from what the user intended. If the mismatch is fixed only in the code, the rationale for the correction goes
+undocumented, and the same problem returns when the code is regenerated.
+
+### Workflow Overview
+
+The demo covers the requirements, review of the requirements definition, pre-specification notes, the three-document set, the implementation prompt,
+code generation, build, and execution.
+
+The remaining steps are to create tests, review the implementation results, update the specifications, prepare the implementation design contract and the application design document,
+and review the application design document.
+
+### The Three-Document Set
+
+- Use-case specification covers user goals, actions, normal flows, and exception flows
+- UI specification covers screens, inputs, what is displayed, states, and transitions
+- Business-layer specification covers calculations, constraints, input validation, and processing rules
+
+Separating these three perspectives makes it easier to spot missing requirements and contradictions between documents during review.
+
+## Demo (30 Minutes)
+
+### Presenting and Reviewing the Requirements
+
+Present the requirements agreed on in advance and ask AI to list gaps, contradictions, assumptions, and open issues. A person
+reviews the AI’s findings and incorporates only the accepted changes into the requirements.
+
+### Pre-Specification Notes
+
+Create the pre-specification notes from the agreed requirements. Verify that the notes distinguish the purpose, intended users, inputs, what is displayed, user actions, business rules,
+out-of-scope items, and open issues. Ask AI to check for discrepancies with the requirements, omissions, and internal
+contradictions. Have a person review the findings and apply only the accepted corrections.
+
+### The Three-Document Set
+
+Create the three-document set from the pre-specification notes. During the demo, check one passage from each document
+that relates to a key user action. Ask AI to look for contradictions within each document and across all three,
+as well as details omitted from the pre-specification notes. Have a person review the findings.
+If there is a major contradiction, pause before implementation and revisit the decision at its source.
+
+### Implementation Prompt
+
+Create the implementation prompt using the reviewed three-document set as the governing specification. Verify the working directory, reference
+documents, implementation scope, out-of-scope items, and build requirements.
+
+### Code Generation, Build, and Execution
+
+Generate the code according to the implementation prompt. After building, check valid inputs, invalid inputs, and inputs that exercise the business rules.
+Show how the requirements and specifications relate to the observed behavior.
+
+If the AI response or the build takes too long, switch to the recovery point defined in
+`seminar_plan.en.md`.
+
+## Post-Demo Explanation (7 Minutes)
+
+### After Code Generation
+
+Use the three-document set, the implementation prompt, and the implemented code to create automated tests and a list of manual checks.
+Classify discrepancies during the review of the implementation results. First, verify that the requirements themselves are correct. If they are incorrect,
+start corrections at the requirements. If they are correct, start at the pre-specification notes. Carry the corrections through the downstream work.
+
+Once all major discrepancies have been resolved, create the implementation design contract and the application design document.
+
+### Other Ways to Apply the Workflow
+
+- For small projects, keep the documents short.
+- For large projects, split up the pre-specification notes.
+- For existing code, start by reverse-engineering the three-document set from the code.
+- For libraries without a UI, supplement the workflow with header definitions or VDM-SL.
+- For an existing process, adopt only the parts you need, such as organizing requirements, writing specifications, or conducting reviews.
+
+### Teacher-Worker engineering
+
+Assign separate roles to the Teacher, who creates and maintains the workflow, and the Worker,
+who follows it to produce deliverables. The Teacher maintains the steps, boundaries, and evaluation criteria reused across tasks, while the Worker focuses
+on the requirements, specifications, and code for an individual project. This keeps the context and decision criteria for each role separate
+and avoids having the Worker evaluate its own output using the assumptions it made when generating it.
+
+A person collects and evaluates individual issues and passes along to the Teacher only those that need a fix across projects.
+The same kind of AI can serve in both roles, with separate reference documents and working contexts for the Teacher and the Worker. Because this seminar focuses on the app generation workflow,
+coverage of these roles stays brief.
+
+## Q&A (15 Minutes)
+
+If no one has a question, ask participants which small feature they could apply the workflow to first, which reviews they could add to their existing processes,
+and where they are currently seeing a mismatch between the intended and actual behavior.

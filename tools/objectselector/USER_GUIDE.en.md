@@ -1,3 +1,12 @@
+---
+genpdf:
+  format: book
+  title: ObjectSelector User Guide
+  subtitle: Selecting Qt objects at runtime
+  version: 1.0.0
+  page_numbers: true
+---
+
 # ObjectSelector User Guide
 
 ## Overview

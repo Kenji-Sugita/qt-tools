@@ -1,0 +1,13 @@
+Starting with an idea for an app that splits a bill, I prepared a set of three documents:
+(1) a use case definition, and two documents based on it, (2) a UI specification and (3) a business layer specification covering the logic and data model.
+I tried three workflows with that set:
+(1) Design the UI in Google Stitch, then pass its output to Google AI Studio to generate the code.
+(2) Design the UI in Claude Design, then send its output to the Claude Code app to generate the code.
+(3) Give the three documents directly to the Codex app and have it generate the code.
+The prompt was essentially “Please implement the app according to the specifications.”
+Each workflow finished in about ten minutes, and I confirmed that all three apps worked as I intended (although the UI designs differed).
+It feels like we're entering an era when, as long as the specifications are clearly written, programming itself can be done almost instantly.
+So how do we prepare those specifications?
+That's the question that matters, but there's more to it.
+Under these circumstances, the way we write specifications will likely change. Until now, we've assumed that human developers would think through the gaps and fill them in. AI still can't read between the lines the way people do.
+Some might say, “Actually, AI is pretty good at reading between the lines!” Even so, each organization will still need to spell out the detailed, specific knowledge behind each of its own workflows.

@@ -13,6 +13,8 @@ VuStereo is designed as a visual desktop accessory for people who enjoy audio
 gear and analog VU meters. It prioritizes the look and feel of the meter over
 instrument-grade measurement accuracy, and keeps features intentionally small.
 
+Read the user guide in [English Markdown](USER_GUIDE.en.md) or [PDF](USER_GUIDE.en.pdf).
+
 ## Version
 
 The current release is recorded in [`VERSION`](VERSION). This file is the
@@ -28,7 +30,7 @@ release build.
 - A local code signing identity named `vu-stereo Local Code Signing`
 
 ScreenCaptureKit system-audio monitoring requires Screen Recording permission
-on macOS. See [`SIGNING.md`](SIGNING.md) and [`USER_GUIDE.en.md`](USER_GUIDE.en.md)
+on macOS. See [the signing guide](SIGNING.en.md) and [`USER_GUIDE.en.md`](USER_GUIDE.en.md)
 for details.
 
 ## Build
@@ -40,9 +42,11 @@ open build/VuStereo.app
 ```
 
 The default build signs `build/VuStereo.app` with the local code signing
-identity documented in [`SIGNING.md`](SIGNING.md).
+identity documented in [the signing guide](SIGNING.en.md).
 
 ## Source Release
+
+[Download the source archive with English documentation](https://github.com/Kenji-Sugita/qt-tools/blob/main/tools/vu-stereo/release/vu-stereo-1.0.0-source.en.zip?raw=true). Open `README.en.md` after extraction. The archive includes the original source distribution, the English guides and the VU meter screenshot.
 
 Create a source distribution zip:
 
@@ -58,4 +62,4 @@ release/vu-stereo-<version>-source.zip
 
 The zip contains a top-level `vu-stereo/` directory. It includes the build
 files, source files, resources, translations, user guide, signing notes, and
-privacy policy needed to build and review the app.
+[privacy policy](PRIVACY.en.md) needed to build and review the app.
