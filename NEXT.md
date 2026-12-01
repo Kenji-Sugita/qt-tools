@@ -7,6 +7,12 @@
 
 ## 現在の状態
 
+- 2026-12-01: このホストの作業場所を `~/prj/zenn/qt-tools` から `~/prj/qt-tools` へ移動した。今後は新しい場所から再開する。
+  - `.git` を含めて移動し、Git管理データを除く3,625ファイルのSHA-256一致、HEAD `6140976` と未追跡 `release-order.txt` の保持を確認した。
+  - 2つの既存worktreeは `git worktree repair` で参照を修復し、それぞれの共通Gitディレクトリーが移動先を指すことを確認した。
+  - 親 `~/prj` の除外設定を移動先へ変更し、コミット `dcbbd3315` に保存した。Codexのプロジェクト設定、定期調査 `qt-ai` の参照先、シェルのPATHも更新した。PATHは現在の内部配置 `~/prj/qt-tools/tools/markdown/bin` を使う。
+  - 設定のTOML解析、シェル構文、Gitの除外状態、差分の空白を確認した。ホーム配下の設定は今回の2リポジトリーのコミットには含まれない。移動だけでGitHubのURLや公開内容は変わらない。
+
 - 2026-12-01 に英語版179件をコミット `22c96fb` で GitHub に公開し、リモートの `main` と一致することを確認した。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
   - [NEXT.md 実践ガイドの英語原稿](workflows/work-templates/next_md_practice_guide.en.md)と[英語 PDF](workflows/work-templates/next_md_practice_guide.en.pdf)を追加した。英語 PDF は全体で74タイトル・77ファイル。Whiteboard とアプリ生成ワークフローが共有する3タイトルは両方の配布先に置いた。
   - 英語の配布 ZIP は QStringView、仕様三点セット、一般業務向け AI 練習帳、VuStereo の4件。残りの資料には、テンプレート、セミナーの進行資料、ツールの操作例・早見表などがある。
@@ -110,6 +116,11 @@
 - `work-templates/README.md` の個人環境依存パスはコミット `93b3f96` で汎用化済み。`WORK_TEMPLATES_DIR` に指定するのは `work-templates` ディレクトリーの配置先であることを明確にし、英語 README にも反映済み。
 
 ## 次にやること
+
+- poohも同じ配置へ手動移行する予定。実施状況は未確認。このホストでの移動完了をpoohでの完了と扱わない。
+  - 親 `~/prj` の除外設定は、そのリポジトリーのコミットをpush・poohでpullして反映する。qt-toolsの管理記録は別リポジトリーなので、別途同期する。今回の記録・コミット作業ではpushしない。
+  - poohで移動先が存在しないことと作業状態を確認し、`mv ~/prj/zenn/qt-tools ~/prj/qt-tools` で移動する。worktreeがある場合は新しい場所で `git worktree repair` を実行する。
+  - pooh側のPATH・Codex設定などに旧パスがあれば修正する。これらの設定とディレクトリー自体の移動はGitのpullだけでは反映されない。最後に `git -C ~/prj/qt-tools status` とworktreeの参照を確認する。
 
 - ROOT Forumの承認後、利用者の依頼に応じてログイン・返信可否を確認し、juangburgos向け下書きを公開返信用に短縮する。実際の投稿は対象と文面に対する利用者の指示に従う。
 - アプリ生成ワークフローと `work-templates` のREADME紹介、Anker Layoutの公開はGitHubへ反映済み。今回の公開依頼に追加作業はない。
