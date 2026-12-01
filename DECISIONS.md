@@ -52,7 +52,7 @@
 ### 8. SitesからGitHub公開用への更新
 
 - 2026-11-12の構成変更後の正本・公開先の対応は `PUBLICATION_MAP.md` を参照する。以下の旧ディレクトリー名による対応は構成変更前の記録であり、現在は `tools/` または `workflows/` の配下に置く。
-- 利用者の指定により、GitHub公開用の更新元は `/Users/sugita/Sites` とする。個別ツールの開発元が別にあっても、この同期作業で任意の開発途中の版へ切り替えない。
+- 開発は `src` など各プロジェクトの作業領域で行い、配布する日本語版を `~/Sites` に置いてローカル・社内向けに公開する。外部配布に選んだものは `~/Sites` の配布版から GitHub に取り込み、対応する英語版とともに公開する。更新の手間はかかるが、どの版をどこまで配布したかを置き場所で確認できる。
 - 既存の配置へ対応させる。`tools/qtcling` は `cling/`、`tools/genpdf` は `markdown/`、`technical-document/app-generation-workflow` は `app-generation-workflow/`、`tools/whiteboard` の現行ソースZIPは `whiteboard/whiteboard-app/` に対応する。
 - 同期前にGitHubの最新履歴を取得し、正本の現行ファイル・配布ページ・ZIP内容・既存公開版を照合する。更新日時やファイル名だけで一括上書きしない。
 - 正本で新しくなった内容を反映し、公開用の英訳・汎用パス・管理記録は保持する。日本語の変更に関係する英語文書も更新する。Sitesの旧ZIPで公開用の新しい機能や実装対応済み文書を巻き戻さない。

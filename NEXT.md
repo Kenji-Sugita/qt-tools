@@ -7,10 +7,11 @@
 
 ## 現在の状態
 
-- 2026-12-01 に GitHub 公開用の英語化対象179件をそろえた。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
+- 2026-12-01 に英語版179件をコミット `22c96fb` で GitHub に公開し、リモートの `main` と一致することを確認した。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
   - [NEXT.md 実践ガイドの英語原稿](workflows/work-templates/next_md_practice_guide.en.md)と[英語 PDF](workflows/work-templates/next_md_practice_guide.en.pdf)を追加した。英語 PDF は全体で74タイトル・77ファイル。Whiteboard とアプリ生成ワークフローが共有する3タイトルは両方の配布先に置いた。
   - 英語の配布 ZIP は QStringView、仕様三点セット、一般業務向け AI 練習帳、VuStereo の4件。残りの資料には、テンプレート、セミナーの進行資料、ツールの操作例・早見表などがある。
   - 対象179件の英語版がそろい、英語化に伴う文書・PDF・索引のリポジトリー内参照1,250件と、英語 ZIP 4件の CRC を確認した。
+  - 公開後、Safari で英語 README から資料一覧をたどり、実践ガイドの英語 PDF の表紙「A Practical Guide to NEXT.md」が表示されることを確認した。ログインせずに取得した日英 README、資料一覧、英語 PDF の4ファイルは、コミット内の内容と全バイト一致した。
 
 - 2026-11-29: Sites 正本 `618894e` から選定した3件を取り込み、日英 README・各索引・`PUBLICATION_MAP.md` を更新した。
   - [qjs](tools/qjs/README.md) を QML Tools に追加。配布 ZIP、ソース、JavaScript と QML のサンプル各10本、利用ガイドと比較資料の英訳を収録した。展開時の補正はテスト説明書の相対リンク1か所。macOS ARM64・Qt 6.12.0 でビルドし、統合テスト1件が成功した。
@@ -110,15 +111,12 @@
 
 ## 次にやること
 
-- 公開の依頼があれば、英語版を収録したコミットを GitHub へ push し、リモートの `main` と一致することを確認する。トップ README から英語版一覧と実践ガイドの英語 PDF を開いて確認する。
-
 - ROOT Forumの承認後、利用者の依頼に応じてログイン・返信可否を確認し、juangburgos向け下書きを公開返信用に短縮する。実際の投稿は対象と文面に対する利用者の指示に従う。
 - アプリ生成ワークフローと `work-templates` のREADME紹介、Anker Layoutの公開はGitHubへ反映済み。今回の公開依頼に追加作業はない。
 - 次の依頼時はGitの状態と該当ツールのSites正本を確認する。追加の実機・環境別検証を行う場合は `backlog.md` の条件を参照する。
 
 ## 未完了
 
-- 12月1日にそろえた英語版はローカルでの検証まで完了。GitHub への反映は公開指示待ち。
 - ROOT Forumへの紹介は承認待ちで未投稿。メール2通も宛先未確認のため未送信。YouTubeへの今回の紹介は完了。
 - 構成変更の実装・検証は完了。GitHubへの反映結果は今回のコミットとリモートの `main` で確認する。未解決リンクなど既存の課題は `backlog.md` を参照する。
 
