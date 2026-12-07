@@ -7,6 +7,12 @@
 
 ## 現在の状態
 
+- 2026-12-07: Sites正本 `102faf4`（配布物の更新は `5c894d4`）から Work Templates の既公開資料を同期し、コミット `e2e0ad7` で GitHub の `main` へ反映した。
+  - [work-templates](workflows/work-templates/README.md) の日英テンプレート・README・利用ガイド・改善履歴と、実践ガイドの英語原稿・日英PDFを更新した。複数ホスト間の引き継ぎで実機のホスト名を記録・照合し、バックアップの保存先・対象ホスト・確認日時を記録するルールを反映した。
+  - 公開用の汎用コピー手順、既存の英訳・補足を保持した。実践ガイドの日本語PDFは正本からコピー、英語PDFは既存の生成手順で再生成した。未収録の利用ガイドPDF・ZIPやSitesのHTML・検索索引は追加していない。
+  - pooh.local で正本との6ファイルの全バイト一致、ローカルリンク10件、日英PDF各22ページの全ページ描画・一覧確認と変更箇所（8ページ）の拡大確認、英語版の目次ページ番号、差分の空白を確認した。文書のみの更新のためツールの再ビルド・実機試験は行っていない。
+  - push後にリモートの `main` とコミットの一致、およびログインせず取得した日英の共通ルール・NEXTテンプレート・実践ガイドPDFの計6ファイルの全バイト一致を確認した。公開済み資料の今回の同期に未完了はない。詳細は [同期検証記録](verification/sites-sync-20261207/README.md) と [PUBLICATION_MAP.md](PUBLICATION_MAP.md) を参照する。
+
 - 2026-12-01 に英語版179件をコミット `22c96fb` で GitHub に公開し、リモートの `main` と一致することを確認した。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
   - [NEXT.md 実践ガイドの英語原稿](workflows/work-templates/next_md_practice_guide.en.md)と[英語 PDF](workflows/work-templates/next_md_practice_guide.en.pdf)を追加した。英語 PDF は全体で74タイトル・77ファイル。Whiteboard とアプリ生成ワークフローが共有する3タイトルは両方の配布先に置いた。
   - 英語の配布 ZIP は QStringView、仕様三点セット、一般業務向け AI 練習帳、VuStereo の4件。残りの資料には、テンプレート、セミナーの進行資料、ツールの操作例・早見表などがある。
