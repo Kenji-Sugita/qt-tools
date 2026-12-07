@@ -1,0 +1,43 @@
+{
+  "sites_commit": "102faf45b59c2a3223d37e6c76f60ecf97b77ed1",
+  "matching_files": {
+    "AGENTS.next.md": {
+      "source": "work-templates/AGENTS.next.md",
+      "sha256": "486250899dea8f28b4388a7acc1055f855e150642d091be3c8d3cf00d8c92010"
+    },
+    "NEXT.md": {
+      "source": "work-templates/NEXT.md",
+      "sha256": "f2c5c1981f6defba5f89d5d0b8bfdbbf5ae474c3f15c227c78ada57d456ec9d3"
+    },
+    "NEXT_HISTORY.md": {
+      "source": "work-templates/NEXT_HISTORY.md",
+      "sha256": "117b98f25ab8f4581dc9984a27ffbc56093cdee6c0a5ad7a46a657082461d47c"
+    },
+    "DECISIONS.md": {
+      "source": "work-templates/DECISIONS.md",
+      "sha256": "bbe874b5ee4fc1fb8fba3cdfda23071d8037e141de61be8ffdfc3c9f60a86548"
+    },
+    "backlog.md": {
+      "source": "work-templates/backlog.md",
+      "sha256": "b01ac2929b7b6f09448bf395bd2dbb547b7a0810a20e7903702bf1a4c20f6af8"
+    },
+    "next_md_practice_guide.pdf": {
+      "source": "tools/work-templates/next_md_practice_guide.pdf",
+      "sha256": "695cf2225cee6188fb24fe68b1b43ef55067ee8ec1b07e60dcd26d79307f072e"
+    }
+  },
+  "pdfs": {
+    "next_md_practice_guide.pdf": {
+      "pages": 22,
+      "outline_items": 0,
+      "sha256": "695cf2225cee6188fb24fe68b1b43ef55067ee8ec1b07e60dcd26d79307f072e"
+    },
+    "next_md_practice_guide.en.pdf": {
+      "pages": 22,
+      "outline_items": 0,
+      "sha256": "7e00c1a91f87d4efa29f5820d70ae71173703019eb7a95fba9bded0290486ae8"
+    }
+  },
+  "local_link_count": 10,
+  "existing_unresolved_links": []
+}

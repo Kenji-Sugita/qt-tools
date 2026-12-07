@@ -1,6 +1,6 @@
 # How the NEXT.md Template Evolved
 
-This document traces changes to the `work-templates/NEXT.md` template. Dates and changes come from Git history. The reasons and adoption plan for September 19, 2026, come from the discussion in which those improvements were made. Written October 30, 2026, this account covers changes to NEXT.md through `2af019b`.
+This document traces changes to the `work-templates/NEXT.md` template. Dates and changes come from Git history. The reasons and adoption plan for September 19, 2026, come from the discussion in which those improvements were made. Written October 30, 2026; last updated December 7, 2026.
 
 ## April 25, 2026 — First version
 
@@ -111,3 +111,7 @@ git show 2af019b -- NEXT.md
 ```
 
 This document explains how the template evolved. For current operations, follow the instructions in `~/AGENTS.next.md`, referenced at the beginning of NEXT.md.
+
+## December 7, 2026: Identify the target host in device-specific records
+
+The Current State section now instructs users to include the host name verified on the actual device for host-specific operations and measurements. This helps someone resuming work on another host identify where the results were obtained.

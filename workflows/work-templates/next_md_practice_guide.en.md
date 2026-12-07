@@ -7,7 +7,7 @@ genpdf:
     Basic and advanced practice
   author: Kenji Sugita
   version: 0.1
-  date: 2026-11-13
+  date: 2026-12-07
   font_size: 11pt
   page_numbers: true
   table:
@@ -255,6 +255,8 @@ If the interface indicates compaction, ask “Read NEXT.md” before continuing.
 
 ## Resume on another host or with another AI
 
+For host-specific work and measurements, verify the host name with `hostname` on the target device and match it when resuming. Mark older unidentified records "Target host unconfirmed". Record each backup’s location, target host, and verification date and time.
+
 Commit the deliverables and the three work records, push them to the shared Git repository, and fetch them on the other host. Match what you share and the access permissions to the intended audience.
 
 ```text
@@ -280,7 +282,7 @@ Tell the recipient where the workspace is, where to start reading, which checks 
 
 > Get the weekly-report repository and start with NEXT.md. Valid input has been checked, but invalid dates remain to be checked. The decision to keep the data local is in DECISIONS.md.
 
-Make sure the recipient can access the references. A document that exists only in your home directory or a link visible only to the sender cannot substantiate a handoff on its own.
+Ensure the recipient can access the references; a private home-directory file or sender-only link is insufficient.
 
 <div class="page-break"></div>
 

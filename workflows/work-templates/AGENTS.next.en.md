@@ -9,6 +9,12 @@ However, "Reminders at Work Milestones" also applies when the user has not reque
 - When asked to update `NEXT.md`, also read `DECISIONS.md` and `backlog.md`, and update all three as needed to reflect the current work state. Complete the checks, classification, updates, validation, and reporting below.
 - The user does not need to list `DECISIONS.md` and `backlog.md` in the request.
 
+## Handoffs Across Hosts
+
+- For host-specific states and operations, such as disk capacity, device settings, or local validation results, verify the host name on the actual target host using a command such as `hostname` and include it in the relevant heading or entry. You may omit the host name for work common to all hosts.
+- When resuming host-specific operations, match the host recorded in the notes to the host on which you will act. Treat completion records and measurements from another host as results for that host only. If older records do not identify the target, mark it as "Target host unconfirmed" and verify it before proceeding.
+- For backup records, include the storage location, the host whose data was verified, and when it was verified. Even if hosts share an external drive, the restore history of one host does not establish whether another host has a backup.
+
 ## Checks Before Updating
 
 Before updating, review Git diffs, recent commits, all three work management files, and related documents.
