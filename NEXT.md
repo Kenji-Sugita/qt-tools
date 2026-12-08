@@ -7,7 +7,8 @@
 
 ## 現在の状態
 
-- 2026-12-09、papi3 で [Work Templates](workflows/work-templates/README.md) の12月9日版を公開用リポジトリーに取り込んだ。既存案件を初めて整理する依頼例と、その後の通常更新の方法は[日本語の利用ガイド](workflows/work-templates/USER_GUIDE.md)にある。英語版は [User Guide](workflows/work-templates/USER_GUIDE.en.md)。
+- 2026-12-09、[Work Templates の12月9日版](https://github.com/Kenji-Sugita/qt-tools/tree/151d5a315b6a899cc4daf3cfbf983e78b2834920/workflows/work-templates) をコミット `151d5a3` で GitHub の `main` に公開した。ログインせずに取得した全17ファイルが公開コミットとバイト単位で一致し、日英のREADMEと利用ガイドで、既存案件を初めて整理する依頼例と以後の通常更新の方法が表示されることを確認した。
+  - 次の改訂は、Sites の正本に変更が入ったときに [PUBLICATION_MAP.md](PUBLICATION_MAP.md) の対応表から再開する。今回の説明は[日本語の利用ガイド](workflows/work-templates/USER_GUIDE.md)と[英語の利用ガイド](workflows/work-templates/USER_GUIDE.en.md)を参照する。
   - 日英のテンプレート・改善履歴・README・利用ガイド・実践ガイドに、着手待ちの再開条件、版や日程が変わった際の旧指示の照合、検証詳細の参照方法を反映した。日本語の共通ルール・NEXTテンプレート・改善履歴と実践ガイドPDFは Sites の正本・配布版とバイト単位で一致した。実践ガイドは日英とも全22ページで、改訂箇所は9ページ。[テンプレートの改善履歴](workflows/work-templates/NEXT_HISTORY.md)
 
 - 2026-12-08: papi3 で Sites 正本 `a8e9680` の新規資料 [未決事項を解消してから実行する――仕様先行型AI活用法](docs/development/spec-first-ai-workflow/README.md) を利用者の依頼により収録した。
@@ -76,7 +77,7 @@
   - 移動した3,090ファイル中3,088件はGitの内容が同一。残る2件は参照修正のみで、実装・CMake・PDF・ZIPは保持した。正本は移動せず、対応は `PUBLICATION_MAP.md` に記録した。
   - 日英の一覧（18ツール・3ワークフロー）、新規案内のローカルリンク・見出し参照、既存ファイルの保持を確認した。既存の未解決Markdownリンク70件は増えていない。
   - macOS arm64 / Qt 6.11.2でAnker Layoutとicppを新配置からビルド。Anker Layoutのoffscreen CTest 1件、icppの統合・MCP・ソース構成CTest 3件がすべて成功した。全ツール・別OS・手動GUIを再検証したものではない。
-  - 利用者からコミット・pushまで依頼された。今回の構成変更と本管理記録を同じコミットで扱い、反映先はGitHubの `main` とする。既存の未追跡 `release-order.txt` は対象外として保持する。
+  - 利用者からコミット・pushまで依頼された。構成変更と管理記録を `53da469` に保存し、GitHubの `main` へ反映した。既存の未追跡 `release-order.txt` は対象外として保持する。
 
 - 2026-11-12: `work-templates` のトップ紹介と Anker Layout の公開を完了した。
   - トップの日英READMEへ「Featured: Work Templates」を追加し、3ファイルの役割、開始・更新・再開の流れ、人とAIの役割を説明した。コピー手順は既存ファイルを上書きしない案内を日英で揃えた。`c867697` でコミット・push済みで、SafariのGitHub画面でも追加節の表示を確認した。
@@ -145,7 +146,7 @@
 ## 未完了
 
 - ROOT Forumへの紹介は承認待ちで未投稿。メール2通も宛先未確認のため未送信。YouTubeへの今回の紹介は完了。
-- 構成変更の実装・検証は完了。GitHubへの反映結果は今回のコミットとリモートの `main` で確認する。未解決リンクなど既存の課題は `backlog.md` を参照する。
+- 未解決リンクなど既存の課題は [backlog.md](backlog.md) を参照する。
 
 ## 触るファイル
 
