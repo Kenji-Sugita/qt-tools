@@ -1,8 +1,8 @@
 # English editions / 英語版一覧
 
-This index pairs the 179 publications in the English localization project with their Japanese editions. Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
+This index pairs the 180 publications with their Japanese editions. Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
 
-英語化の対象179件を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
+英語化した180件を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
 
 [Qt Tools (English)](../../README.en.md) · [Qt Tools（日本語）](../../README.md)
 
@@ -18,6 +18,7 @@ This index pairs the 179 publications in the English localization project with t
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| Resolve Open Questions Before Execution: A Specification-First Approach to Using AI | [PDF](../../docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.en.pdf) · [Markdown](../../docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.en.md) | [PDF](../../docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.pdf) · [Markdown](../../docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.md) |
 | Nondeterminism in AI Code Generation | [PDF](../../docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.en.pdf) · [Markdown](../../docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.en.md) | [PDF](../../docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.pdf) |
 | QStringView and Related Views | [PDF](../../docs/development/qstringview/qstringview_and_related_views.en.pdf) · [Markdown](../../docs/development/qstringview/qstringview_and_related_views.en.md) | [PDF](../../docs/development/qstringview/qstringview_and_related_views.pdf) |
 | Configure Codex CLI to Use the Qt Creator MCP Server | [PDF](../../docs/development/qtcreator-mcp/qtcreator-mcp-codex-setup.en.pdf) · [Markdown](../../docs/development/qtcreator-mcp/qtcreator-mcp-codex-setup.en.md) | [PDF](../../docs/development/qtcreator-mcp/qtcreator-mcp-codex-setup.pdf) |

@@ -16,6 +16,8 @@ Browse by topic, then follow links to project guides. Documents have one home; i
 
 ## Featured Publications
 
+- [Resolve Open Questions Before Execution: A Specification-First Approach to Using AI](development/spec-first-ai-workflow/README.en.md)
+
 - [QStringView and Related Views (guide with Qt/C++ examples)](development/qstringview/README.en.md)
 
 - [Where Programmer Value Moves in the AI Era](perspectives/programmer-value/README.en.md)

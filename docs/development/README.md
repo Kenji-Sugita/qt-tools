@@ -4,6 +4,8 @@
 
 ## 公開資料
 
+- [未決事項を解消してから実行する――仕様先行型AI活用法](spec-first-ai-workflow/README.md)
+
 - [QStringView と関連ビュー](qstringview/README.md) — 文字列・バイト列を扱う Qt 6 のビュー型について、参照先の寿命や API の引数の選び方を学べます。
 
 - [Qt Creator MCP Serverの導入・設定・操作](qtcreator-mcp/README.md)

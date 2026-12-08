@@ -45,6 +45,7 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 | `tools/qjs/` | [tools/qjs/](tools/qjs/) | 新規 / New |
 | `technical-document/qstringview/` | [docs/development/qstringview/](docs/development/qstringview/) | 新規 / New |
 | `tools/latest/` | [tools/latest/](tools/latest/) | 新規 / New |
+| `technical-document/human-in-the-loop/` | [docs/development/spec-first-ai-workflow/](docs/development/spec-first-ai-workflow/) | 新規 / New |
 
 ## 同期・移行時の注意 / Synchronization and Migration
 
@@ -77,3 +78,5 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 
 - 2026-12-07: Work Templates の複数ホスト間の引き継ぎルールを Sites `5c894d4` から同期。公開用の汎用コピー手順と利用ガイドの既存補足を保持し、日英の実践ガイドPDFを更新した。既公開の資料に限定し、未収録の利用ガイドPDF・ZIPは追加していない。[検証記録 / Verification](verification/sites-sync-20261207/README.md)
 - The host-identification and backup-record rules are synchronized in both languages, including the practical-guide PDFs. Repository-specific instructions remain intact; previously unbundled user-guide PDFs and ZIPs are not newly added.
+
+- 2026-12-08: 仕様先行型AI活用法のPDFはSites `a8e9680` の配布物を保持し、日本語MarkdownはSitesの検証記録とSHA-256が一致した制作元 `~/prj/ai/Human-in-the-loop/` から収録した。英語原稿・PDFを公開用に追加した。 / The Japanese PDF is the unchanged Sites distribution; the Japanese Markdown is from the authoring directory and matches the recorded source hash. The English Markdown and PDF are public-repository additions. [検証記録 / Verification](verification/sites-sync-20261208/README.md).
