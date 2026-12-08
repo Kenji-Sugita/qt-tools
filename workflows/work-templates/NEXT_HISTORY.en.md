@@ -1,6 +1,6 @@
 # How the NEXT.md Template Evolved
 
-This document traces changes to the `work-templates/NEXT.md` template. Dates and changes come from Git history. The reasons and adoption plan for September 19, 2026, come from the discussion in which those improvements were made. Written October 30, 2026; last updated December 7, 2026.
+This document traces changes to the `work-templates/NEXT.md` template. Dates and changes come from Git history. The reasons and adoption plan for September 19, 2026, come from the discussion in which those improvements were made. Written October 30, 2026. Last updated December 9, 2026.
 
 ## April 25, 2026 — First version
 
@@ -115,3 +115,7 @@ This document explains how the template evolved. For current operations, follow 
 ## December 7, 2026: Identify the target host in device-specific records
 
 The Current State section now instructs users to include the host name verified on the actual device for host-specific operations and measurements. This helps someone resuming work on another host identify where the results were obtained.
+
+## December 9, 2026 — Check next actions and waiting tasks at each update
+
+The opening now shows where work stands and what to do next. For a waiting task, the record says what must happen before it can resume. When a version, schedule, or completion status changes, the same update corrects outdated instructions under Next Actions and Incomplete Items. If the details of completed work can be traced elsewhere, the record keeps the conclusion and a reference. The existing “Protecting Information” rules apply to material from other projects and lengthy repetition.

@@ -137,10 +137,10 @@ review Git changes, recent commits, and related documents, and update all three 
 The normal update flow is:
 
 1. Reflect completed work in source, README, CHANGELOG, Git commits, or similar records.
-2. Update the current state and immediate work in `NEXT.md`.
+2. At the start of `NEXT.md`, state where work stands and what to do next. If a task is waiting, say what must happen before it can resume.
 3. Record new design decisions in `DECISIONS.md`.
 4. Move outstanding or deferred work outside the immediate scope to `backlog.md`.
-5. Check diffs and references, and run `git diff --check` if possible.
+5. When a version, schedule, or completion status changes, check Next Actions and Incomplete Items and correct any outdated instructions. Review the diff and references, and run `git diff --check` if possible.
 
 ## Major Reorganization
 

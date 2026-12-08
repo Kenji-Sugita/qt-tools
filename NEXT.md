@@ -7,10 +7,13 @@
 
 ## 現在の状態
 
+- 2026-12-09、papi3 で [Work Templates](workflows/work-templates/README.md) の12月9日版を公開用リポジトリーに取り込んだ。ローカルでの同期と検証は完了。次は GitHub 公開の依頼を受けた時点で `main` へ反映する。
+  - 日英のテンプレート・改善履歴・README・利用ガイド・実践ガイドに、着手待ちの再開条件、版や日程が変わった際の旧指示の照合、検証詳細の参照方法を反映した。日本語の共通ルール・NEXTテンプレート・改善履歴と実践ガイドPDFは Sites の正本・配布版とバイト単位で一致した。実践ガイドは日英とも全22ページで、改訂箇所は9ページ。[テンプレートの改善履歴](workflows/work-templates/NEXT_HISTORY.md)
+
 - 2026-12-08: papi3 で Sites 正本 `a8e9680` の新規資料 [未決事項を解消してから実行する――仕様先行型AI活用法](docs/development/spec-first-ai-workflow/README.md) を利用者の依頼により収録した。
   - 日本語PDFはSites配布版、日本語Markdownは制作元 `~/prj/ai/Human-in-the-loop/` から収録し、Sitesの検証記録のSHA-256と一致することを確認した。英語本文・PDFと日英READMEを追加し、文書一覧・開発カテゴリーの日英索引、PUBLICATION_MAP、英語版一覧（180件）を更新した。
   - 日英各13ページを全ページ描画・一覧確認し、英語版の図2件は拡大確認した。10章・表・図・プロンプトテンプレートの構成を照合し、追加リンクと差分の空白を確認した。詳細は [同期検証記録](verification/sites-sync-20261208/README.md)。Sites自体は変更していない。
-  - GitHub の12月7日同期済みコミットと papi3 の移行記録をマージコミット `3fcfba3` に統合した。今回の新規資料と管理記録は同じコミットに収録する。pushは未実施。
+  - GitHub の12月7日同期済みコミットと papi3 の移行記録をマージコミット `3fcfba3` に統合した。新規資料と管理記録は `a27dff4` に収録し、12月9日に GitHub の `main` がこのコミットを指すことを確認した。
   - Sitesの `102faf4` から `a8e9680` までの配布資料の更新は今回の新規資料のみで、既公開資料の追加同期は不要。未追跡 `release-order.txt` は対象外として保持する。
 
 - 2026-12-07: Sites正本 `102faf4`（配布物の更新は `5c894d4`）から Work Templates の既公開資料を同期し、コミット `e2e0ad7` で GitHub の `main` へ反映した。
@@ -129,13 +132,14 @@
 
 ## 次にやること
 
+- 12月9日版の Work Templates を公開する依頼があれば、ローカルと GitHub の `main` の差分を確認して push し、公開先の日英テンプレートと実践ガイドPDFを照合する。
 - poohも同じ配置へ手動移行する予定。実施状況は未確認。このホストでの移動完了をpoohでの完了と扱わない。
   - 親 `~/prj` の除外設定は、そのリポジトリーのコミットをpush・poohでpullして反映する。qt-toolsの管理記録は別リポジトリーなので、別途同期する。今回の記録・コミット作業ではpushしない。
   - poohで移動先が存在しないことと作業状態を確認し、`mv ~/prj/zenn/qt-tools ~/prj/qt-tools` で移動する。worktreeがある場合は新しい場所で `git worktree repair` を実行する。
   - pooh側のPATH・Codex設定などに旧パスがあれば修正する。これらの設定とディレクトリー自体の移動はGitのpullだけでは反映されない。最後に `git -C ~/prj/qt-tools status` とworktreeの参照を確認する。
 
 - ROOT Forumの承認後、利用者の依頼に応じてログイン・返信可否を確認し、juangburgos向け下書きを公開返信用に短縮する。実際の投稿は対象と文面に対する利用者の指示に従う。
-- アプリ生成ワークフローと `work-templates` のREADME紹介、Anker Layoutの公開はGitHubへ反映済み。今回の公開依頼に追加作業はない。
+- アプリ生成ワークフローと `work-templates` のトップREADMEでの紹介、Anker Layoutの公開はGitHubへ反映済み。
 - 次の依頼時はGitの状態と該当ツールのSites正本を確認する。追加の実機・環境別検証を行う場合は `backlog.md` の条件を参照する。
 
 ## 未完了

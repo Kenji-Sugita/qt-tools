@@ -7,7 +7,7 @@ genpdf:
     Basic and advanced practice
   author: Kenji Sugita
   version: 0.1
-  date: 2026-12-07
+  date: 2026-12-09
   font_size: 11pt
   page_numbers: true
   table:
@@ -316,9 +316,9 @@ Check the home directory's username, paths on other hosts, and any separate repo
 
 ## “I've read it” leaves the next action unclear
 
-> Briefly explain what is complete, unverified, or undecided, and what we can do next. Organize the records if necessary.
+> How far have we got, and what should we do next? If we're waiting for an answer, what do we need to know before we can resume?
 
-If a record is long, make the route back to work clear while protecting standing decisions and constraints. Under the shared rules, age, date, or line count alone never justifies discarding important information.
+At each update, check that the opening tells the reader where work stands and what to do next. If a version, schedule, or completion status changes, correct any outdated instructions under Next Actions and Incomplete Items. If a document tracked in Git already contains the verification details, keep the conclusion and a reference in NEXT.md. If you find instructions for another project or lengthy repetition, follow “Protecting Information” in the shared rules.
 
 <div class="page-break"></div>
 

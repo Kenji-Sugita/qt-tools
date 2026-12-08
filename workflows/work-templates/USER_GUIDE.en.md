@@ -9,7 +9,7 @@ genpdf:
     with NEXT, backlog, and DECISIONS
   author: ""
   version: 1.0
-  date: 2026-12-07
+  date: 2026-12-09
   font_size: 11pt
   page_numbers: true
   table:
@@ -307,7 +307,8 @@ Review Git diffs, recent commits, related documents, and validation results to e
 
 ### 9.2 Organize the Three Files
 
-- Organize completed temporary items in `NEXT.md` and describe the next work state.
+- At the start of `NEXT.md`, state where work stands and what to do next. For each waiting task, say what must happen before it can resume.
+- When a version, schedule, or completion status changes, check Next Actions and Incomplete Items. For example, after distributing a new version, correct any instructions that still call for distributing the old one.
 - Store remaining long-term issues, problems, and deferred items in `backlog.md`.
 - Store policies, rationale, specifications, and constraints established during work in `DECISIONS.md`.
 
@@ -452,12 +453,13 @@ This leads to inconsistent updates. Choose an authoritative source and reference
 
 ## 15. Post-Update Checklist
 
-- [ ] `NEXT.md` alone explains the current state and next actions.
+- [ ] The opening of `NEXT.md` explains where work stands and what to do next. Each waiting task says what must happen before it can resume.
+- [ ] Next Actions and Incomplete Items agree with the current version, schedule, and completion status.
 - [ ] Illustrative entries in `NEXT.md` have been replaced with the minimum information needed to resume.
 - [ ] `~/AGENTS.next.md` is installed and consistent across hosts in use.
 - [ ] Issues not to be tackled immediately next time are separated into `backlog.md`.
 - [ ] Lasting decisions, rationale, specifications, and constraints are saved in `DECISIONS.md`.
-- [ ] Completion history and validation results have a traceable location.
+- [ ] The document or commit with the details of completed work has been checked. The handoff includes the conclusion needed to resume and a reference to that record.
 - [ ] Cross-file references are correct.
 - [ ] No information was deleted solely because of age.
 - [ ] Existing uncommitted changes and unrelated files were not changed.

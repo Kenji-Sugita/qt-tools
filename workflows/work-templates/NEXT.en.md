@@ -9,19 +9,19 @@ After copying this template to its destination, replace its contents with the mi
 
 - Describe the purpose of the work.
 - State what is complete and what remains.
-- Describe the current position.
+- Make clear from the opening where work stands and what to do next.
 - For host-specific operations or measurements, include the target host name verified on the actual device.
-- Limit detailed work history and validation logs to what is needed for the next decision.
+- Check the document or commit that records completed work. Include the conclusion needed to resume and a reference to that record.
 
 ## Next Actions
 
-- State what to do first next time.
+- State what to do first next time. If a task is waiting, say what must happen before it can resume.
 - Normally limit this to one or two items.
 - Even with multiple topics, include only the next step for each.
 
 ## Incomplete Items
 
-- Include only incomplete items needed for the next work decision.
+- Check Next Actions and Incomplete Items against the current version, schedule, and completion status. List what remains for next time.
 - Move detailed remaining work, problems, and deferred items to `backlog.md`.
 - Move information to retain as decisions or operating constraints to `DECISIONS.md`.
 
