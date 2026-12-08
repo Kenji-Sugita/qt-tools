@@ -7,7 +7,7 @@
 
 ## 現在の状態
 
-- 2026-12-09、papi3 で [Work Templates](workflows/work-templates/README.md) の12月9日版を公開用リポジトリーに取り込んだ。ローカルでの同期と検証は完了。次は GitHub 公開の依頼を受けた時点で `main` へ反映する。
+- 2026-12-09、papi3 で [Work Templates](workflows/work-templates/README.md) の12月9日版を公開用リポジトリーに取り込んだ。既存案件を初めて整理する依頼例と、その後の通常更新の方法は[日本語の利用ガイド](workflows/work-templates/USER_GUIDE.md)にある。英語版は [User Guide](workflows/work-templates/USER_GUIDE.en.md)。
   - 日英のテンプレート・改善履歴・README・利用ガイド・実践ガイドに、着手待ちの再開条件、版や日程が変わった際の旧指示の照合、検証詳細の参照方法を反映した。日本語の共通ルール・NEXTテンプレート・改善履歴と実践ガイドPDFは Sites の正本・配布版とバイト単位で一致した。実践ガイドは日英とも全22ページで、改訂箇所は9ページ。[テンプレートの改善履歴](workflows/work-templates/NEXT_HISTORY.md)
 
 - 2026-12-08: papi3 で Sites 正本 `a8e9680` の新規資料 [未決事項を解消してから実行する――仕様先行型AI活用法](docs/development/spec-first-ai-workflow/README.md) を利用者の依頼により収録した。
@@ -132,7 +132,7 @@
 
 ## 次にやること
 
-- 12月9日版の Work Templates を公開する依頼があれば、ローカルと GitHub の `main` の差分を確認して push し、公開先の日英テンプレートと実践ガイドPDFを照合する。
+- Work Templatesの次の改訂では、[公開中の版](https://github.com/Kenji-Sugita/qt-tools/tree/main/workflows/work-templates)とSitesの正本を照合し、日英のガイド・テンプレートへ更新内容を反映する。
 - poohも同じ配置へ手動移行する予定。実施状況は未確認。このホストでの移動完了をpoohでの完了と扱わない。
   - 親 `~/prj` の除外設定は、そのリポジトリーのコミットをpush・poohでpullして反映する。qt-toolsの管理記録は別リポジトリーなので、別途同期する。今回の記録・コミット作業ではpushしない。
   - poohで移動先が存在しないことと作業状態を確認し、`mv ~/prj/zenn/qt-tools ~/prj/qt-tools` で移動する。worktreeがある場合は新しい場所で `git worktree repair` を実行する。

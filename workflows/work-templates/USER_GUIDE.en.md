@@ -352,6 +352,12 @@ The AI does not include the reminder if the files are already up to date or ther
 
 In the target project's working environment, ask: "Update `NEXT.md` to reflect the current state of the work." The AI reads `~/AGENTS.next.md` as instructed at the beginning of `NEXT.md`, then checks Git diffs, recent commits, all three management files, and related documents. You do not need to list `backlog.md` and `DECISIONS.md` in the request.
 
+Install the latest shared rules from the repository as `~/AGENTS.next.md` on each host. Your project's existing `NEXT.md` keeps its contents until you ask the AI to update it. If past work has buried the next steps, ask the AI to organize it once:
+
+> Please organize the existing NEXT.md using the new rules. Put the next steps at the top, including what needs to happen before each waiting task can resume. For completed work, check that the details are available in a verification record or a Git commit, then keep the conclusion and a reference in NEXT.md.
+
+After that, or if the next steps are already clear at the top, “Please update NEXT.md” is enough. Summarizing completed work at each update keeps the file short enough to scan when you return.
+
 ### 10.4 Routine Updates and Prior Confirmation
 
 Adding information, moving items, and correcting the current state are routine updates.

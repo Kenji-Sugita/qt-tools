@@ -128,6 +128,14 @@ unresolved design decisions.
 
 Do not use it to store completion history, verification logs, or design decisions.
 
+## Applying the Updated Rules to an Existing Project
+
+Install the latest shared rules from the repository as `~/AGENTS.next.md` on each host. Your project's existing `NEXT.md` keeps its contents until you ask the AI to update it. If past work has buried the next steps, ask the AI to organize it once:
+
+> Please organize the existing NEXT.md using the new rules. Put the next steps at the top, including what needs to happen before each waiting task can resume. For completed work, check that the details are available in a verification record or a Git commit, then keep the conclusion and a reference in NEXT.md.
+
+After that, or if the next steps are already clear at the top, “Please update NEXT.md” is enough. Summarizing completed work at each update keeps the file short enough to scan when you return.
+
 ## Updating After Work
 
 Ask Codex to update `NEXT.md` to reflect the current state. The referenced
