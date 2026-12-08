@@ -85,6 +85,8 @@ instructions and read `~/AGENTS.next.md` first.
 
 ## Resuming Across Hosts
 
+Include the target host name with device settings and validation results, and check it against the host where work resumes. Mark records with an unknown target as "Target host unconfirmed". For backups, record the storage location, target host, and verification date and time together.
+
 - Track all three work-management files in Git so they can be retrieved from another host.
 - Place the same `AGENTS.next.md` in each host's home directory.
 - Prefer repository-relative references over absolute paths tied to a personal environment.

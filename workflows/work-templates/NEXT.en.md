@@ -10,6 +10,7 @@ After copying this template to its destination, replace its contents with the mi
 - Describe the purpose of the work.
 - State what is complete and what remains.
 - Describe the current position.
+- For host-specific operations or measurements, include the target host name verified on the actual device.
 - Limit detailed work history and validation logs to what is needed for the next decision.
 
 ## Next Actions

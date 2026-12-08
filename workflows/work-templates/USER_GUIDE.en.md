@@ -9,7 +9,7 @@ genpdf:
     with NEXT, backlog, and DECISIONS
   author: ""
   version: 1.0
-  date: 2026-09-19
+  date: 2026-12-07
   font_size: 11pt
   page_numbers: true
   table:
@@ -379,6 +379,10 @@ Receive a file-by-file report from the AI describing changes to `NEXT.md`, `back
 - Avoid host-specific absolute paths; use repository-relative paths wherever possible.
 
 ## 12. Sharing Across Hosts
+
+For device-specific operations, verify the host name on the target device using a command such as `hostname`. For example, record "Cleared the build cache on dev-a; 80 GB of free space." When resuming, check the host name against the machine where you will work. Mark older records with an unidentified target as "Target host unconfirmed". For work common to all hosts, the host name may be omitted.
+
+For backups, record the storage location, target host, and verification date and time. For example, after checking dev-a's restore history on a shared external drive, verify dev-b's backup separately.
 
 Track the three work management files in Git and make them accessible from other hosts.
 
