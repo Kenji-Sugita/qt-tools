@@ -6,7 +6,7 @@ Ten rules covering scope, permissions, Git, diffs, network destinations, and ext
 
 ## Documents
 
-- [codex_safe_usage_rules.en.md](codex_safe_usage_rules.en.md)
+- [codex_safe_usage_rules.en.md](codex_safe_usage_rules.en.md) · [PDF](codex_safe_usage_rules.en.pdf)
 
 ## Related Resources
 

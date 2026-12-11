@@ -1,8 +1,8 @@
 # English editions / 英語版一覧
 
-This index pairs the 180 publications with their Japanese editions. Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
+This index pairs 190 publications with their Japanese editions (180 previously indexed publications and ten existing guide pairs added with their PDFs). Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
 
-英語化した180件を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
+従来の180件とPDFを追加した既存ガイド10件（計190件）を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
 
 [Qt Tools (English)](../../README.en.md) · [Qt Tools（日本語）](../../README.md)
 
@@ -56,7 +56,7 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 | A Guide to Using Codex Safely at Work | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.en.pdf) · [Markdown](../../docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.en.md) | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.pdf) |
 | Supplement on Using Codex Safely on Windows | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide-windows.en.pdf) · [Markdown](../../docs/safety/codex-at-work/codex-safe-work-guide-windows.en.md) | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide-windows.pdf) |
 | Guide to Using Codex Safely at Work | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide.en.pdf) · [Markdown](../../docs/safety/codex-at-work/codex-safe-work-guide.en.md) | [PDF](../../docs/safety/codex-at-work/codex-safe-work-guide.pdf) |
-| Rules for Safe Personal Use of Generative AI | [Markdown](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.en.md) | [Markdown](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.md) |
+| Rules for Safe Personal Use of Generative AI | [PDF](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.en.pdf) · [Markdown](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.en.md) | [PDF](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.pdf) · [Markdown](../../docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.md) |
 
 ## docs / seminars
 
@@ -65,6 +65,12 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 | next-md-concurrency-slides | [PDF](../../docs/seminars/next-md/next-md-concurrency-slides.en.pdf) · [Markdown](../../docs/seminars/next-md/next-md-concurrency-slides.en.md) | [PDF](../../docs/seminars/next-md/next-md-concurrency-slides.pdf) |
 | Managing Work Context with NEXT.md | [PDF](../../docs/seminars/next-md/seminar_slides.en.pdf) · [Markdown](../../docs/seminars/next-md/seminar_slides.en.md) | [PDF](../../docs/seminars/next-md/seminar_slides.pdf) |
 | Work Context Management and NEXT.md | [PDF](../../docs/seminars/next-md/seminar_slides_guide.en.pdf) · [Markdown](../../docs/seminars/next-md/seminar_slides_guide.en.md) | [PDF](../../docs/seminars/next-md/seminar_slides_guide.pdf) |
+
+## tools / cutter
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| Cutter User Guide | [PDF](../../tools/cutter/USER_GUIDE.en.pdf) · [Markdown](../../tools/cutter/USER_GUIDE.en.md) | [PDF](../../tools/cutter/USER_GUIDE.pdf) · [Markdown](../../tools/cutter/USER_GUIDE.md) |
 
 ## tools / LaserPointer
 
@@ -152,11 +158,18 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| GenPDF User Guide | [PDF](../../tools/markdown/USER_GUIDE.en.pdf) · [Markdown](../../tools/markdown/USER_GUIDE.en.md) | [PDF](../../tools/markdown/USER_GUIDE.pdf) · [Markdown](../../tools/markdown/USER_GUIDE.md) |
 | Emacs Markdown Snippet Guide | [Markdown](../../tools/markdown/EMACS_YASNIPPET_GUIDE.en.md) | [Markdown](../../tools/markdown/EMACS_YASNIPPET_GUIDE.md) |
 | Editor Snippets | [Markdown](../../tools/markdown/SNIPPETS.en.md) | [Markdown](../../tools/markdown/SNIPPETS.md) |
 | Vim Markdown Snippet Guide | [Markdown](../../tools/markdown/VIM_NEOSNIPPET_GUIDE.en.md) | [Markdown](../../tools/markdown/VIM_NEOSNIPPET_GUIDE.md) |
 | Introduction to Qt for Python | [Markdown](../../tools/markdown/examples/book.en.md) | [Markdown](../../tools/markdown/examples/book.md) |
 | slides | [Markdown](../../tools/markdown/examples/slides.en.md) | [Markdown](../../tools/markdown/examples/slides.md) |
+
+## tools / now
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| now User Guide | [PDF](../../tools/now/USER_GUIDE.en.pdf) · [Markdown](../../tools/now/USER_GUIDE.en.md) | [PDF](../../tools/now/USER_GUIDE.pdf) · [Markdown](../../tools/now/USER_GUIDE.md) |
 
 ## tools / objectselector
 
@@ -174,6 +187,7 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| Qeyes User Guide | [PDF](../../tools/qeyes/USER_GUIDE.en.pdf) · [Markdown](../../tools/qeyes/USER_GUIDE.en.md) | [PDF](../../tools/qeyes/USER_GUIDE.pdf) · [Markdown](../../tools/qeyes/USER_GUIDE.md) |
 | Codex Prompt Flow | [Markdown](../../tools/qeyes/CODEX_PROMPT_FLOW.en.md) | [Markdown](../../tools/qeyes/CODEX_PROMPT_FLOW.md) |
 | Selected AI Tools and Integrations | [PDF](../../tools/qeyes/docs/consulting/qeyes-ai-development/AI_TOOL_SELECTION.en.pdf) · [Markdown](../../tools/qeyes/docs/consulting/AI_TOOL_SELECTION.en.md) | [PDF](../../tools/qeyes/docs/consulting/qeyes-ai-development/AI_TOOL_SELECTION.pdf) |
 | architecture -> design Consulting Findings | [PDF](../../tools/qeyes/docs/consulting/qeyes-ai-development/ARCHITECTURE_TO_DESIGN.en.pdf) · [Markdown](../../tools/qeyes/docs/consulting/ARCHITECTURE_TO_DESIGN.en.md) | [PDF](../../tools/qeyes/docs/consulting/qeyes-ai-development/ARCHITECTURE_TO_DESIGN.pdf) |
@@ -202,10 +216,17 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 | verification complete from pdfs | [PDF](../../tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf) | [PDF](../../tools/qeyes/docs/pdf/verification-complete-from-pdfs.pdf) |
 | qeyes `<version>` Release Notes | [Markdown](../../tools/qeyes/docs/releases/ReleaseNote-template.en.md) | [Markdown](../../tools/qeyes/docs/releases/ReleaseNote-template.md) |
 
+## tools / qjs
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| QJS User Guide | [PDF](../../tools/qjs/USER_GUIDE.en.pdf) · [Markdown](../../tools/qjs/USER_GUIDE.en.md) | [PDF](../../tools/qjs/USER_GUIDE.pdf) · [Markdown](../../tools/qjs/USER_GUIDE.md) |
+
 ## tools / qmlprofileranalyzer
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| QML Profiler Analyzer User Guide | [PDF](../../tools/qmlprofileranalyzer/USER_GUIDE.en.pdf) · [Markdown](../../tools/qmlprofileranalyzer/USER_GUIDE.en.md) | [PDF](../../tools/qmlprofileranalyzer/USER_GUIDE.pdf) · [Markdown](../../tools/qmlprofileranalyzer/USER_GUIDE.md) |
 | Demo Procedure | [Markdown](../../tools/qmlprofileranalyzer/docs/DEMO_PROCEDURE.en.md) | [Markdown](../../tools/qmlprofileranalyzer/docs/DEMO_PROCEDURE.md) |
 | Executable Demo Procedure | [Markdown](../../tools/qmlprofileranalyzer/docs/EXECUTABLE_DEMO_PROCEDURE.en.md) | [Markdown](../../tools/qmlprofileranalyzer/docs/EXECUTABLE_DEMO_PROCEDURE.md) |
 | QML Profiler Format Notes | [Markdown](../../tools/qmlprofileranalyzer/docs/FORMAT.en.md) | [Markdown](../../tools/qmlprofileranalyzer/docs/FORMAT.md) |
@@ -216,6 +237,12 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 | Trace Comparison Guide | [Markdown](../../tools/qmlprofileranalyzer/docs/TRACE_COMPARISON_GUIDE.en.md) | [Markdown](../../tools/qmlprofileranalyzer/docs/TRACE_COMPARISON_GUIDE.md) |
 | qmlprofileranalyzer MCP Server Usage Notes | [Markdown](../../tools/qmlprofileranalyzer/docs/mcp_qmlprofileranalyzer_capabilities.en.md) | [Markdown](../../tools/qmlprofileranalyzer/docs/mcp_qmlprofileranalyzer_capabilities.md) |
 | Sample Trace Analysis Report | [PDF](../../tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.en.pdf) · [Markdown](../../tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.en.md) | [PDF](../../tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.pdf) |
+
+## tools / seminartimer
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| SeminarTimer User Guide | [PDF](../../tools/seminartimer/USER_GUIDE.en.pdf) · [Markdown](../../tools/seminartimer/USER_GUIDE.en.md) | [PDF](../../tools/seminartimer/USER_GUIDE.pdf) · [Markdown](../../tools/seminartimer/USER_GUIDE.md) |
 
 ## tools / tl
 
@@ -247,6 +274,7 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| Application Generation Workflow Guide (historical 0.1.0) | [PDF](../../tools/whiteboard/app-generation-workflow/USER_GUIDE.en.pdf) · [Markdown](../../tools/whiteboard/app-generation-workflow/USER_GUIDE.en.md) | [PDF](../../tools/whiteboard/app-generation-workflow/USER_GUIDE.pdf) · [Markdown](../../tools/whiteboard/app-generation-workflow/USER_GUIDE.md) |
 | Guide to GitHub Copilot Code Completion | [PDF](../../tools/whiteboard/docs/copilot_completion_guide.en.pdf) · [Markdown](../../tools/whiteboard/docs/copilot_completion_guide.en.md) | [PDF](../../tools/whiteboard/docs/copilot_completion_guide.pdf) |
 | Diagrams you can create with the MCP-enabled whiteboard | [Markdown](../../tools/whiteboard/docs/mcp_diagram_capabilities.en.md) | [Markdown](../../tools/whiteboard/docs/mcp_diagram_capabilities.md) |
 | Applying AI to Qt Development and Testing | [PDF](../../tools/whiteboard/docs/qt_ai_test_workflow_slides.en.pdf) · [Markdown](../../tools/whiteboard/docs/qt_ai_test_workflow_slides.en.md) | [PDF](../../tools/whiteboard/docs/qt_ai_test_workflow_slides.pdf) |
@@ -265,6 +293,7 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| CMake for Generative AI User Guide | [PDF](../../workflows/ai-cmake/USER_GUIDE.en.pdf) · [Markdown](../../workflows/ai-cmake/USER_GUIDE.en.md) | [PDF](../../workflows/ai-cmake/USER_GUIDE.pdf) · [Markdown](../../workflows/ai-cmake/USER_GUIDE.md) |
 | Codex Instructions for Creating and Updating CMakeLists.txt | [Markdown](../../workflows/ai-cmake/agents/AGENTS.cmake.en.md) | [Markdown](../../workflows/ai-cmake/agents/AGENTS.cmake.md) |
 | AGENTS.md | [Markdown](../../workflows/ai-cmake/agents/AGENTS.en.md) | [Markdown](../../workflows/ai-cmake/agents/AGENTS.md) |
 | Guide to Using the agents Directory | [Markdown](../../workflows/ai-cmake/agents/README.en.md) | [Markdown](../../workflows/ai-cmake/agents/README.md) |
@@ -308,5 +337,6 @@ This index pairs the 180 publications with their Japanese editions. Select a for
 
 | Publication | English edition | Japanese edition |
 |---|---|---|
+| Work Context Management User Guide | [PDF](../../workflows/work-templates/USER_GUIDE.en.pdf) · [Markdown](../../workflows/work-templates/USER_GUIDE.en.md) | [PDF](../../workflows/work-templates/USER_GUIDE.pdf) · [Markdown](../../workflows/work-templates/USER_GUIDE.md) |
 | How the NEXT.md Template Evolved | [Markdown](../../workflows/work-templates/NEXT_HISTORY.en.md) | [Markdown](../../workflows/work-templates/NEXT_HISTORY.md) |
 | A Practical Guide to NEXT.md | [PDF](../../workflows/work-templates/next_md_practice_guide.en.pdf) · [Markdown](../../workflows/work-templates/next_md_practice_guide.en.md) | [PDF](../../workflows/work-templates/next_md_practice_guide.pdf) |

@@ -23,4 +23,4 @@
 
 - Anker LayoutのGUI手動操作、Qt Cling／icppの対話例、macOS以外の環境は未検証。追加依頼があった場合は対象OS・Qt／Qt Cling／icppの版と確認項目を決める。PDF再生成・全ページ表示確認も、今回の配布物とのバイト照合とは分けて必要な対象を決める。
 - qeyesのmacOS復帰・モーダルダイアログの実機操作は今回未検証。Whiteboardはoffscreenの自動テストまでで、別OS・実媒体障害・電源断・手動GUI操作の追加確認は `tools/whiteboard/backlog.md` を参照する。
-- Sitesで既存の原稿・実装と一致したnow、tl、qmlprop、VuStereo、genpdf、ai-cmakeについて、PDFが未収録であるだけの追加はしていない。qmlprofileranalyzerの単体PDFも同様。PDFの生成・表示確認を追加する場合は、同期時のバイト照合とは分けて対象を決める。
+- 以前の同期では未収録PDFだけの追加を保留していたが、2026-12-11に利用者の依頼でnow、genpdf、ai-cmake、qmlprofileranalyzerを含むgenpdf形式の単独PDF25件を公開用に生成した（[検証記録](verification/genpdf-audit-20261211/README.md)）。tlとqmlpropはgenpdf設定フロントマターの対象外、VuStereoの日本語PDFは既存ZIP内の配布物を保持する。今後の追加生成・表示確認も、同期時のバイト照合とは分けて対象を決める。

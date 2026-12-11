@@ -11,8 +11,8 @@
 | Directory | Tool | Description |
 |---|---|---|
 | [app-generation-workflow](app-generation-workflow/app-generation-workflow/README.md) | App generation workflow | GUI アプリ開発を主眼とした、ドキュメント駆動の AI 開発ハーネスです。要求整理、仕様化、実装、テスト、レビューを文書でつなぎます |
-| [ai-cmake](ai-cmake/USER_GUIDE.md) | AI CMake instructions | 生成 AI が Qt 6 の `CMakeLists.txt` を生成・修正するための指示と検証環境です |
-| [work-templates](work-templates/README.md) | Work context templates | 作業状態・長期課題・設計判断を Markdown で分離して管理し、人、ホスト、AIセッションが変わっても作業を再開できるようにします |
+| [ai-cmake](ai-cmake/USER_GUIDE.md) | AI CMake instructions | 生成 AI が Qt 6 の `CMakeLists.txt` を生成・修正するための指示と検証環境です [PDF利用ガイド](ai-cmake/USER_GUIDE.pdf) |
+| [work-templates](work-templates/README.md) | Work context templates | 作業状態・長期課題・設計判断を Markdown で分離して管理し、人、ホスト、AIセッションが変わっても作業を再開できるようにします [PDF利用ガイド](work-templates/USER_GUIDE.pdf) |
 
 
 これらは、開発の進め方（app-generation-workflow）、ビルド定義の作り方（ai-cmake）、

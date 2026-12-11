@@ -1,5 +1,7 @@
 # Work Templates
 
+[PDF guide](USER_GUIDE.en.pdf)
+
 This directory contains document templates for starting new work or projects.
 They separate information needed to resume work, long-term outstanding tasks,
 and design decisions to keep `NEXT.md` manageable and prevent important decisions

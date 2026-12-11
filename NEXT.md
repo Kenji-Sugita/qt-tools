@@ -7,6 +7,12 @@
 
 ## 現在の状態
 
+- 2026-12-11: papi3 で genpdf形式の公開原稿と既存PDFを調査し、単独PDFが未収録だった25件（計247ページ）をgenpdfで生成した。日英の利用ガイド等と索引を更新し、[日英の資料一覧](verification/english-publications/README.md) は190件となった。
+  - Markdown702件のうちgenpdf形式181件を分類した。既存の単独・結合PDF、ZIP内PDFは保持し、雛形2件と記法検証用サンプル5件は配布物に追加しない。正本Sites・既存PDF・ZIP・原稿本文・実装は変更していない。
+  - 既存PDF158件とZIP内の重複を除く34件をテキスト抽出で調査し、docs配下46件の表紙・冒頭92ページを描画確認した。利用者もデスクトップで全PDFを確認し、問題なしと報告した。既存PDFを再生成する必要はない。iPadで一時的に見えたフロントマターは再現できず、キャッシュの可能性はあるが原因は未確定。
+  - 新規PDF全ページの描画・一覧確認、表紙のフロントマター非表示、追加リンク110件、差分の空白を確認した。生成・調査結果とSHA-256の一覧は [検証記録](verification/genpdf-audit-20261211/README.md) を参照する。
+  - 今回のPDF・索引・検証記録・管理記録をコミットする。pushは未実施。既存PDFについて追加対応は不要で、iPadで再発した場合のみ対象ファイルまたはURLを特定して照合する。
+
 - 2026-12-09、[Work Templates の12月9日版](https://github.com/Kenji-Sugita/qt-tools/tree/151d5a315b6a899cc4daf3cfbf983e78b2834920/workflows/work-templates) をコミット `151d5a3` で GitHub の `main` に公開した。ログインせずに取得した全17ファイルが公開コミットとバイト単位で一致し、日英のREADMEと利用ガイドで、既存案件を初めて整理する依頼例と以後の通常更新の方法が表示されることを確認した。
   - 次の改訂は、Sites の正本に変更が入ったときに [PUBLICATION_MAP.md](PUBLICATION_MAP.md) の対応表から再開する。今回の説明は[日本語の利用ガイド](workflows/work-templates/USER_GUIDE.md)と[英語の利用ガイド](workflows/work-templates/USER_GUIDE.en.md)を参照する。
   - 日英のテンプレート・改善履歴・README・利用ガイド・実践ガイドに、着手待ちの再開条件、版や日程が変わった際の旧指示の照合、検証詳細の参照方法を反映した。日本語の共通ルール・NEXTテンプレート・改善履歴と実践ガイドPDFは Sites の正本・配布版とバイト単位で一致した。実践ガイドは日英とも全22ページで、改訂箇所は9ページ。[テンプレートの改善履歴](workflows/work-templates/NEXT_HISTORY.md)
@@ -133,6 +139,7 @@
 
 ## 次にやること
 
+- 新規PDF25件の公開は利用者のpush指示を受けて行う。既存PDFはデスクトップで問題なしを確認済みのため再生成しない。iPadで同じ表示が再発した場合は対象URLを確認する。
 - Work Templatesの次の改訂では、[公開中の版](https://github.com/Kenji-Sugita/qt-tools/tree/main/workflows/work-templates)とSitesの正本を照合し、日英のガイド・テンプレートへ更新内容を反映する。
 - poohも同じ配置へ手動移行する予定。実施状況は未確認。このホストでの移動完了をpoohでの完了と扱わない。
   - 親 `~/prj` の除外設定は、そのリポジトリーのコミットをpush・poohでpullして反映する。qt-toolsの管理記録は別リポジトリーなので、別途同期する。今回の記録・コミット作業ではpushしない。

@@ -80,3 +80,6 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 - The host-identification and backup-record rules are synchronized in both languages, including the practical-guide PDFs. Repository-specific instructions remain intact; previously unbundled user-guide PDFs and ZIPs are not newly added.
 
 - 2026-12-08: 仕様先行型AI活用法のPDFはSites `a8e9680` の配布物を保持し、日本語MarkdownはSitesの検証記録とSHA-256が一致した制作元 `~/prj/ai/Human-in-the-loop/` から収録した。英語原稿・PDFを公開用に追加した。 / The Japanese PDF is the unchanged Sites distribution; the Japanese Markdown is from the authoring directory and matches the recorded source hash. The English Markdown and PDF are public-repository additions. [検証記録 / Verification](verification/sites-sync-20261208/README.md).
+
+- 2026-12-11: genpdf形式の既存原稿のうち単独PDF未収録の25件を、利用者の依頼により公開用リポジトリーでgenpdfから生成した。既存PDF・ZIP・正本は変更しない。既存の結合PDF、ZIP収録PDF、雛形、記法検証用サンプルは重複収録しない。生成範囲と正本との区別は[検証記録 / Verification](verification/genpdf-audit-20261211/README.md)を参照。
+- Public-repository PDFs were generated with genpdf for 25 previously unbundled documents; existing distributions, archives, and canonical sources remain unchanged. The linked verification record distinguishes new PDFs from the original distributions.

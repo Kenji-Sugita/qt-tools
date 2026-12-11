@@ -4,7 +4,7 @@
 
 人が使う場合は、まず次の文書を読む。
 
-- `USER_GUIDE.md`
+- [USER_GUIDE.md](USER_GUIDE.md) · [日本語PDF](USER_GUIDE.pdf) · [English PDF](USER_GUIDE.en.pdf)
 
 AI に作業前提を理解させる場合は、次の文書を読ませる。
 

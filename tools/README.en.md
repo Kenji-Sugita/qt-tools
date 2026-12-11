@@ -136,16 +136,16 @@ You can combine it with ObjectSelector or use it independently by passing any
 
 | Directory | Tool | Description |
 |---|---|---|
-| [qjs](qjs/README.en.md) | qjs | Try expressions and functions interactively in Qt’s JavaScript engine. Load a QML file and change properties to see how its bindings respond. |
+| [qjs](qjs/README.en.md) | qjs | Try expressions and functions interactively in Qt’s JavaScript engine. Load a QML file and change properties to see how its bindings respond. [PDF guide](qjs/USER_GUIDE.en.pdf) |
 | [qmlprop](qmlprop/README.en.md) | qmlprop | Inspect the properties, methods, enumerators, inheritance relationships, and other details of QML types. |
-| [qmlprofileranalyzer](qmlprofileranalyzer/README.en.md) | qmlprofileranalyzer | A command-line tool for analyzing QML Profiler `.qtd` and `.qzt` traces. Inspect summaries, hotspots, and event hierarchies, compare two traces, and convert between the two formats. |
+| [qmlprofileranalyzer](qmlprofileranalyzer/README.en.md) | qmlprofileranalyzer | A command-line tool for analyzing QML Profiler `.qtd` and `.qzt` traces. Inspect summaries, hotspots, and event hierarchies, compare two traces, and convert between the two formats. [PDF guide](qmlprofileranalyzer/USER_GUIDE.en.pdf) |
 
 ### Documents, Images and Diagrams
 
 | Directory | Tool | Description |
 |---|---|---|
-| [markdown](markdown/USER_GUIDE.en.md) | genpdf | Generate PDF documents and slides from Markdown. |
-| [cutter](cutter/USER_GUIDE.en.md) | cutter | Crop images using numeric parameters, with support for making backgrounds transparent. |
+| [markdown](markdown/USER_GUIDE.en.md) | genpdf | Generate PDF documents and slides from Markdown. [PDF guide](markdown/USER_GUIDE.en.pdf) |
+| [cutter](cutter/USER_GUIDE.en.md) | cutter | Crop images using numeric parameters, with support for making backgrounds transparent. [PDF guide](cutter/USER_GUIDE.en.pdf) |
 | [whiteboard](whiteboard/whiteboard-app/USER_GUIDE.en.md) | WhiteboardApp | A whiteboard for creating and editing explanatory diagrams, with support for multiple pages, PNG/SVG export, and MCP. [PDF guide](whiteboard/whiteboard-app/USER_GUIDE.en.pdf) |
 
 ### General-purpose Command-line Utilities
@@ -155,7 +155,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 | [dateorder](dateorder/USER_GUIDE.en.md) | younger / older | Check whether files are ordered by modification time. [PDF guide](dateorder/USER_GUIDE.en.pdf) |
 | [dtree](dtree/USER_GUIDE.en.md) | dtree | Display a directory structure as a tree with branch lines. [PDF guide](dtree/USER_GUIDE.en.pdf) |
 | [latest](latest/README.en.md) | latest | List regular files directly inside a directory by modification time. Print the newest file or select a range by rank. |
-| [now](now/USER_GUIDE.en.md) | now | Display the current date and time in various formats. |
+| [now](now/USER_GUIDE.en.md) | now | Display the current date and time in various formats. [PDF guide](now/USER_GUIDE.en.pdf) |
 | [tl](tl/USER_GUIDE.en.md) | tl | Automatically detect Japanese or English and translate into the other language. |
 
 ### Presentation and Seminar Tools
@@ -163,7 +163,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 | Directory | Tool | Description |
 |---|---|---|
 | [LaserPointer](LaserPointer/README.en.md) | LaserPointer | Highlight areas on screen with a laser spot, with dragging, cursor tracking, blinking, and trails. [PDF guide](LaserPointer/USER_GUIDE.en.pdf) |
-| [seminartimer](seminartimer/USER_GUIDE.en.md) | SeminarTimer | A timer that displays the time remaining for seminars, exercises, breaks, and similar activities. |
+| [seminartimer](seminartimer/USER_GUIDE.en.md) | SeminarTimer | A timer that displays the time remaining for seminars, exercises, breaks, and similar activities. [PDF guide](seminartimer/USER_GUIDE.en.pdf) |
 
 For creating explanatory diagrams and sharing them on screen, see WhiteboardApp under [Documents, Images and Diagrams](#documents-images-and-diagrams).
 
@@ -171,7 +171,7 @@ For creating explanatory diagrams and sharing them on screen, see WhiteboardApp 
 
 | Directory | Tool | Description |
 |---|---|---|
-| [qeyes](qeyes/README.en.md) | Qeyes | A desktop accessory that reimplements the classic Xeyes using Qt Widgets. |
+| [qeyes](qeyes/README.en.md) | Qeyes | A desktop accessory that reimplements the classic Xeyes using Qt Widgets. [PDF guide](qeyes/USER_GUIDE.en.pdf) |
 | [vu-stereo](vu-stereo/README.en.md) | VuStereo | Display macOS system audio playback levels on analog-style VU meters. [PDF guide](vu-stereo/USER_GUIDE.en.pdf) |
 
 

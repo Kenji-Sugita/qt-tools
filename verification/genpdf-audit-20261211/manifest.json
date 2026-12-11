@@ -1,0 +1,2268 @@
+{
+  "host": "papi3",
+  "base_commit": "47bbdbbff2b8727b548906bda55f72ce2f726830",
+  "origin_main": "151d5a315b6a899cc4daf3cfbf983e78b2834920",
+  "counts": {
+    "existing_same_stem": 97,
+    "new_genpdf_pdf": 25,
+    "rendered_example_not_installed": 5,
+    "existing_separate_directory": 17,
+    "existing_combined_document": 34,
+    "unfilled_template": 2,
+    "existing_zip": 1
+  },
+  "sources": [
+    {
+      "source": "docs/basics/ai-usage-tips/ai-usage-tips.en.md",
+      "sha256": "697b7cf2aa434c3310fae5646da9d436ddbe22e6a6c3215c616549526f84b6e9",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/ai-usage-tips/ai-usage-tips.en.pdf"
+    },
+    {
+      "source": "docs/basics/ai-usage-tips/ai-usage-tips.md",
+      "sha256": "96703b0bdc16a6541abe09dae3ce6567bbb2a0e5999624e4c2799193473ae4ce",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/ai-usage-tips/ai-usage-tips.pdf"
+    },
+    {
+      "source": "docs/basics/markdown-for-ai/markdown-for-ai.en.md",
+      "sha256": "ec6482986f606b16fdb14eee7fa06853e14e3ac6a9ceb99a49bcbb759d4f921a",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/markdown-for-ai/markdown-for-ai.en.pdf"
+    },
+    {
+      "source": "docs/basics/markdown-for-ai/markdown-for-ai.md",
+      "sha256": "fdb5a2b4b3feb54dd2ca0f1cc1f4a53fc743107701f4e0e30355b26b35db9668",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/markdown-for-ai/markdown-for-ai.pdf"
+    },
+    {
+      "source": "docs/basics/prompt-tips/prompt_tips.en.md",
+      "sha256": "95b87e8472b8d74fa65bcc06fd867785eec0f2d6b57d3ed588378dd913fbb565",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/prompt-tips/prompt_tips.en.pdf"
+    },
+    {
+      "source": "docs/basics/prompt-tips/prompt_tips.md",
+      "sha256": "c3695cfddd99e1675807cbe90d12408336af2e604e2d12ff367629ce209571ab",
+      "status": "existing_same_stem",
+      "pdf": "docs/basics/prompt-tips/prompt_tips.pdf"
+    },
+    {
+      "source": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.en.md",
+      "sha256": "1f661d243e91d93cf5cbf56cff818c4c4e191400d1a7ea58842b370b8d4d076c",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.en.pdf"
+    },
+    {
+      "source": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.md",
+      "sha256": "515855ca97b89a0c531a64b003a159f19cd7ea0d55e4d6344aa16dbcc820bc84",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.pdf"
+    },
+    {
+      "source": "docs/development/qstringview/qstringview_and_related_views.en.md",
+      "sha256": "4bbbb56ef81e1fc0354efb104167aee20ba66bc86730219311b804d26858b2d6",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/qstringview/qstringview_and_related_views.en.pdf"
+    },
+    {
+      "source": "docs/development/qstringview/qstringview_and_related_views.md",
+      "sha256": "5f09b2afd089226b8e201dfd4917bf39664ea3ba2aa2afc6f23b6c07dda8d869",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/qstringview/qstringview_and_related_views.pdf"
+    },
+    {
+      "source": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.en.md",
+      "sha256": "ca274f0ac5e4474cefb674670522af2ede26a70152584349f064e1a01eb02d9f",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.en.pdf"
+    },
+    {
+      "source": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.md",
+      "sha256": "aaa905ddea3f7ee96f82100bd975c06aabc07bb946dab7c10be40818bfd12bfb",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.en.md",
+      "sha256": "6d9907faf3a44e8c009a61bfd069b3d8e4e6287cb16e83a465550b4887abeaa5",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.en.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.md",
+      "sha256": "e3ba740727bacebcac1cd7fe4324815af12f611519b7dcf43463c3b16cfddae6",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/USER_GUIDE.en.md",
+      "sha256": "fa6b6a2af862803bf28f11982f5febef1091be9fdc8c70134abc55513a1e5dd4",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/USER_GUIDE.md",
+      "sha256": "23d4a60c371c724d7380470d27d18ed0ea7127e2c98de52541d811475992156c",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/USER_GUIDE.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.en.md",
+      "sha256": "592227d99053411764e0b6fa88a5845f994a826da123384055dd17f58e423b0d",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.en.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.md",
+      "sha256": "c31774ac1885715ba064e1816cedddcf15dbdc0ce8e63fd1742fea717153538e",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.en.md",
+      "sha256": "24e72a0aadbdc761b81cd3201fc673dfba3ad215256ab8422af81ccfdcc41223",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.en.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.md",
+      "sha256": "6d347edb9925184237754272e6ed64acf15fb4e012d4a446a0cb3c284d9d0dee",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.en.md",
+      "sha256": "e05533de3696ab56bd54cdafc790fe1f952e447ad5dedaa357450b9ececb24bb",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.en.pdf"
+    },
+    {
+      "source": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.md",
+      "sha256": "2dbf2006da3d368c0b6361bdebeb407bf0fbf3b9fafa0db46c84292ff653a89b",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.pdf"
+    },
+    {
+      "source": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.en.md",
+      "sha256": "ced8b149fd0c34c13001bb279345754f7d8878ce5724fa38a5bf42598fc941be",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.en.pdf"
+    },
+    {
+      "source": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.md",
+      "sha256": "666ec575316c2b43abfd8f056e1314000c106b578b813c6248002033c3484d99",
+      "status": "existing_same_stem",
+      "pdf": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.pdf"
+    },
+    {
+      "source": "docs/perspectives/programmer-value/programmer-value-change.en.md",
+      "sha256": "a6bc0c8a07a21e02d6c62a4415ab5059eebf46814871232e78aa07b2cd38e443",
+      "status": "existing_same_stem",
+      "pdf": "docs/perspectives/programmer-value/programmer-value-change.en.pdf"
+    },
+    {
+      "source": "docs/perspectives/programmer-value/programmer-value-change.md",
+      "sha256": "3fab940d8e74eabe5055fa70882ce3504a2513920134189f5476b675507d69ad",
+      "status": "existing_same_stem",
+      "pdf": "docs/perspectives/programmer-value/programmer-value-change.pdf"
+    },
+    {
+      "source": "docs/practice/ai-presentations/slide-for-ai.en.md",
+      "sha256": "e3c4d7a464cec4f8c18ab3190fa9fcaba6cad1065d7d117037b55c09d152dc9a",
+      "status": "existing_same_stem",
+      "pdf": "docs/practice/ai-presentations/slide-for-ai.en.pdf"
+    },
+    {
+      "source": "docs/practice/ai-presentations/slide-for-ai.md",
+      "sha256": "dbed96fd04b16df297243ee46d269d6541689d23abf23e355b78a0de8b7c8f07",
+      "status": "existing_same_stem",
+      "pdf": "docs/practice/ai-presentations/slide-for-ai.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.en.md",
+      "sha256": "b7845c5a53e338ae3cea02be39a7615068dd3282b0dd559004cc71e1be85d989",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.en.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.md",
+      "sha256": "65be8118c5c2e9399a20cc5bda4667f72bdd9250c81f6288fa9292e53d7862ff",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide-windows.en.md",
+      "sha256": "452e43663172a96c04e2817117401dc594fbca5b1edadb9c54ed82e551f60520",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide-windows.en.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide-windows.md",
+      "sha256": "ff20634ee187593503448758554ca9a0f5062ad559de2f000618fd67a57f4170",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide-windows.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide.en.md",
+      "sha256": "e5e61fe7a13d0a1173c96f1205ac93baac9a4d8f06b1e8236f010f92a6aafc93",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide.en.pdf"
+    },
+    {
+      "source": "docs/safety/codex-at-work/codex-safe-work-guide.md",
+      "sha256": "63a4e76f0103e6c5bc97cc62da0b7b9c13ff5b15321105ff4987c422cc3ee057",
+      "status": "existing_same_stem",
+      "pdf": "docs/safety/codex-at-work/codex-safe-work-guide.pdf"
+    },
+    {
+      "source": "docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.en.md",
+      "sha256": "1e8b2669185ca86787244590a3f178afb01279a35404a5fb84dc00a6ec763140",
+      "status": "new_genpdf_pdf",
+      "pdf": "docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.en.pdf",
+      "pages": 3,
+      "pdf_sha256": "bf30d6b8f3711ca01245d3d535518e737dcebadf08174bd854d8e15c8496d35b"
+    },
+    {
+      "source": "docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.md",
+      "sha256": "87540fcf8a023a3f4360db04ae5ed1a81b29dde8cbdb146250ac31a4a691d7a4",
+      "status": "new_genpdf_pdf",
+      "pdf": "docs/safety/personal-ai-usage-rules/codex_safe_usage_rules.pdf",
+      "pages": 2,
+      "pdf_sha256": "3a19c75be1e3246d6aecdad528debdb060e913af5e5e6ed1b074173d98b57215"
+    },
+    {
+      "source": "docs/seminars/next-md/next-md-concurrency-slides.en.md",
+      "sha256": "ba69fb4e692d08974055e36095976db11d3cff6699785cc58c91960852a6dcbf",
+      "status": "existing_same_stem",
+      "pdf": "docs/seminars/next-md/next-md-concurrency-slides.en.pdf"
+    },
+    {
+      "source": "docs/seminars/next-md/seminar_slides.en.md",
+      "sha256": "fddba9ca75c3a793613a1ea31845244dd52e81e1fc0b4b0d1483f80296f29d36",
+      "status": "existing_same_stem",
+      "pdf": "docs/seminars/next-md/seminar_slides.en.pdf"
+    },
+    {
+      "source": "docs/seminars/next-md/seminar_slides_guide.en.md",
+      "sha256": "12dd265ab0c7c88e45eecafd502a73472f4518781b36979672d925d96065cc42",
+      "status": "existing_same_stem",
+      "pdf": "docs/seminars/next-md/seminar_slides_guide.en.pdf"
+    },
+    {
+      "source": "docs/seminars/next-md/seminar_slides_guide.md",
+      "sha256": "a107b7add345391f0968d5be008a5b2c113333d4fa448afe66081ff6d406939c",
+      "status": "existing_same_stem",
+      "pdf": "docs/seminars/next-md/seminar_slides_guide.pdf"
+    },
+    {
+      "source": "tools/LaserPointer/USER_GUIDE.en.md",
+      "sha256": "08b13f12d7258c1ccc1608c3662da66a8b0762782a14eff7ae25c9a25cd1a465",
+      "status": "existing_same_stem",
+      "pdf": "tools/LaserPointer/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/LaserPointer/USER_GUIDE.md",
+      "sha256": "a53c5824b7ed604a97cb7ae49bfb29cc6f5031e743ede238586a7663ea176c1c",
+      "status": "existing_same_stem",
+      "pdf": "tools/LaserPointer/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/anker-layout/USER_GUIDE.en.md",
+      "sha256": "467ef978e90af4899cff1f190f114e1af55de7a3bf337193504abb9a5772efdc",
+      "status": "existing_same_stem",
+      "pdf": "tools/anker-layout/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/anker-layout/USER_GUIDE.md",
+      "sha256": "b2c80e3a7b311e7554c68f05c2860642451e2fa433cd768b0875b7783eefee56",
+      "status": "existing_same_stem",
+      "pdf": "tools/anker-layout/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/anker-layout/USER_GUIDE_MERMAID.en.md",
+      "sha256": "83217b2858241da45f29155b02235fb6fc7a5bc27e458f7f712297699d615a15",
+      "status": "existing_same_stem",
+      "pdf": "tools/anker-layout/USER_GUIDE_MERMAID.en.pdf"
+    },
+    {
+      "source": "tools/anker-layout/USER_GUIDE_MERMAID.md",
+      "sha256": "83e7cfde274b30a2f0bb3b9a3ce537fb6161406a0ba591fe30c4ce9b39dfb429",
+      "status": "existing_same_stem",
+      "pdf": "tools/anker-layout/USER_GUIDE_MERMAID.pdf"
+    },
+    {
+      "source": "tools/cling/USER_GUIDE.en.md",
+      "sha256": "4f73d51014c444fe89a6ec69b70f6d0cc18d0e495072df0258f4611524748900",
+      "status": "existing_same_stem",
+      "pdf": "tools/cling/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/cling/USER_GUIDE.md",
+      "sha256": "b165c84a5d32a18b9a223fe44877a69c8ba267c9f0e3661bb88b48791985ddad",
+      "status": "existing_same_stem",
+      "pdf": "tools/cling/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/cutter/USER_GUIDE.en.md",
+      "sha256": "e961e5189f50799ffc21d3d8f95038933fc6daad2025c392275c773a186d32ea",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/cutter/USER_GUIDE.en.pdf",
+      "pages": 4,
+      "pdf_sha256": "645f502ad0735c06bf2646fd4f6a65f75838d7d1239c7443da3b158f75a957e0"
+    },
+    {
+      "source": "tools/cutter/USER_GUIDE.md",
+      "sha256": "36d7354520abeb27b83772a11daab6e4c5669dc4f9eaf4fc8f78ff9f520528ea",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/cutter/USER_GUIDE.pdf",
+      "pages": 4,
+      "pdf_sha256": "883e8102fdadec805b0eb28b1724d44ed2ead8d7ff2d1008a161e3158404007d"
+    },
+    {
+      "source": "tools/dateorder/USER_GUIDE.en.md",
+      "sha256": "da0c44ef9d3e3adc64c64a369bc74dd390d99146a4a3a131a361357b93e83978",
+      "status": "existing_same_stem",
+      "pdf": "tools/dateorder/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/dateorder/USER_GUIDE.md",
+      "sha256": "b2672a3df430ec5dec77b113f45dcd0f5f8a68ebca923aa24764d5b677cb1add",
+      "status": "existing_same_stem",
+      "pdf": "tools/dateorder/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/dtree/USER_GUIDE.en.md",
+      "sha256": "ada966b7bf843f319b21cf4440729457f805e3adb5a2a6d9b8a2ed4f709601d6",
+      "status": "existing_same_stem",
+      "pdf": "tools/dtree/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/dtree/USER_GUIDE.md",
+      "sha256": "df6d3a6306278083b3a4a80ae11d716428f3da73326e17c13439610f49a5add1",
+      "status": "existing_same_stem",
+      "pdf": "tools/dtree/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/fileservermcp/USER_GUIDE.en.md",
+      "sha256": "442dd53fbf0263edd757b5cce4a22f776e7a5cef7fd956ff73f0faecb4cc4b46",
+      "status": "existing_same_stem",
+      "pdf": "tools/fileservermcp/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/fileservermcp/USER_GUIDE.md",
+      "sha256": "71f971dd49e74b9dcf5ced01308a7007889230145bd8f5deec5fdc65dfa2e578",
+      "status": "existing_same_stem",
+      "pdf": "tools/fileservermcp/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/icpp/QTCREATOR_GUIDE.en.md",
+      "sha256": "becb2647b40168ae93842d95d02ff2ec517d9bfe880bf523c7603f2259f482ac",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/QTCREATOR_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/icpp/QTCREATOR_GUIDE.md",
+      "sha256": "0f3ce2f7f89fd71f89484ce6fc6e2ebe9a9ea0b04f8974f856c27d677cd76559",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/QTCREATOR_GUIDE.pdf"
+    },
+    {
+      "source": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.en.md",
+      "sha256": "33a21c54c684c63cb07d4e7928aebbf13578dd618cade7f2ac64bd850b076e65",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.md",
+      "sha256": "5097f2e1d5d014cc3120186eb7cc39c8532149fea1559fe5e97b7897b10d866a",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.pdf"
+    },
+    {
+      "source": "tools/icpp/USER_GUIDE.en.md",
+      "sha256": "bc109d0b40f3d0be45d337311d507bfd655be74a639ecbe867f30ad99cd6aa6b",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/icpp/USER_GUIDE.md",
+      "sha256": "3d08454c66e1c6a6eb934d31c2d121573e4085b848af4f2e5bdf2db294661fb6",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/icpp/VSCODE_COPILOT_GUIDE.en.md",
+      "sha256": "6844b8b6b18967fa9ff09d6948020b56a9864b0ccdd4491a3f17ac5a7f0b9469",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/VSCODE_COPILOT_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/icpp/VSCODE_COPILOT_GUIDE.md",
+      "sha256": "da9ba0a6708c2b970495432ccaa71cb015374154f416c3e5ec5a9db71af0bf7a",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/VSCODE_COPILOT_GUIDE.pdf"
+    },
+    {
+      "source": "tools/icpp/icpp-qtcling-overview-slides.en.md",
+      "sha256": "490feea6eb164c482f73bdd16b94f920e427704cdb81a9877b080ea2a3179e87",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/icpp-qtcling-overview-slides.en.pdf"
+    },
+    {
+      "source": "tools/icpp/icpp-qtcling-overview-slides.md",
+      "sha256": "9b6a874916043c29a977426acbeff7c332e6f9dbaae8069ab0b6820b62b151ee",
+      "status": "existing_same_stem",
+      "pdf": "tools/icpp/icpp-qtcling-overview-slides.pdf"
+    },
+    {
+      "source": "tools/markdown/USER_GUIDE.en.md",
+      "sha256": "ba0ff72ae889b5a407478a9102b90308104fa177453295ba0bb999d04bdbe112",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/markdown/USER_GUIDE.en.pdf",
+      "pages": 16,
+      "pdf_sha256": "01d6b7b1477ff281538a4881b07c9ee1d66588c7ce26847b9c39ffe0a51db159"
+    },
+    {
+      "source": "tools/markdown/USER_GUIDE.md",
+      "sha256": "0b594857dff4335241eb385f7a82231fa58d35efc3bd51fe786515b751fab10b",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/markdown/USER_GUIDE.pdf",
+      "pages": 16,
+      "pdf_sha256": "3fd95727bb71941197ec7afe5e215757dc3e8adac02bcc5202362db79aed01de"
+    },
+    {
+      "source": "tools/markdown/examples/book.en.md",
+      "sha256": "e18b32775942dce5771c380b6c99c08cd09784dee7101a48de1d3b00c8bce5c6",
+      "status": "rendered_example_not_installed",
+      "pages": 43
+    },
+    {
+      "source": "tools/markdown/examples/book.md",
+      "sha256": "239dc26188364e62fc0a8a5248bd039a9b310dad502a856c63c903abed4c9f89",
+      "status": "rendered_example_not_installed",
+      "pages": 43
+    },
+    {
+      "source": "tools/markdown/examples/s.md",
+      "sha256": "c429347aadb91a21fe55facfdedffbe2825af45aed31704a8d12843f060a5abf",
+      "status": "rendered_example_not_installed",
+      "pages": 7
+    },
+    {
+      "source": "tools/markdown/examples/slides.en.md",
+      "sha256": "45d9fb3f9f5c495ea40af34e3b8678db236b4168eb7430f010bf0f22e97871fc",
+      "status": "rendered_example_not_installed",
+      "pages": 91
+    },
+    {
+      "source": "tools/markdown/examples/slides.md",
+      "sha256": "cf009ed6e99c1c9826da6ca8f3eb8a2436d93cd6ed3b7741d184a042983f9b19",
+      "status": "rendered_example_not_installed",
+      "pages": 90
+    },
+    {
+      "source": "tools/now/USER_GUIDE.en.md",
+      "sha256": "9aba64f01ff2497e065677b6cfa780086f2d2f066469239d353eef0d0ebd91ee",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/now/USER_GUIDE.en.pdf",
+      "pages": 4,
+      "pdf_sha256": "e590ce4a328245b1d4dec8b60c85c6d5e4dc7c516bc6b8f2b63eaba8d2e603af"
+    },
+    {
+      "source": "tools/now/USER_GUIDE.md",
+      "sha256": "27a802bcb0d4a28ea8abd72967fb093c454aded3f2e8966e7715aa20adc37e70",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/now/USER_GUIDE.pdf",
+      "pages": 4,
+      "pdf_sha256": "4136d25bdbf8d13e57b79b1d638c86091178981ee80edad6a0d206dcfa160401"
+    },
+    {
+      "source": "tools/objectselector/USER_GUIDE.en.md",
+      "sha256": "c9c2c42f852ccf6479b74dd3c6ba0c11c7af63b34bf14f23b225c8483bcd958b",
+      "status": "existing_same_stem",
+      "pdf": "tools/objectselector/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/propertyeditor/USER_GUIDE.en.md",
+      "sha256": "d79e818dac336dfee9603af844ee622e8a7ecd03eb462d92cf8a3e59b9565cb7",
+      "status": "existing_same_stem",
+      "pdf": "tools/propertyeditor/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/propertyeditor/USER_GUIDE.md",
+      "sha256": "c88c115c9c450876f7ff38447db679ed7c63e45ab4109921d03148ba3c765c2a",
+      "status": "existing_same_stem",
+      "pdf": "tools/propertyeditor/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/qeyes/USER_GUIDE.en.md",
+      "sha256": "2ed7d0142fc82a452fbf9f3b7928d6a525dc4162536c0f801b35b4d3d3e61ef1",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qeyes/USER_GUIDE.en.pdf",
+      "pages": 6,
+      "pdf_sha256": "5296d09d6dfed1d614ee89dba07cac985fa427e0e85db50b390450bd1b8d8624"
+    },
+    {
+      "source": "tools/qeyes/USER_GUIDE.md",
+      "sha256": "7281de85ceb0f0c625358655bc4593ae813b8f4e622b8da3c64b17a6926bf25b",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qeyes/USER_GUIDE.pdf",
+      "pages": 6,
+      "pdf_sha256": "bf04e131e5948bfcd48521f8e537178bfd875dd85bf2e505e04d37b6143963ef"
+    },
+    {
+      "source": "tools/qeyes/docs/AGENTS_NOTE.en.md",
+      "sha256": "9d01432f2860a7816e35f4113b71332ebfd7d5ab494332bff2875b5ecb2f1b40",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/AGENTS_NOTE.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/EXPERIMENT_PROCEDURE.en.md",
+      "sha256": "dd9a8bda4bfd60d71b475559e5cc2e54e3acfd094c4d53188bdb95fad984f2e8",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/EXPERIMENT_PROCEDURE.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/PIPELINE_SUCCESS_ESTIMATE.en.md",
+      "sha256": "029de202b6907fad7fc14c9ac115b2eda6ace27c07135fffd2a7c911ddefbcb2",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/PIPELINE_SUCCESS_ESTIMATE.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/PROCESS_FORMALIZATION_NOTE.en.md",
+      "sha256": "f6384bb9d10de76f249407b884f3ebe97d6e5025c90f902af1c17c3fd0f2bfcc",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/PROCESS_FORMALIZATION_NOTE.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/READING_ORDER.en.md",
+      "sha256": "f881bb043357ff5b7d596898ccd8e06e03adc7b5e41a0736c786941c175816bd",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/READING_ORDER.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/README.en.md",
+      "sha256": "cb1002889ebc812ae02735e6ef91f76aec9d1cda16d70fa31632e5de2bf7f9bc",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/README.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/REMAINING_ISSUES.en.md",
+      "sha256": "18ea3194a17a9cd91ded4fa801bcb0ccfa3ad86415c5e75864dac9a7025fd741",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/REMAINING_ISSUES.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/WORKFLOW.en.md",
+      "sha256": "60450126c5ae5e3eac41331818cb264f9554fac1977e2197f130ecc2a48cac25",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/pdf/WORKFLOW.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/architecture/GENERATION_INSTRUCTION.en.md",
+      "sha256": "d1d5e2a4cc5d9148b3b51ee9fe53bf290752bcd5d0f91c67b7579a4526e5cd9e",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/architecture/OVERVIEW_DESIGN.en.md",
+      "sha256": "c074aedaae00ef2a3816b3f2f6c2863015ba8ab08f70fe0c04539a31999c65ca",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/architecture/qeyes/AGENTS.en.md",
+      "sha256": "02626fa85ce394c3c84943f2449c806123ce5ff7c47135ecb1de11782103eac4",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/architecture/template/OVERVIEW_DESIGN_TEMPLATE.en.md",
+      "sha256": "4ac57366a5368e2eed589d9bcd5468f624b818ce9068f4d372f79dc0e4fc4f2e",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/AI_TOOL_SELECTION.en.md",
+      "sha256": "089365c81bbef044de30852230a87bb9c9b3c618f4846c697b86d9afa8408f5f",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/AI_TOOL_SELECTION.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/ARCHITECTURE_TO_DESIGN.en.md",
+      "sha256": "e236e665b74e4b252a75bbfce8c5713ddec2735ad39e5b56dd9a6081af105c14",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/ARCHITECTURE_TO_DESIGN.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/CONSULTING_SUMMARY.en.md",
+      "sha256": "83dc083bedfa9b53759d1b3c7d42c84b60e650da785fc2581107ce3046579026",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/CONSULTING_SUMMARY.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/DESIGN_TO_IMPLEMENTATION.en.md",
+      "sha256": "3d6cce3c9c0d4da08529ac3abe2aaa86e1eba22e806318ff3187f35c01f2ae9d",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/DESIGN_TO_IMPLEMENTATION.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/IMPLEMENTATION_TO_VERIFICATION.en.md",
+      "sha256": "6c20b6a1380af7a8390fa80dc74bdc4eeeda2614a58a481c3d8dc75abf7ae063",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/IMPLEMENTATION_TO_VERIFICATION.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/README.en.md",
+      "sha256": "98872e485a0bd78c1b76042fca18de2544e28d9e85a7ab44f612e6cf04fb0bd6",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/README.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/REQUEST_TO_REQUIREMENTS.en.md",
+      "sha256": "8e3757de7a3e184e7bd0a2c503000e3b8f9d1484d71705ace4197812c3f2b6e7",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUEST_TO_REQUIREMENTS.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/REQUIREMENTS_TO_ARCHITECTURE.en.md",
+      "sha256": "1eea0309e83d1bbe70b5302ff074e700c92dea5a803634de5cd2dceac7a28ed1",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUIREMENTS_TO_ARCHITECTURE.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/consulting/VERIFICATION_TO_FOUNDATION.en.md",
+      "sha256": "3da5deb40b331a9ed64a37a9bf5112a5b01ad872432b683e11549d8e85c614ef",
+      "status": "existing_separate_directory",
+      "pdf": "tools/qeyes/docs/consulting/qeyes-ai-development/VERIFICATION_TO_FOUNDATION.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/GENERATION_INSTRUCTION.en.md",
+      "sha256": "e93dc9cc0ec87e6a96da25fc14775c5dc5ab44a74ae82f3952bdd8b5ebbe3290",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/PRODUCT_DESIGN.en.md",
+      "sha256": "e824b86bf425a9dcbf01a0d85b6989894d0e0b750ff38fe5d43c1450edf0b750",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/README.en.md",
+      "sha256": "07049df9bbd056576e0e4323aaee9bcf4d4662a9253e89709b1c61fd19659c7a",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/RENDERING_DESIGN.en.md",
+      "sha256": "66344bb16574eb0aed1ead260fc4cb64953c4070a3187cbf64c66969e79eedbf",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/UI_DESIGN.en.md",
+      "sha256": "84e95cc1841a8b0bffbe6c03d02b65fd70712a4f94414e8b769dba98c8436d08",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/qeyes/AGENTS.en.md",
+      "sha256": "8be2a0483c1093a89bdbd58aa6413a7dfd376556af1586e3f1fd4877e665a87e",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/design/template/UI_DESIGN_TEMPLATE.en.md",
+      "sha256": "fb66baa1c9f1a0c3791b406c9e47eca6b971606f570240c220922034aa4d0106",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/DELIVERABLES.en.md",
+      "sha256": "480be8f1af160f17a59060f409b5ae8e6c5461ed246b470677d00ae1729f873b",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/FOUNDATION_DESIGN.en.md",
+      "sha256": "81d28f5c4ae7dfb278189717db1426b887994e8f1971ecf809f888bacafd4047",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/GENERATION_INSTRUCTION.en.md",
+      "sha256": "f2d8cfd07b4e9e4025852f50fdc7f8ff01deb2980c95392b757bbbef3a024dd0",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/MAINTENANCE_RULES.en.md",
+      "sha256": "698252103ebb47442e5312ff9c170f1fe7dbf5af2108ae95d21cd28334f23607",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/SETUP_DESIGN_NOTE.en.md",
+      "sha256": "831a01eb0245e0a227a1f40be44953f15996dad9030f11103af5f27f2ba90a47",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/foundation/qeyes/AGENTS.en.md",
+      "sha256": "54a95f3db500be7daf557243a2826c7838461a85349eff56a8a12ca4f3bc760b",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/guides/USER_GUIDE-1.0.md",
+      "sha256": "273989ed1dd7fe70033a57eadd09d69d02ecd14d6e86eaf93e5b8b6311e83d03",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qeyes/docs/pdf/USER_GUIDE-1.0.pdf",
+      "pages": 4,
+      "pdf_sha256": "f4a1a449632a07d10aae0f8fb4cdf9557ae8cd6bdc7f313cca2c9c572167dcb4"
+    },
+    {
+      "source": "tools/qeyes/docs/guides/USER_GUIDE-1.1.md",
+      "sha256": "9a1300f09d609ba082efddf92c96dffee86001fda9c0d5d43b02960d43233437",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qeyes/docs/pdf/USER_GUIDE-1.1.pdf",
+      "pages": 4,
+      "pdf_sha256": "0de0d976620bd2ea35e60c9dd06cba9c0c0b73107f4201afac355445de3cf9fb"
+    },
+    {
+      "source": "tools/qeyes/docs/guides/USER_GUIDE-1.2.md",
+      "sha256": "399b780e15bfe431007d3dab2c00272022b4b255877e04a16674e51341dc6261",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qeyes/docs/pdf/USER_GUIDE-1.2.pdf",
+      "pages": 4,
+      "pdf_sha256": "e4e9a66c595845be59726ab1034f3e6c6d8e2d446cfd83236440d9693099b993"
+    },
+    {
+      "source": "tools/qeyes/docs/guides/USER_GUIDE-template.en.md",
+      "sha256": "4e80a101bf6ea5dd3605b796bcbc29b93e0d5e5ce2c1945efd5cbf73fdfbb010",
+      "status": "unfilled_template"
+    },
+    {
+      "source": "tools/qeyes/docs/guides/USER_GUIDE-template.md",
+      "sha256": "b3bcb649297e7fe27ceb6debe9ae7a205fc2a17c6f884853f6dd90f78c8b5610",
+      "status": "unfilled_template"
+    },
+    {
+      "source": "tools/qeyes/docs/implementation/GENERATION_INSTRUCTION.en.md",
+      "sha256": "0eb9fdb677c5e43e254362db296a0bacb61e21fb17404b1364d2303aa15c2650",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/implementation/IMPLEMENTATION_DESIGN.en.md",
+      "sha256": "8369496df6905437ab82607de56e229679931110d9e2490eda327009e1690daa",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/implementation/qeyes/AGENTS.en.md",
+      "sha256": "d0a065f48b9cce5864ebf2bc8f449a1d0da407eef4cb27e710b20e334cf8dd30",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/implementation/template/IMPLEMENTATION_TEMPLATE.en.md",
+      "sha256": "dab7ff38c3f155c34a288fb831ab85da346a9c03e2bfe8de86163d969b5e7e60",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/request/GENERATION_INSTRUCTION.en.md",
+      "sha256": "bebe33baaa09e5b47b7471cc6999cf92ab80211d3de0560d5ade7a4bdede545b",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/request-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/request/REQUEST.en.md",
+      "sha256": "88c7d04e93b2035483e3399ca1a555b602e122b0768e107773986192a126357d",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/request-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/request/qeyes/AGENTS.en.md",
+      "sha256": "bfa869449798592b19c01e1957a65d55b464f9a8418e43a9adb2ddd73f2e258c",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/request-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/requirements/GENERATION_INSTRUCTION.en.md",
+      "sha256": "ce79b990d769f0da1479f875e4a479d609f53bb331508c389a059daaf40f9f06",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/requirements/REQUIREMENTS.en.md",
+      "sha256": "d8aef839d979b202ccb65c4388a474bd69995e64d1d6e12b29dac1a3a4a27ae0",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/requirements/qeyes/AGENTS.en.md",
+      "sha256": "8088610c47c77abd1f137b47d48245ff6be76055b73a9becff1da3eae17814cb",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/requirements/template/REQUIREMENTS_TEMPLATE.en.md",
+      "sha256": "2a20063dc89b54bf98ada9b6ffc82f98be5402ba25c9a2d1100b529b6d20873d",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/GENERATION_INSTRUCTION.en.md",
+      "sha256": "4379afaa99f97d902f9cdf75efb18aca9d8806db0eaa80a5645f8760f21382b5",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/VERIFICATION_DESIGN.en.md",
+      "sha256": "08931eaca7b12ca7bfcc75489860d5e2630d44567e80410d6f35786d3603990b",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/qeyes/AGENTS.en.md",
+      "sha256": "5ca011259a22bdd3f50074d2faa9b9be532300116bb5017fdc7500ac40cd4a6f",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/template/BUILD_RESULT_TEMPLATE.en.md",
+      "sha256": "aa6dc5ed94c7b1c3df4c4a800122a6d29b4a5a13d1d1647c76572f194d7f3aa3",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/template/ISSUES_TEMPLATE.en.md",
+      "sha256": "19c204cfee260f43a56012946bf1356a98dd2b8bf026e461f8973068850ffb01",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qeyes/docs/verification/template/VERIFICATION_RESULT_TEMPLATE.en.md",
+      "sha256": "eaec6dcc8c1c6b300bd7fffb65ea945a0a154ac98fb1c8d71173ca951651a6a9",
+      "status": "existing_combined_document",
+      "pdf": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf"
+    },
+    {
+      "source": "tools/qjs/USER_GUIDE.en.md",
+      "sha256": "705561f6f9b7afc171326e051ebca51194f60ef8e01da43b0690f8458fd67098",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qjs/USER_GUIDE.en.pdf",
+      "pages": 11,
+      "pdf_sha256": "252485c49f7dae982ad25e3947de4600c22e053edd22f75d30d72b4da84432a0"
+    },
+    {
+      "source": "tools/qjs/USER_GUIDE.md",
+      "sha256": "60b33031ff90514c62d3534ecd0d6ef24072cc4386b1f6d4ec34c86688421e59",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qjs/USER_GUIDE.pdf",
+      "pages": 11,
+      "pdf_sha256": "0ee889c756f56d65a585fac1ec86f8142ca883ee879a17ed33f6dd2af47d4236"
+    },
+    {
+      "source": "tools/qmlprofileranalyzer/USER_GUIDE.en.md",
+      "sha256": "3409180af3685bf1bf2ca54bceb984201d08b9b5ab406dd26d79acc334cb58af",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qmlprofileranalyzer/USER_GUIDE.en.pdf",
+      "pages": 13,
+      "pdf_sha256": "f6e57b75a9ea378b079c76d414718651e5b62cab7603c5e70d26cf848e89ffc5"
+    },
+    {
+      "source": "tools/qmlprofileranalyzer/USER_GUIDE.md",
+      "sha256": "5ca073c51fcc54cd01bea3011a7fac8ba5dbb1a57c8c31a3469702e9f9371068",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/qmlprofileranalyzer/USER_GUIDE.pdf",
+      "pages": 14,
+      "pdf_sha256": "5391d54f90b6828666daf6337249e708f597b9c6e1f0cf10b27145ab125a3ea0"
+    },
+    {
+      "source": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.en.md",
+      "sha256": "21bb0ad3c87249728a3de6a7e0969cca256ac0f9652f0c5c6439f2b205030764",
+      "status": "existing_same_stem",
+      "pdf": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.en.pdf"
+    },
+    {
+      "source": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.md",
+      "sha256": "54ba4a39d5fe389700736bd9c337b1266a29d1ba297e105b343787949c819843",
+      "status": "existing_same_stem",
+      "pdf": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.pdf"
+    },
+    {
+      "source": "tools/seminartimer/USER_GUIDE.en.md",
+      "sha256": "ed836be5e929f98ecace0fe9cf34f4ea1005afc6f5b3c39bc1852b22531a866e",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/seminartimer/USER_GUIDE.en.pdf",
+      "pages": 6,
+      "pdf_sha256": "ef0b9ac0a139b0578beaded30a7e286e4ece090dd6ee39f2015c9846d8fda99e"
+    },
+    {
+      "source": "tools/seminartimer/USER_GUIDE.md",
+      "sha256": "468ed3c21ea38a59eb2143d3959a3af0b2a334c069000ea4e5c0704369d137d0",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/seminartimer/USER_GUIDE.pdf",
+      "pages": 6,
+      "pdf_sha256": "ce57ed573382e7e6e923e9cbb0d54ec97d351a1724c9890523992dc36d885c8b"
+    },
+    {
+      "source": "tools/vu-stereo/USER_GUIDE.en.md",
+      "sha256": "0caeff0e5c34b8c9f160442ec7db886e4a0571b8fb5f6c53bb8f295cf4b26248",
+      "status": "existing_same_stem",
+      "pdf": "tools/vu-stereo/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/vu-stereo/USER_GUIDE.md",
+      "sha256": "e64fce6bb0c5f098e14d817b25db874f0caf05733dbe13cab77c9465de8fe9c5",
+      "status": "existing_zip",
+      "pdf": "tools/vu-stereo/release/vu-stereo-1.0.0-source.zip:vu-stereo/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/warikan/USER_GUIDE.en.md",
+      "sha256": "6b527a3ba53e2637cad7981ce7c2eb2bb61683964e1867ad21faba012cb6df3a",
+      "status": "existing_same_stem",
+      "pdf": "tools/warikan/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/warikan/USER_GUIDE.md",
+      "sha256": "4e8024a07cb0eb2183bbbe5b3a2421b99445172285981031afe2ca11b9e45bca",
+      "status": "existing_same_stem",
+      "pdf": "tools/warikan/USER_GUIDE.pdf"
+    },
+    {
+      "source": "tools/whiteboard/app-generation-workflow/USER_GUIDE.en.md",
+      "sha256": "5ec245f0cde4c15254216f7f5fc8aacd52e13e000a253c66ef7fea9abc84940e",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/whiteboard/app-generation-workflow/USER_GUIDE.en.pdf",
+      "pages": 20,
+      "pdf_sha256": "2e6b69a4da04746a17a737323abf353b44940f995f19bc9be41c90a153b1346a"
+    },
+    {
+      "source": "tools/whiteboard/app-generation-workflow/USER_GUIDE.md",
+      "sha256": "0fd95449427b32d44e2985f82ad3fe1ae1e484ec5c00736c301e3633a3798a54",
+      "status": "new_genpdf_pdf",
+      "pdf": "tools/whiteboard/app-generation-workflow/USER_GUIDE.pdf",
+      "pages": 19,
+      "pdf_sha256": "41cabba752f29c11879553ad5e2cf8d67ef3e89e5c316d4f396dacc1f427e1bf"
+    },
+    {
+      "source": "tools/whiteboard/docs/copilot_completion_guide.en.md",
+      "sha256": "4e84ddd1d881e5e539a2848569f56a7e5b94b20333de0aae17b3e630fbbdca66",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/copilot_completion_guide.en.pdf"
+    },
+    {
+      "source": "tools/whiteboard/docs/copilot_completion_guide.md",
+      "sha256": "b545f3d0202ddd9cae0fbc71ebe7ebd3f5684e1730381f42de544851c360fd38",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/copilot_completion_guide.pdf"
+    },
+    {
+      "source": "tools/whiteboard/docs/qt_ai_test_workflow_slides.en.md",
+      "sha256": "883ca6282a6c776dd33e98f08267a77c66c0d77dacaaf53772ea76a679766f55",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/qt_ai_test_workflow_slides.en.pdf"
+    },
+    {
+      "source": "tools/whiteboard/docs/qt_ai_test_workflow_slides.md",
+      "sha256": "04b5a8274fb8d71452583299718cbbde79eb51c1f7c610ef872c0262d9a3e2f7",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/qt_ai_test_workflow_slides.pdf"
+    },
+    {
+      "source": "tools/whiteboard/docs/qt_ai_workflow_slides.en.md",
+      "sha256": "cae1402aaf66c63019b50672a4fb5414048ab921d0e3bc1f41748579e678d41e",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/qt_ai_workflow_slides.en.pdf"
+    },
+    {
+      "source": "tools/whiteboard/docs/qt_ai_workflow_slides.md",
+      "sha256": "3d8b0934b8a373b9a65ede3f2f540fcc008368ed77cf8eb7f5c4589b0e4e31b0",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/docs/qt_ai_workflow_slides.pdf"
+    },
+    {
+      "source": "tools/whiteboard/whiteboard-app/USER_GUIDE.en.md",
+      "sha256": "28aefd91675568e5a4d507348aa18dbead99ebef729b1d2988299b33faf7220e",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/whiteboard-app/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "tools/whiteboard/whiteboard-app/USER_GUIDE.md",
+      "sha256": "589a0fd68fc97f5a014a5457ce62b9c20461c5047b77294a43b2010085b1ac8e",
+      "status": "existing_same_stem",
+      "pdf": "tools/whiteboard/whiteboard-app/USER_GUIDE.pdf"
+    },
+    {
+      "source": "workflows/ai-cmake/USER_GUIDE.en.md",
+      "sha256": "e0102d911579ebfefb6e167768ab3298ad584458278a327aef070135e8858a90",
+      "status": "new_genpdf_pdf",
+      "pdf": "workflows/ai-cmake/USER_GUIDE.en.pdf",
+      "pages": 18,
+      "pdf_sha256": "17d9d55ab08d2df687ad528ad26d188604d81f531ef8d95bd1fd05ac22edc173"
+    },
+    {
+      "source": "workflows/ai-cmake/USER_GUIDE.md",
+      "sha256": "5720f6aff514e0d1ab02806edf38e492fc33b10a3e648430bc220c9eab8c2fed",
+      "status": "new_genpdf_pdf",
+      "pdf": "workflows/ai-cmake/USER_GUIDE.pdf",
+      "pages": 19,
+      "pdf_sha256": "86c0fa17b02f704a19cf36fb06dffa5585223a8e81d9b84b474a186a747ddfa5"
+    },
+    {
+      "source": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.en.md",
+      "sha256": "f8e2eaffc86d9e6f6f83bca6b04e8febd6e56b781f4580833ce10988eda8d079",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.md",
+      "sha256": "852fa3f954ac905f95e14da37cdfd5bc3aeb48f48b6694c3b201448f2061f3c5",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/arch/seminar_slides.en.md",
+      "sha256": "9abb4251c81c672a7f30d877376042e726b1a23b9b8edd71241acc5380158687",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/arch/seminar_slides.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/arch/seminar_slides.md",
+      "sha256": "42adac8c9fda8bda954b06871a391769bf3088a7bea4e185820b53702e7186df",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/arch/seminar_slides.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/arch/seminar_slides_guide.en.md",
+      "sha256": "254b10b09ad953883cad4465fe35649fb8a771cc99eb87e9da003fa8b93b35cc",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/arch/seminar_slides_guide.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/arch/seminar_slides_guide.md",
+      "sha256": "cd48b0c5d85c4a9d1fa8cc27eda4307c92227beafbd9f67ada69b07398024a85",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/arch/seminar_slides_guide.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.en.md",
+      "sha256": "723a65551083326579cdcac88638ef739a0e17fabe878c12764596c4bfffcedc",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.md",
+      "sha256": "f85d4f79f5a7e32ec1004783479e8fe738b88852c0623f7b1dfb2d253e73bae4",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/copilot_completion_guide.en.md",
+      "sha256": "4e84ddd1d881e5e539a2848569f56a7e5b94b20333de0aae17b3e630fbbdca66",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/copilot_completion_guide.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/copilot_completion_guide.md",
+      "sha256": "b545f3d0202ddd9cae0fbc71ebe7ebd3f5684e1730381f42de544851c360fd38",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/copilot_completion_guide.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.en.md",
+      "sha256": "883ca6282a6c776dd33e98f08267a77c66c0d77dacaaf53772ea76a679766f55",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.md",
+      "sha256": "04b5a8274fb8d71452583299718cbbde79eb51c1f7c610ef872c0262d9a3e2f7",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.en.md",
+      "sha256": "cae1402aaf66c63019b50672a4fb5414048ab921d0e3bc1f41748579e678d41e",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.md",
+      "sha256": "3d8b0934b8a373b9a65ede3f2f540fcc008368ed77cf8eb7f5c4589b0e4e31b0",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.en.md",
+      "sha256": "4a72b6d0d05123c84e16e63dd3ad8330ebeeb5a13b98c2581608e2325562a318",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.md",
+      "sha256": "777d73e0cdee0059427602c0d475399ecfa50c63b2151e243f20c8c0e892e86c",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.en.md",
+      "sha256": "b0a5b05e9c4c4d66f7ac02a79048291044cbc641d34bc70e7d598fc9778841b5",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.en.pdf"
+    },
+    {
+      "source": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.md",
+      "sha256": "f3832c185b1bcbda4f1211f38c17805dccb369f10a60ad13dc68694bcd9396e5",
+      "status": "existing_same_stem",
+      "pdf": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.pdf"
+    },
+    {
+      "source": "workflows/work-templates/USER_GUIDE.en.md",
+      "sha256": "00978b7a81c598054ad609ebeaf68081b3813ec0bfee5783343b5111f3d78b43",
+      "status": "new_genpdf_pdf",
+      "pdf": "workflows/work-templates/USER_GUIDE.en.pdf",
+      "pages": 17,
+      "pdf_sha256": "c2030ef69742ab3b7329ed64b18b589e457e8a63fce4264b13e75f5303f1e55f"
+    },
+    {
+      "source": "workflows/work-templates/USER_GUIDE.md",
+      "sha256": "d993df8174af8f50afeb63df21f9a7ecc68afd21f785c425bba9d4db2e67a3a4",
+      "status": "new_genpdf_pdf",
+      "pdf": "workflows/work-templates/USER_GUIDE.pdf",
+      "pages": 16,
+      "pdf_sha256": "19f38a57a781f9e05d819ab6e87b1cc67fd80d0cf2d8caa5f69da97480e16132"
+    },
+    {
+      "source": "workflows/work-templates/next_md_practice_guide.en.md",
+      "sha256": "c1737382a454165179248baeaa6eb66916f09f99307b965dcba392416110e556",
+      "status": "existing_same_stem",
+      "pdf": "workflows/work-templates/next_md_practice_guide.en.pdf"
+    }
+  ],
+  "existing_pdfs": [
+    {
+      "path": "docs/basics/ai-usage-tips/ai-usage-tips.en.pdf",
+      "sha256": "29a23ae32ee4f7694a04fcf9a592a073fe67a0e82fc77a21f2f228aae8ad0b69",
+      "producer": "Skia/PDF m102",
+      "pages": 5,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/basics/ai-usage-tips/ai-usage-tips.pdf",
+      "sha256": "c7f3cf745635be49a28a34728f13aa8c96e6e4afa1b7df9c311d2140f523853e",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/basics/markdown-for-ai/markdown-for-ai.en.pdf",
+      "sha256": "22353763eaf9faf716820865f5cc4fc7ae97ec05c99a02e5356f5f0f749da3aa",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/basics/markdown-for-ai/markdown-for-ai.pdf",
+      "sha256": "0c06e2105a722813c5d9d0f4556f7de771790d43f30d5493a6baf76150ec70fa",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/basics/prompt-tips/prompt_tips.en.pdf",
+      "sha256": "b7f822d01d9ebf17cc3cac74597c4f626b324f351cb80f76d70744610239c38f",
+      "producer": "Skia/PDF m102",
+      "pages": 14,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/basics/prompt-tips/prompt_tips.pdf",
+      "sha256": "db1dcc2394f10cc69e71983b90e1b83e5c789861f3f0a9ad7fa3a27c78553f0a",
+      "producer": "Skia/PDF m138",
+      "pages": 14,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.en.pdf",
+      "sha256": "a15087628328220c007d2392766a5e5472b44d878e17dd68a54f56b595f5f3b4",
+      "producer": "pypdf",
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/ai-codegen-reproducibility/ai-codegen-reproducibility-nondeterminism-warning.pdf",
+      "sha256": "f0355f7e3db69a6a314cae460f7cb7db41cd5eb30fe4e5d16977c01c2b8ffd95",
+      "producer": "pypdf",
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qstringview/qstringview_and_related_views.en.pdf",
+      "sha256": "ff6bc9eaf7a0b6105eaa0eec10a0546a76824498304b1e37821c7f83f0c20079",
+      "producer": "Skia/PDF m102",
+      "pages": 19,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qstringview/qstringview_and_related_views.pdf",
+      "sha256": "ec65119cb7e837ff4a657f71232a443bd374af0540ad0b0b84f1f69aa3053a15",
+      "producer": "Skia/PDF m138",
+      "pages": 19,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-codex-setup.en.pdf",
+      "sha256": "478106bf84130317be17f40f788e0998b6d422f8d7d2e78b8f3f84b844e7b129",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-codex-setup.pdf",
+      "sha256": "e164ced5827a6237278b18732d41ed814fcfd1e7f90b59c1f614ba66700e66ff",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-install.en.pdf",
+      "sha256": "8cdf9223b6782bf5bf9940378229b628c7acd6d53cccadfc6dbdd2c884aadc61",
+      "producer": "Skia/PDF m102",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-install.pdf",
+      "sha256": "8719127e4a934fdd8a6a812e03ce4fa08da81fc78e2a94a67ab0e8c219fe6abc",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-usage.en.pdf",
+      "sha256": "dd0f8c33774abb55c86fa1cc0631af475580a4991f6bdd33a9e4a66d7484479a",
+      "producer": "Skia/PDF m102",
+      "pages": 5,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/qtcreator-mcp/qtcreator-mcp-usage.pdf",
+      "sha256": "89d42937f1025183e13a7c138de5cb3ec4300045d04f6feeb4d00a0912164e8e",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.en.pdf",
+      "sha256": "0bc22d4a7b917f6e18c08571732df0825c8f27e47a4710888ad9f4ab45fcc0e6",
+      "producer": "Skia/PDF m102",
+      "pages": 13,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/spec-first-ai-workflow/ai_spec_workflow_guide.pdf",
+      "sha256": "6c4b7ea1fe1d615233115605d5a586fac9faa015040746ad383fed5beffc87fb",
+      "producer": "Skia/PDF m102",
+      "pages": 13,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.en.pdf",
+      "sha256": "8cce804ccff0c1c7b37363d2c9cef07ffad88cf11c38762a271d422ad0b6018d",
+      "producer": "Skia/PDF m102",
+      "pages": 33,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/FILE_STRUCTURE_GUIDE.pdf",
+      "sha256": "105c362f1646f2260237a49e0e69c4197c70642d85cc5ecac17647511a872828",
+      "producer": "Skia/PDF m138",
+      "pages": 33,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/USER_GUIDE.en.pdf",
+      "sha256": "9daeeddbf09440de6ebf839a458d0c936dc446c3cb7e47b0b00d4e5c63dbf877",
+      "producer": "Skia/PDF m102",
+      "pages": 14,
+      "frontmatter_keyword_hits": [
+        {
+          "page": 13,
+          "text": "genpdf:"
+        }
+      ]
+    },
+    {
+      "path": "docs/development/three-key-documents/USER_GUIDE.pdf",
+      "sha256": "1f748d15e91b750c5e966a13cfb7445646e682b86edd09b71aa3d9fe71d98bd8",
+      "producer": "Skia/PDF m138",
+      "pages": 13,
+      "frontmatter_keyword_hits": [
+        {
+          "page": 12,
+          "text": "genpdf:"
+        }
+      ]
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.en.pdf",
+      "sha256": "cedcfcf95048845bff6f816e7010a53fd265d487db6a35c7659937d4a336fd83",
+      "producer": "Skia/PDF m102",
+      "pages": 26,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-code-generation/three-key-code-generation-guide.pdf",
+      "sha256": "ae35e7032fb4d041fbf958f892c793372a8824478caad19b75e96d0daedec8b7",
+      "producer": "Skia/PDF m138",
+      "pages": 24,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.en.pdf",
+      "sha256": "e27c9be166d5b585c1bfc462fe3c370d26f2931428cb27f65e594e97425e038d",
+      "producer": "Skia/PDF m102",
+      "pages": 23,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-migration/three-key-migration-guide.pdf",
+      "sha256": "d41819567c759445d18fe07cee5388f9b8b913869c4262e4e49ff4159ab95c16",
+      "producer": "Skia/PDF m138",
+      "pages": 23,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.en.pdf",
+      "sha256": "b72297932a26800495096d3caa2bf50ce2a45124467d0fcfaf0869989fdf9867",
+      "producer": "Skia/PDF m102",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/three-key-documents/three-key-reverse-generation/three-key-reverse-generation-guide.pdf",
+      "sha256": "16d8507802dd38faf99fc451fb5619c0909de89fa6222a24d7d19d907d0bfccb",
+      "producer": "Skia/PDF m138",
+      "pages": 21,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.en.pdf",
+      "sha256": "c5b0eb41781b5c89b3237a16f53c278a3a2c3dd4ba20f31d209acbb832b963e8",
+      "producer": "Skia/PDF m102",
+      "pages": 24,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/development/waterfall-ai-workflow/waterfall_ai_workflow_guide.pdf",
+      "sha256": "62bf8d3362c7336ff6eb6c4bb624416bdbdecd1d65aeb1d728ea800d6eae24df",
+      "producer": "Skia/PDF m138",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/perspectives/programmer-value/programmer-value-change.en.pdf",
+      "sha256": "af6f024bd1a9e81055ba703b1fe29ea60f47edd65a798cb5390fbf3e5c81c441",
+      "producer": "Skia/PDF m102",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/perspectives/programmer-value/programmer-value-change.pdf",
+      "sha256": "c2f2ddf00c030bcbc6e66e9021eb4a203a11179a4c4910e4b2b45f9918d2b264",
+      "producer": "Skia/PDF m138",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/practice/ai-presentations/slide-for-ai.en.pdf",
+      "sha256": "f58d775cf6fb2b285cf2464d39ff885e469472ca0ccc17f4fa9ca9e9d3b6bb6e",
+      "producer": "Skia/PDF m102",
+      "pages": 19,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/practice/ai-presentations/slide-for-ai.pdf",
+      "sha256": "d68d9cb4e894a20dbb18f9c785f948b210de9308f5bd59aadf670b396116473f",
+      "producer": "Skia/PDF m138",
+      "pages": 19,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.en.pdf",
+      "sha256": "ec648274bcde3ef0d3223cefeea8163832810d5d599620c1dc4649d765d8a7b3",
+      "producer": "Skia/PDF m102",
+      "pages": 11,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide-intro-slides.pdf",
+      "sha256": "6ab478c95ca72c639411a9feb31505104d3730dc2f8452200ab6e091050f7861",
+      "producer": "Skia/PDF m102",
+      "pages": 11,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide-windows.en.pdf",
+      "sha256": "f0e00078fc4cb0cd03cc212867d0ebeea08c9ba76477d26a0c5eec38078492da",
+      "producer": "Skia/PDF m102",
+      "pages": 15,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide-windows.pdf",
+      "sha256": "863f65974b8dc6f05474fce3225a6f87c0637f72c795685fb0ee52c67e00b404",
+      "producer": "Skia/PDF m102",
+      "pages": 15,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide.en.pdf",
+      "sha256": "b760e9d4b976f204e2f92a663ad18c4f3262ace9b8765322b19c5f77c22eb75e",
+      "producer": "Skia/PDF m102",
+      "pages": 25,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/safety/codex-at-work/codex-safe-work-guide.pdf",
+      "sha256": "41f7040acb8c84b94159e41851db33a003cb13e9f4f253e18b644cbf47f51115",
+      "producer": "Skia/PDF m138",
+      "pages": 27,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/next-md-concurrency-slides.en.pdf",
+      "sha256": "b3255f990574b69c26639bb4fa3eec1d5f3ea95ce97f5280b4aaf7108ec6b8df",
+      "producer": "pypdf",
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/next-md-concurrency-slides.pdf",
+      "sha256": "bad794dc96b0b0a7d589501147cbee361fc886439b1ce959737f9809cc70ad76",
+      "producer": "pypdf",
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/seminar_slides.en.pdf",
+      "sha256": "8f6d845e1810d2f57acfeb592b088458cf9408442942022bfbd2c89fc2d4e81e",
+      "producer": "pypdf",
+      "pages": 29,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/seminar_slides.pdf",
+      "sha256": "bd7b351d4b4a4f61ea4de4e1bc487e4328a1eea7b6205b84db7ca23e6d6dd5f4",
+      "producer": "pypdf",
+      "pages": 29,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/seminar_slides_guide.en.pdf",
+      "sha256": "f8b19a59951a52a6e5560f9cddb5d490d5f254edb5195791706e934c8fac73a1",
+      "producer": "Skia/PDF m102",
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "docs/seminars/next-md/seminar_slides_guide.pdf",
+      "sha256": "a4492dabacbeec3b831c7a6dabb7f95737d44b1692686baf2eb2d7932e63e568",
+      "producer": "Skia/PDF m102",
+      "pages": 14,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/LaserPointer/USER_GUIDE.en.pdf",
+      "sha256": "e706609050765839d9db61ee1035582303ba7ad8bd37034342db1e6e6789302e",
+      "producer": "Skia/PDF m102",
+      "pages": 10,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/LaserPointer/USER_GUIDE.pdf",
+      "sha256": "1feecb806cbb63f2f0355f5d1f8ba0d48e9032872e22370e045f6a9b8a89c920",
+      "producer": "Skia/PDF m138",
+      "pages": 10,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/anker-layout/USER_GUIDE.en.pdf",
+      "sha256": "13979524bdc243d35f0e6f6b6b95cddfb202a66de3919b7e888d8689635d333e",
+      "producer": "Skia/PDF m102",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/anker-layout/USER_GUIDE.pdf",
+      "sha256": "a2229304c95315a3590754752b6cd5055619338e3041fc27dc4dfb65752f9ad0",
+      "producer": "Skia/PDF m138",
+      "pages": 11,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/anker-layout/USER_GUIDE_MERMAID.en.pdf",
+      "sha256": "625d26ff3c3a9724b499c71c5c9158c79890417e046484070a67e496a44fbb50",
+      "producer": "Skia/PDF m102",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/anker-layout/USER_GUIDE_MERMAID.pdf",
+      "sha256": "53575a1a6eab50c2627536a9e34d04b192dec73b5982f4871129184b6626bab5",
+      "producer": "Skia/PDF m138",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/cling/USER_GUIDE.en.pdf",
+      "sha256": "ca7fe2df7185f983d32ecdcf70f18a080858b6ec0510934887bed9cfa446b5e1",
+      "producer": "Skia/PDF m102",
+      "pages": 25,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/cling/USER_GUIDE.pdf",
+      "sha256": "f6411563746714b80873fc03c0a73d8bcb80365a473819be48c17cc6146d833f",
+      "producer": "Skia/PDF m102",
+      "pages": 25,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/dateorder/USER_GUIDE.en.pdf",
+      "sha256": "4ea2761f2a1284c019df019635ecc090c858101506bffc235eeda1fbbf78c57c",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/dateorder/USER_GUIDE.pdf",
+      "sha256": "c1c6139f7597dbaa7b00c249876b52dc34c041ef6e987aa3de9af206dd1ee8d5",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/dtree/USER_GUIDE.en.pdf",
+      "sha256": "4d713d1aa4bed000002519dd848256be516e46c10a7b7a04288f3b7efec72497",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/dtree/USER_GUIDE.pdf",
+      "sha256": "c2cb8dc12671515972203e7f6d5c34a2a1448bc1a684cb215f741d3fc0922995",
+      "producer": "Skia/PDF m102",
+      "pages": 8,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/fileservermcp/USER_GUIDE.en.pdf",
+      "sha256": "fc150652021c180abe5f1d7b9096ca28eff6d9aba202706d4265e89c4681e367",
+      "producer": "Skia/PDF m102",
+      "pages": 16,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/fileservermcp/USER_GUIDE.pdf",
+      "sha256": "996b3e692d6b5618bb7e036a366828b4dbf0de0d95cc0b443d4802ef5b635345",
+      "producer": "Skia/PDF m138",
+      "pages": 32,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/QTCREATOR_GUIDE.en.pdf",
+      "sha256": "1059729f52898553ed1818f530023adfbc696f4baa2d9a5a6c0925cb14be1aad",
+      "producer": "Skia/PDF m102",
+      "pages": 16,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/QTCREATOR_GUIDE.pdf",
+      "sha256": "a4aa681cd50a1748199d7e88ce80f8644e95ed5a2ec6b9fa94075716953f65dc",
+      "producer": "Skia/PDF m102",
+      "pages": 16,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.en.pdf",
+      "sha256": "a700333efa6310d342b7027dc76ad85abf4e5b98ec558919a7e19a0e295b5ba8",
+      "producer": "Skia/PDF m102",
+      "pages": 14,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/QTCREATOR_MCP_ICPP_GUIDE.pdf",
+      "sha256": "1351b372aa1a97ca15a1933bcde54c8759fbb2dd40d48e166302282ae7b6851b",
+      "producer": "Skia/PDF m138",
+      "pages": 14,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/USER_GUIDE.en.pdf",
+      "sha256": "9ec43c090f618ea3604f08e013d53b347cdfc590f159cc2efc32ba0d08a0ed99",
+      "producer": "Skia/PDF m102",
+      "pages": 71,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/USER_GUIDE.pdf",
+      "sha256": "93ce220220df39518b4a35ed6277e77a2bae7a04b38eca07ee72c5132d522cf6",
+      "producer": "Skia/PDF m102",
+      "pages": 69,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/VSCODE_COPILOT_GUIDE.en.pdf",
+      "sha256": "f9d9a601f295144284a7d38877a54611f1438e8afc49181cdc96d138c59c0f11",
+      "producer": "Skia/PDF m102",
+      "pages": 15,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/VSCODE_COPILOT_GUIDE.pdf",
+      "sha256": "dca016911731dfab9abde4ef21c25e4e1f9a929cc9d0b1717fa5bef613cf996d",
+      "producer": "Skia/PDF m102",
+      "pages": 15,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/icpp-qtcling-overview-slides.en.pdf",
+      "sha256": "a7735fe262b036d1048fc3a3dfa71c6a75ef74ad0c898180c4ca5b9b1220ea41",
+      "producer": "Skia/PDF m102",
+      "pages": 24,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/icpp/icpp-qtcling-overview-slides.pdf",
+      "sha256": "91a0fa0e67608bc467d478c59894c8f6f00a9351f2e4eea665fa1d9a95eac1bb",
+      "producer": "Skia/PDF m138",
+      "pages": 24,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/markdown/Qt - Primary Logo/For Designers and CMYK Printing/For Print - CMYK/Black/Qt logo black cmyk.pdf",
+      "sha256": "44b10b1b8512e42b293f4d2724f5d78293d1bf5d2cc11f1cf022b89cc9e297bf",
+      "producer": "Adobe PDF library 16.07",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/markdown/Qt - Primary Logo/For Designers and CMYK Printing/For Print - CMYK/Neon/Qt logo neon cmyk.pdf",
+      "sha256": "b37835d6699ae9c5931beba0f2030455edc87a6d885f77b483a5c058e0e9517f",
+      "producer": "Adobe PDF library 16.07",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/markdown/Qt - Primary Logo/For Designers and CMYK Printing/For Print - CMYK/White/Qt logo white cmyk.pdf",
+      "sha256": "48fe36238b3bacdcf42381f230d56167455ddc429558f3cf9b7043eb56267d3c",
+      "producer": "Adobe PDF library 16.07",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/objectselector/USER_GUIDE.en.pdf",
+      "sha256": "efb915da9139c81e8f95e3b6b02d9ecede6547166ee64f3882e32936628a9b1d",
+      "producer": "Skia/PDF m102",
+      "pages": 6,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/objectselector/USER_GUIDE.pdf",
+      "sha256": "5cd8f07b639ddf2d82224d69486d8a8846362dddeef4396e0d2d71e6e88c4ef3",
+      "producer": "Skia/PDF m102",
+      "pages": 6,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/propertyeditor/USER_GUIDE.en.pdf",
+      "sha256": "f751ea0ae24691fb4dfc1849f61fb899b3d7db357cbe7d091944d84ea9d6725c",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/propertyeditor/USER_GUIDE.pdf",
+      "sha256": "3b480c9096a66af785a510c022f3051f4a2bc41f971532d35e6de3637c47038c",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/AI_TOOL_SELECTION.en.pdf",
+      "sha256": "fa1b3c522cfb251896e7f07e88d2deb0c802905dda8f8a85d1cdb93e82672540",
+      "producer": "Skia/PDF m102",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/AI_TOOL_SELECTION.pdf",
+      "sha256": "16791106efe91ec4acf7b97534b01a3b9e3906db0a2d9322f53e0ba0f4f8f28f",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/ARCHITECTURE_TO_DESIGN.en.pdf",
+      "sha256": "6436b425ab33b9e319b3ed30ccaa04de9852ead416f5e7d6c7b619cbdd81a655",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/ARCHITECTURE_TO_DESIGN.pdf",
+      "sha256": "bdf5b8d9aa35c47e9d86c4202504890da2592757eaf8c2d48d851110e1ca2cd8",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/CONSULTING_SUMMARY.en.pdf",
+      "sha256": "d762a137b939d192634e82c31c3a4505ec2db7ffafbeb629687ea8c014d8bb70",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/CONSULTING_SUMMARY.pdf",
+      "sha256": "f8007c3ff431383a8a892f14ac2a09dd0dc08cfeb71d2066527fa12c7c3599d6",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/DESIGN_TO_IMPLEMENTATION.en.pdf",
+      "sha256": "5d75afa9b4116473cac2b14563d6c90d30e2a5b14f7723ad0f18050d4165e8d6",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/DESIGN_TO_IMPLEMENTATION.pdf",
+      "sha256": "17110d8601dfe2360f3c00f95431f198e6bfc4d772f82b4b9a5402e68b68c9d8",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/IMPLEMENTATION_TO_VERIFICATION.en.pdf",
+      "sha256": "8c7d44edfb8bc5f9a9a51828cad4a681f44eb2e9af7eeab34829b0d8124feab8",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/IMPLEMENTATION_TO_VERIFICATION.pdf",
+      "sha256": "69db0dbbe3b4d37e0ced997a008f18b42b7b3230c437d1e82d234f92958c5181",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/README.en.pdf",
+      "sha256": "f3f39d606c118280383ffafcb5eb788caca818ad469ad38c41be0f2683400122",
+      "producer": "Skia/PDF m102",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/README.pdf",
+      "sha256": "4e51c80bd6582223e2fcbc658a8ad145d62e9f04b6b284483509c1a5dfe568d7",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUEST_TO_REQUIREMENTS.en.pdf",
+      "sha256": "5a36c18b26eb0a0d0a302c0b42070dbbc9917b6bd22e09c0105314f24bcbe80e",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUEST_TO_REQUIREMENTS.pdf",
+      "sha256": "f4920056570a206b251110c0a5ef730382f94b91e83a8ce5a52f7f16fb5e2d24",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUIREMENTS_TO_ARCHITECTURE.en.pdf",
+      "sha256": "b24f71a8ac76a023bb36aadd1e3cd202d8f0ce3cf578f84444725c334f0f7ad4",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/REQUIREMENTS_TO_ARCHITECTURE.pdf",
+      "sha256": "8f0946147e8f92b844b4cb8b0e1c97a7b544b4e45e3632504689c4d6cc6c18e2",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/VERIFICATION_TO_FOUNDATION.en.pdf",
+      "sha256": "b1e815f0b47562056c165f2905d93a1f2b25489a1e55b83d7637d897b9d621d9",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/consulting/qeyes-ai-development/VERIFICATION_TO_FOUNDATION.pdf",
+      "sha256": "5313fc7dd47db39faf6f4b43b46a53be349edafef09480ac37f2355771a149b0",
+      "producer": "Skia/PDF m138",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/AGENTS_NOTE.en.pdf",
+      "sha256": "993402e175971157a59207c88445270c930c11da5b9b6798edf9ab11853400a1",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/AGENTS_NOTE.pdf",
+      "sha256": "09a1a6d43dc5518beba7943ba7e7f303cc2ca00d4c892bed96cf625b5e7bdfcf",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/EXPERIMENT_PROCEDURE.en.pdf",
+      "sha256": "51303cc5133993536ea98f15b604e588dc0e2be8c05ad139f2055b46943f164b",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/EXPERIMENT_PROCEDURE.pdf",
+      "sha256": "10f94c49d3cde511305327fd7c7db71530bded9996d419c3f16d8ec778683626",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/PIPELINE_SUCCESS_ESTIMATE.en.pdf",
+      "sha256": "0b78e791853bedf4ef8dd80ffbd54624404a035af93644198913123af04c4858",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/PIPELINE_SUCCESS_ESTIMATE.pdf",
+      "sha256": "d6a37cbbd137bb7c59b729ce791ae9cfd48e33ca1637c12f332317ce8a064ce8",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/PROCESS_FORMALIZATION_NOTE.en.pdf",
+      "sha256": "a4ac4cf57a02ad4936c565fd285219537f6487052c5ad3362df9017e598a678d",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/PROCESS_FORMALIZATION_NOTE.pdf",
+      "sha256": "428baf6d5b5a3d2a2d4d08a19198586b6634f9bdb239a36c2cd06bfa829bc6ee",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/READING_ORDER.en.pdf",
+      "sha256": "0f5e0268d0723ec245ef6e8ac0c4469ca2918aa5c709692512f3c6acc06aabee",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/READING_ORDER.pdf",
+      "sha256": "67710f3352ab3cca1210effe10c858bac5fdf00407d6f233a9c6c50a6d0dd9ce",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/README.en.pdf",
+      "sha256": "c4d650f63e8b4db34a77cd59d6dc0f396a2274bb7e02fc0b0dae428993fc3b5c",
+      "producer": "Skia/PDF m102",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/README.pdf",
+      "sha256": "ba280c2cc7db8f6e24c53de242be6d3183fa99f0f5f5f6dbd4ea3f6cfb9d98c8",
+      "producer": "Skia/PDF m138",
+      "pages": 3,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/REMAINING_ISSUES.en.pdf",
+      "sha256": "0e2e85ac71a340e9359bddce1490e6a9db539ac15e4a75d36f580cf2b0d3d071",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/REMAINING_ISSUES.pdf",
+      "sha256": "07d3aa075831c5c35547ed6b1a23ac12bb4a6c26d9738c2720a1651a20c1ade4",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/WORKFLOW.en.pdf",
+      "sha256": "a35216ca745cec9c324fc1850a5f07845a301a01dc10551b102640cc4b025fd7",
+      "producer": "Skia/PDF m102",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/WORKFLOW.pdf",
+      "sha256": "2b90dedf9cffb04d9a652bf7daf30c047710fdf400d8390290614a7bbc7ea20f",
+      "producer": "Skia/PDF m138",
+      "pages": 2,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.en.pdf",
+      "sha256": "f5abbc55486be6af940a1c696e850d7bc07b6b6b349bbef03c3c91d00a53a9bf",
+      "producer": null,
+      "pages": 11,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/architecture-complete-from-pdfs.pdf",
+      "sha256": "f0e77f502c69e2b24f1375f429b6a560b7476ce1767c7f19e40c58d5245728e8",
+      "producer": null,
+      "pages": 11,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/design-complete-from-pdfs.en.pdf",
+      "sha256": "aa989b5ed7d52312cb5f9ac7e0fbc51e85f0509492b75afb861cdcd418aedf11",
+      "producer": null,
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/design-complete-from-pdfs.pdf",
+      "sha256": "61613b4736a4a9b584f9ffb5f3ec0790fc96694f6336f2f5530a1f3fad464ab1",
+      "producer": null,
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.en.pdf",
+      "sha256": "555f4aca0b551b7c4d773df3d9cd50a062df5e2691dd661c61e7247db200c1ed",
+      "producer": null,
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/foundation-complete-from-pdfs.pdf",
+      "sha256": "2a4029ff3b8c7bbf9be2f15ab2413d2f608699b3aeb4ab9dbb019c082df70ee2",
+      "producer": null,
+      "pages": 18,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.en.pdf",
+      "sha256": "acf1e66adbcb00bbd80256a5316ac10532d435eb0c1d805ad1ad65c889b3a5fe",
+      "producer": null,
+      "pages": 9,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/implementation-complete-from-pdfs.pdf",
+      "sha256": "397d714f8e23a45b0dca2cdf691b642ea4f189402b3c04d570fb237b03bd94f4",
+      "producer": null,
+      "pages": 9,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/request-complete-from-pdfs.en.pdf",
+      "sha256": "71ad22d36df13fd9a6ae854cda9864f084be305d094f9cae2f1b9609999bcad7",
+      "producer": null,
+      "pages": 6,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/request-complete-from-pdfs.pdf",
+      "sha256": "4cb526040a6f74112e50991512007e948aff39dfd0642758682402d1995da8ad",
+      "producer": null,
+      "pages": 6,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.en.pdf",
+      "sha256": "b07ccb1bb16a27c96427de132d4b54d10d66fbf0d037aa90a48960ff6205a583",
+      "producer": null,
+      "pages": 9,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/requirements-complete-from-pdfs.pdf",
+      "sha256": "bcd0bf3c355787a69607760220a5bf9b4537a2cf4014b6797213408891604a1b",
+      "producer": null,
+      "pages": 10,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.en.pdf",
+      "sha256": "2e4d231009896431c2376a371a6f351f6369ea81eb9ea62e333015c9b38116c2",
+      "producer": null,
+      "pages": 13,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qeyes/docs/pdf/verification-complete-from-pdfs.pdf",
+      "sha256": "94ffc8d49cc151178707948702543386da5ae20e8275199060b2704c22e10fb3",
+      "producer": null,
+      "pages": 13,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.en.pdf",
+      "sha256": "1117b29e82cdb2b3b37aa82a879c5a15d1c822511dd70c8866bef8454f36aa0e",
+      "producer": "Skia/PDF m102",
+      "pages": 9,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/qmlprofileranalyzer/samples/SAMPLES_TRACE_REPORT.pdf",
+      "sha256": "f822ac9a2bb0163862b9abaa79e006af781a2f6d49f4ced46f6da7510a546109",
+      "producer": "Skia/PDF m102",
+      "pages": 9,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/vu-stereo/USER_GUIDE.en.pdf",
+      "sha256": "39a8d2ab49fc304a0580a61cb4739b3c26a6849c5a4a38a7a195633d8c64c9fd",
+      "producer": "Skia/PDF m102",
+      "pages": 8,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/warikan/USER_GUIDE.en.pdf",
+      "sha256": "31d0858075fc0e04899977e061a59c1c42329f50fb9acb4b2a0c2d603f16c87f",
+      "producer": "Skia/PDF m102",
+      "pages": 4,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/warikan/USER_GUIDE.pdf",
+      "sha256": "41d147922fc4e6e6a347fd215b5a274988dedde7adb2c0011fac1a0b79af9f1c",
+      "producer": "Skia/PDF m138",
+      "pages": 5,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/copilot_completion_guide.en.pdf",
+      "sha256": "cc795047e4f526bb838d0639021527ada8558bc643a8b658b2770289443ef07b",
+      "producer": "Skia/PDF m102",
+      "pages": 8,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/copilot_completion_guide.pdf",
+      "sha256": "4757f357add39d870c414adc100bcbf1eeedd699d136c5cd97274d8a621753a9",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/qt_ai_test_workflow_slides.en.pdf",
+      "sha256": "956e4e8f9975d34bd6f7321414021f11488514dec72666761616739b43ccbe2c",
+      "producer": "Skia/PDF m102",
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/qt_ai_test_workflow_slides.pdf",
+      "sha256": "81131f7caabcfb5b9852d18cb39469f12a9d38d63ca7586b8733b5ea43d56c21",
+      "producer": "Skia/PDF m102",
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/qt_ai_workflow_slides.en.pdf",
+      "sha256": "dec361e8c93c1b76235146e6627bd9b4394346c817cfb658f6491b870f96ca4c",
+      "producer": "Skia/PDF m102",
+      "pages": 20,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/docs/qt_ai_workflow_slides.pdf",
+      "sha256": "0e4aecbd7bf63ffc336a47febee27bd715bfe4f5e9bb270397d99c612d02da10",
+      "producer": "Skia/PDF m102",
+      "pages": 20,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/whiteboard-app/USER_GUIDE.en.pdf",
+      "sha256": "9f0acd677e5ec3e6738a389e531f9b859e131cd97e2223353eac7d1c695e2c64",
+      "producer": "Skia/PDF m102",
+      "pages": 24,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "tools/whiteboard/whiteboard-app/USER_GUIDE.pdf",
+      "sha256": "7cb2b2fb9f1fc503afcd3782632c6f0835160297dc642e117609608bb05972be",
+      "producer": "Skia/PDF m102",
+      "pages": 23,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.en.pdf",
+      "sha256": "ea9d48213e58de50367dec02e5760dbf734705abd65ed3531f1c23fd3472ab03",
+      "producer": "Skia/PDF m102",
+      "pages": 30,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/app-generation-workflow/USER_GUIDE.pdf",
+      "sha256": "9e244cdb90ceea72d69d7a7cb657ea29beaa8cbe3e2c6420273ebbd062969f77",
+      "producer": "Skia/PDF m102",
+      "pages": 29,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/arch/seminar_slides.en.pdf",
+      "sha256": "7f770519fd81a3d72a914652ec11f8b481c94dcbee9ccc7c0e6b3820c83e1e37",
+      "producer": "pypdf",
+      "pages": 34,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/arch/seminar_slides.pdf",
+      "sha256": "ac54fbc8aff0d6fba2fc59436d201ee7270f7c439fa0d9a65d20d78305852f36",
+      "producer": "pypdf",
+      "pages": 34,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/arch/seminar_slides_guide.en.pdf",
+      "sha256": "26c4bbcfa3f42d6b42fc2661e74476c3030376003565a8e0539ba9fbbf2052d3",
+      "producer": "Skia/PDF m102",
+      "pages": 12,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/arch/seminar_slides_guide.pdf",
+      "sha256": "b887fce5864fc86dfed35d25207bfe25acdebf957d98e0ec581a4e2c62deaf6f",
+      "producer": "Skia/PDF m138",
+      "pages": 10,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.en.pdf",
+      "sha256": "a0d657a9eb8c5e480c829c1b72a30b5599680f1df0f2cf3ca82f59969bcd665d",
+      "producer": "pypdf",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/app_generation_loop_engineering_concept.pdf",
+      "sha256": "85f1c36d3a85b749f7db4414a694501629d3d3d98d8a9eed673064281928869d",
+      "producer": "pypdf",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/copilot_completion_guide.en.pdf",
+      "sha256": "cc795047e4f526bb838d0639021527ada8558bc643a8b658b2770289443ef07b",
+      "producer": "Skia/PDF m102",
+      "pages": 8,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/copilot_completion_guide.pdf",
+      "sha256": "4757f357add39d870c414adc100bcbf1eeedd699d136c5cd97274d8a621753a9",
+      "producer": "Skia/PDF m102",
+      "pages": 7,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.en.pdf",
+      "sha256": "956e4e8f9975d34bd6f7321414021f11488514dec72666761616739b43ccbe2c",
+      "producer": "Skia/PDF m102",
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/qt_ai_test_workflow_slides.pdf",
+      "sha256": "81131f7caabcfb5b9852d18cb39469f12a9d38d63ca7586b8733b5ea43d56c21",
+      "producer": "Skia/PDF m102",
+      "pages": 17,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.en.pdf",
+      "sha256": "dec361e8c93c1b76235146e6627bd9b4394346c817cfb658f6491b870f96ca4c",
+      "producer": "Skia/PDF m102",
+      "pages": 20,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/qt_ai_workflow_slides.pdf",
+      "sha256": "0e4aecbd7bf63ffc336a47febee27bd715bfe4f5e9bb270397d99c612d02da10",
+      "producer": "Skia/PDF m102",
+      "pages": 20,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.en.pdf",
+      "sha256": "89c44b9f032cbac34055da225316c77e92c544eebbd460ec813226429e3ae7de",
+      "producer": "pypdf",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/docs/teacher_worker_coordinator_concept.pdf",
+      "sha256": "f16fb1e3f8b902e117c579ecd30672433a4581e2eb5bd0f534f80849bf482c47",
+      "producer": "pypdf",
+      "pages": 1,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.en.pdf",
+      "sha256": "7d81b45f378a372ee1346d0865c9da70d334c83c4e7bd4a4620a9f4587432763",
+      "producer": "pypdf",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/app-generation-workflow/seminars/app-generation-workflow/seminar_slides.pdf",
+      "sha256": "3d0d1beb0c47e73e858bb4ed6850c1f9b8540200f9d5063e21a5d33e0938d026",
+      "producer": "pypdf",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/work-templates/next_md_practice_guide.en.pdf",
+      "sha256": "61643af5061d12675f28b37ba76693da66bf04569b65b00200dde70747524816",
+      "producer": "Skia/PDF m102",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    },
+    {
+      "path": "workflows/work-templates/next_md_practice_guide.pdf",
+      "sha256": "80a29b5787d76bc76e1003dfb1f8e6d6f7a824b9b382871a56b7d8c43bdb1336",
+      "producer": "Skia/PDF m102",
+      "pages": 22,
+      "frontmatter_keyword_hits": []
+    }
+  ]
+}

@@ -30,7 +30,7 @@ Run `./build/qjs` to try expressions and functions in the default JavaScript mod
 
 ## Guide and distribution
 
-- [User guide](USER_GUIDE.en.md)
+- [User guide](USER_GUIDE.en.md) · [PDF](USER_GUIDE.en.pdf)
 - [JavaScript examples](examples/qjs/) and [QML examples](examples/qml/)
 - [How JavaScript differs between qjs and QML](QJS_QML_COMPARISON.en.md)
 - [Source ZIP](qjs-release-20260414.zip)

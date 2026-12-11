@@ -6,7 +6,7 @@
 
 ## 収録資料
 
-- [codex_safe_usage_rules.md](codex_safe_usage_rules.md)
+- [codex_safe_usage_rules.md](codex_safe_usage_rules.md) · [PDF](codex_safe_usage_rules.pdf)
 
 ## 関連資料
 
@@ -16,5 +16,5 @@
 
 `~/Sites/technical-document/codex/`
 
-2026年11月13日改訂の原稿と、存在する配布PDFを正本と同一の内容で収録しています。READMEは公開用の案内として追加しました。
+2026年11月13日改訂の原稿を正本と同一の内容で収録し、公開用PDFは原稿からgenpdfで生成しています。READMEは公開用の案内として追加しました。
 製品固有の説明の確認日と適用範囲は本文を参照してください。

@@ -30,7 +30,7 @@ narrow
 
 ## ガイドと配布物
 
-- [利用ガイド](USER_GUIDE.md)
+- [利用ガイド](USER_GUIDE.md) · [PDF](USER_GUIDE.pdf)
 - [JavaScript サンプル](examples/qjs/)・[QML サンプル](examples/qml/)
 - [qjs と QML の比較](QJS_QML_COMPARISON.md)
 - [ソース配布 ZIP](qjs-release-20260414.zip)
