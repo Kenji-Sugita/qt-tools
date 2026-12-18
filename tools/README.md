@@ -173,6 +173,7 @@ ObjectSelector と組み合わせるほか、
 
 | Directory | Tool | Description |
 |---|---|---|
+| [chatinstructor](chatinstructor/README.md) | ChatInstructor | セミナーや実演用の指示文を事前に登録し、クリックしてコピーできます |
 | [LaserPointer](LaserPointer/README.md) | LaserPointer | 画面上にレーザー光点を表示する説明用ツールです。ドラッグ移動、マウスポインター追従、点滅、軌跡に対応します |
 | [seminartimer](seminartimer/USER_GUIDE.md) | SeminarTimer | セミナー、演習、休憩などの残り時間を表示するタイマーです [PDF利用ガイド](seminartimer/USER_GUIDE.pdf) |
 
@@ -183,6 +184,7 @@ ObjectSelector と組み合わせるほか、
 
 | Directory | Tool | Description |
 |---|---|---|
+| [brucelee](brucelee/README.md) | Bruce Lee Quotes | 短い引用と出典付き要約を日英で表示し、日本語訳や解釈を切り替えるデスクトップアプリです |
 | [qeyes](qeyes/README.md) | Qeyes | classic Xeyes を Qt Widgets で再実装したデスクトップアクセサリーです [PDF利用ガイド](qeyes/USER_GUIDE.pdf) |
 | [vu-stereo](vu-stereo/README.md) | VuStereo | macOS のシステム再生音をアナログ風 VU メーターで表示します |
 

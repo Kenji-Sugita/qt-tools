@@ -1,8 +1,8 @@
 # English editions / 英語版一覧
 
-This index pairs 190 publications with their Japanese editions (180 previously indexed publications and ten existing guide pairs added with their PDFs). Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
+This index pairs 192 publications with their Japanese editions. Select a format to open the document. The VuStereo archive contains the Japanese PDF. Three PDF titles shared by Whiteboard and App Generation Workflow each appear once.
 
-従来の180件とPDFを追加した既存ガイド10件（計190件）を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
+資料192件を、日本語版と対応づけて掲載しています。各資料の形式を選ぶと本文が開きます。VuStereo の日本語 PDF は配布 ZIP 内にあります。Whiteboard とアプリ生成ワークフローに共通する3件の PDF は、それぞれ1件と数えています。
 
 [Qt Tools (English)](../../README.en.md) · [Qt Tools（日本語）](../../README.md)
 
@@ -65,6 +65,18 @@ This index pairs 190 publications with their Japanese editions (180 previously i
 | next-md-concurrency-slides | [PDF](../../docs/seminars/next-md/next-md-concurrency-slides.en.pdf) · [Markdown](../../docs/seminars/next-md/next-md-concurrency-slides.en.md) | [PDF](../../docs/seminars/next-md/next-md-concurrency-slides.pdf) |
 | Managing Work Context with NEXT.md | [PDF](../../docs/seminars/next-md/seminar_slides.en.pdf) · [Markdown](../../docs/seminars/next-md/seminar_slides.en.md) | [PDF](../../docs/seminars/next-md/seminar_slides.pdf) |
 | Work Context Management and NEXT.md | [PDF](../../docs/seminars/next-md/seminar_slides_guide.en.pdf) · [Markdown](../../docs/seminars/next-md/seminar_slides_guide.en.md) | [PDF](../../docs/seminars/next-md/seminar_slides_guide.pdf) |
+
+## tools / brucelee
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| Bruce Lee Quotes User Guide | [Markdown](../../tools/brucelee/USER_GUIDE.en.md) | [Markdown](../../tools/brucelee/USER_GUIDE.md) |
+
+## tools / chatinstructor
+
+| Publication | English edition | Japanese edition |
+|---|---|---|
+| ChatInstructor User Guide | [Markdown](../../tools/chatinstructor/USER_GUIDE.en.md) | [Markdown](../../tools/chatinstructor/USER_GUIDE.md) |
 
 ## tools / cutter
 

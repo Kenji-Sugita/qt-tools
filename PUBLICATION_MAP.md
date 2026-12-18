@@ -46,6 +46,8 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 | `technical-document/qstringview/` | [docs/development/qstringview/](docs/development/qstringview/) | 新規 / New |
 | `tools/latest/` | [tools/latest/](tools/latest/) | 新規 / New |
 | `technical-document/human-in-the-loop/` | [docs/development/spec-first-ai-workflow/](docs/development/spec-first-ai-workflow/) | 新規 / New |
+| `tools/brucelee/` | [tools/brucelee/](tools/brucelee/) | 新規 / New |
+| `tools/chatinstructor/` | [tools/chatinstructor/](tools/chatinstructor/) | 新規 / New |
 
 ## 同期・移行時の注意 / Synchronization and Migration
 
@@ -83,3 +85,5 @@ The canonical sources remain in `~/Sites`; this repository holds the public dist
 
 - 2026-12-11: genpdf形式の既存原稿のうち単独PDF未収録の25件を、利用者の依頼により公開用リポジトリーでgenpdfから生成した。既存PDF・ZIP・正本は変更しない。既存の結合PDF、ZIP収録PDF、雛形、記法検証用サンプルは重複収録しない。生成範囲と正本との区別は[検証記録 / Verification](verification/genpdf-audit-20261211/README.md)を参照。
 - Public-repository PDFs were generated with genpdf for 25 previously unbundled documents; existing distributions, archives, and canonical sources remain unchanged. The linked verification record distinguishes new PDFs from the original distributions.
+
+- 2026-12-19に取り込んだ Bruce Lee Quotes 1.1.0 と ChatInstructor 初版は、Sitesの配布ZIPを展開し、英語の案内と利用ガイドを追加した。アーカイブの照合とビルド結果は検証記録を参照。 / The English README and user guides accompany the extracted Sites distributions. [検証記録 / Verification](verification/sites-sync-20261219/README.md)

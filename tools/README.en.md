@@ -162,6 +162,7 @@ You can combine it with ObjectSelector or use it independently by passing any
 
 | Directory | Tool | Description |
 |---|---|---|
+| [chatinstructor](chatinstructor/README.en.md) | ChatInstructor | Prepare prompts for AI seminars and click to copy each one during a demonstration. |
 | [LaserPointer](LaserPointer/README.en.md) | LaserPointer | Highlight areas on screen with a laser spot, with dragging, cursor tracking, blinking, and trails. [PDF guide](LaserPointer/USER_GUIDE.en.pdf) |
 | [seminartimer](seminartimer/USER_GUIDE.en.md) | SeminarTimer | A timer that displays the time remaining for seminars, exercises, breaks, and similar activities. [PDF guide](seminartimer/USER_GUIDE.en.pdf) |
 
@@ -171,6 +172,7 @@ For creating explanatory diagrams and sharing them on screen, see WhiteboardApp 
 
 | Directory | Tool | Description |
 |---|---|---|
+| [brucelee](brucelee/README.en.md) | Bruce Lee Quotes | Browse short quotations, sourced summaries and editorial interpretations in a Qt Widgets desktop app. |
 | [qeyes](qeyes/README.en.md) | Qeyes | A desktop accessory that reimplements the classic Xeyes using Qt Widgets. [PDF guide](qeyes/USER_GUIDE.en.pdf) |
 | [vu-stereo](vu-stereo/README.en.md) | VuStereo | Display macOS system audio playback levels on analog-style VU meters. [PDF guide](vu-stereo/USER_GUIDE.en.pdf) |
 

@@ -1,0 +1,78 @@
+{
+  "version": "1.1.0",
+  "packaging_revision": 1,
+  "prepared_on": "2026-12-19",
+  "host": "papi3",
+  "status": "prepared; not published",
+  "source_tag": "brucelee-v1.1.0",
+  "artifacts": [
+    {
+      "filename": "BruceLeeQuotes-1.1.0-windows-x64.zip",
+      "size_bytes": 24180117,
+      "sha256": "5d3d397a2b65d65581e3ce752209f1edd6d15902c8186a57a2d6da1b1a164d64",
+      "platform": "Windows",
+      "architectures": [
+        "x64"
+      ],
+      "qt_version": "6.12.0",
+      "source_commit": null,
+      "source_note": "Build commit not supplied; current quote text verified in EXE. Binary bytes unchanged from supplied ZIP.",
+      "original_sha256": "a922902e8a42d4c4d449fe994ac5554cea5d5ddc0a1d3339af9421f4390d00bc",
+      "signing": "not verified",
+      "runtime_verification": "User confirmed Windows startup; OS version and per-architecture coverage not supplied",
+      "minimum_os": null
+    },
+    {
+      "filename": "BruceLeeQuotes-1.1.0-windows-arm64.zip",
+      "size_bytes": 13480259,
+      "sha256": "b93c2542ef7877f366ce3cd109da2b157d1be016a74de058309e74f134115325",
+      "platform": "Windows",
+      "architectures": [
+        "arm64"
+      ],
+      "qt_version": "6.12.0",
+      "source_commit": null,
+      "source_note": "Build commit not supplied; current quote text verified in EXE. Binary bytes unchanged from supplied ZIP.",
+      "original_sha256": "72d3f09f7cdc684c119aa94c5656c5cc16da29ed4474f2ee42e070279bc6f8db",
+      "signing": "not verified",
+      "runtime_verification": "User confirmed Windows startup; OS version and per-architecture coverage not supplied",
+      "minimum_os": null
+    },
+    {
+      "filename": "brucelee-1.1.0-macos-universal.dmg",
+      "size_bytes": 48053762,
+      "sha256": "06f2daff435b5ccb1b5b1be8908ffc3b9467aaff362e548f28f3a24ab1d6f400",
+      "platform": "macOS",
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "qt_version": "6.12.1",
+      "source_commit": "f37a428e50424ac14d6e8bca95d55e4f975d69d0",
+      "source_note": "App bundle unchanged from previously verified universal build; enclosing documentation updated.",
+      "signing": "ad-hoc; not notarized",
+      "runtime_verification": "papi3 macOS 26.6.2 arm64; Intel hardware not tested",
+      "minimum_os": "14.4"
+    },
+    {
+      "filename": "brucelee-1.1.0-source.zip",
+      "size_bytes": 30160,
+      "sha256": "16116b9468936d1e9690f33c64436427e0316833b9f4360c2eec4b1d196edd89",
+      "platform": "source",
+      "source_tag": "brucelee-v1.1.0",
+      "contents": [
+        "CMakeLists.txt",
+        "src/CMakeLists.txt",
+        "src/main.cpp",
+        "src/quotewindow.cpp",
+        "src/quotes.h",
+        "include/quote.h",
+        "include/quotewindow.h",
+        "README.md",
+        "SOURCES.md",
+        "USER_GUIDE.md",
+        "CHANGELOG.md"
+      ]
+    }
+  ]
+}
