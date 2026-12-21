@@ -30,9 +30,6 @@ NEXT.md には次回再開に必要な要点と、必要なら `backlog.md` へ�
 
 ## 未完了
 
-- 次回の作業判断に必要な未完了だけを書く
-- 詳細な残作業、問題点、保留事項は `backlog.md` に移す
-
 - Windows ARM64 native qtcling:
   - install先は `libedit-win-arm64/`。`edit.lib`, `compat.lib`, `pdcurses.lib`, `regex.lib`, `terminfo.lib` と `histedit.h` を生成済み。
   - `dumpbin /headers` でdemoと`edit.lib`が`AA64 machine (ARM64)`であることを確認済み。
@@ -51,7 +48,6 @@ NEXT.md には次回再開に必要な要点と、必要なら `backlog.md` へ�
   - Qt callbackはARM64 native `bin/qtcling-win.dll`、REPL startupは`src/qtguiwin-startup.cpp`を使う。
   - rootの`VERSION`はWindowsで標準header`<version>`と衝突するため、`QTCLING_VERSION`へ改名した。
   - 詳細は`docs/windows-native-arm64.md`に記録した。
-
 
 - macOS/Linux側の`origin/master`はWindows ARM64対応commitへmerge済み。
   - merge commitは`8c66550`。

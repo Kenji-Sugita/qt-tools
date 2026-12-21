@@ -75,7 +75,7 @@
    - REPL 入出力、line editor、history、command registry、help、editor 起動、buffer / file 管理、clipboard、外部コマンド、settings は共通化する案。
    - QML preview、reload、QML logs / errors、import path、qmllint / qmlformat、Qt Quick object inspection は `iqml` mode 固有にする案。
    - QtQuick 依存が `icpp` 側に重すぎる場合は、共通 library + `icpp` / `iqml` 別 binary に分ける。
-   - `../iqml/DESIGN.md` / `../iqml/NEXT.md` は Qt ネイティブ host app の構想を記載しているが、同一バイナリに統合するかは明記していない。
+   - 別の開発ツリーで管理する iqml の設計メモには Qt ネイティブ host app の構想がある。同一バイナリに統合するかは未決定。
    - 実装前に構成を一本化し、v0.1 の範囲について許可を得る。
 3. Qt Creator ガイドの文書修正は完了。GUI実画面での連携確認は `backlog.md` を参照する。
 4. incomplete source guard を次に変更する場合は、`.load` と登録ファイル再評価の自動回帰テストを追加する。
@@ -100,11 +100,10 @@
 - `src/ReplSessionEdit.cpp`
 - `include/icpp/ReplSessionImpl.h`
 - `backlog.md`
-- `../iqml/DESIGN.md`
-- `../iqml/NEXT.md`
+- iqml の設計・引き継ぎは別の開発ツリーにある。
 
 ## 注意
 
-- 今回のリポジトリ root は `/Users/sugita/prj/zenn/qt-tools`。既存の未追跡 `release-order.txt` を保持し、コミット時は今回の対象ファイルだけを明示して stage する。
+- 作業は qt-tools のリポジトリルートから再開する。既存の未追跡 `release-order.txt` を保持し、コミット時は今回の対象ファイルだけを明示して stage する。
 - `CMakeLists.txt` を変更する前に `~/AGENTS.cmake.md` を読む。
 - 指示にない機能追加や仕様変更は、内容・必要性・既存挙動への影響を示して許可を得てから実装する。

@@ -9,7 +9,7 @@
 
 - 2026-12-21、Sites の配布資料を GitHub の `main`（`4d7e168`）と照合した。仕様先行型AI活用法、ChatInstructor 初版、Work Templates の12月9日版、Bruce Lee Quotes 1.1.0 は公開済み。マルチAIコーディネーターの外部公開は当面見送りとする。
   - 文書更新候補 `0.1.0-38bf9bfd88d1-001` は Sites の `b70cb5a` に収録済み。社内サーバーへの反映は利用者報告で確認した。配布URLからの取得・ハッシュ・アクセス範囲の確認結果は Sites の記録上、受領待ち。配布と検証の経緯は Sites の `reports/multi-ai-coordinator-docs-20261219/README.md` を参照する。
-  - pooh.local で、共同編集者の権限確認（`19bf026`）を含むローカルの `main`（`ee88c32`）と `origin/main`（`4d7e168`）を統合した。GitHub への push は未実施。
+  - pooh.local で、共同編集者の権限確認（`19bf026`）を含むローカルの `main`（`ee88c32`）と `origin/main`（`4d7e168`）を統合した。12月21日に、統合コミット `fe0a83a` と GitHub の `main` が一致することを確認した。
 
 - 2026-12-19、SitesからBruce Lee Quotes 1.1.0（`51a878b`）とChatInstructor初版（`1151749`）を取り込んだ。日英のツール索引と公開先対応表を更新した。
   - Bruce Lee QuotesはソースとmacOSユニバーサルDMG、Windows x64・ARM64 ZIP、日英の利用ガイドを収録した。[Bruce Lee Quotes](tools/brucelee/README.md)
