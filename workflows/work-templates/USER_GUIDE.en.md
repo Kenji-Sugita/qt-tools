@@ -9,7 +9,7 @@ genpdf:
     with NEXT, backlog, and DECISIONS
   author: ""
   version: 1.0
-  date: 2026-12-07
+  date: 2026-12-09
   font_size: 11pt
   page_numbers: true
   table:
@@ -307,7 +307,8 @@ Review Git diffs, recent commits, related documents, and validation results to e
 
 ### 9.2 Organize the Three Files
 
-- Organize completed temporary items in `NEXT.md` and describe the next work state.
+- At the start of `NEXT.md`, state where work stands and what to do next. For each waiting task, say what must happen before it can resume.
+- When a version, schedule, or completion status changes, check Next Actions and Incomplete Items. For example, after distributing a new version, correct any instructions that still call for distributing the old one.
 - Store remaining long-term issues, problems, and deferred items in `backlog.md`.
 - Store policies, rationale, specifications, and constraints established during work in `DECISIONS.md`.
 
@@ -350,6 +351,12 @@ The AI does not include the reminder if the files are already up to date or ther
 ### 10.3 How to Ask the AI
 
 In the target project's working environment, ask: "Update `NEXT.md` to reflect the current state of the work." The AI reads `~/AGENTS.next.md` as instructed at the beginning of `NEXT.md`, then checks Git diffs, recent commits, all three management files, and related documents. You do not need to list `backlog.md` and `DECISIONS.md` in the request.
+
+Install the latest shared rules from the repository as `~/AGENTS.next.md` on each host. Your project's existing `NEXT.md` keeps its contents until you ask the AI to update it. If past work has buried the next steps, ask the AI to organize it once:
+
+> Please organize the existing NEXT.md using the new rules. Put the next steps at the top, including what needs to happen before each waiting task can resume. For completed work, check that the details are available in a verification record or a Git commit, then keep the conclusion and a reference in NEXT.md.
+
+After that, or if the next steps are already clear at the top, “Please update NEXT.md” is enough. Summarizing completed work at each update keeps the file short enough to scan when you return.
 
 ### 10.4 Routine Updates and Prior Confirmation
 
@@ -452,12 +459,13 @@ This leads to inconsistent updates. Choose an authoritative source and reference
 
 ## 15. Post-Update Checklist
 
-- [ ] `NEXT.md` alone explains the current state and next actions.
+- [ ] The opening of `NEXT.md` explains where work stands and what to do next. Each waiting task says what must happen before it can resume.
+- [ ] Next Actions and Incomplete Items agree with the current version, schedule, and completion status.
 - [ ] Illustrative entries in `NEXT.md` have been replaced with the minimum information needed to resume.
 - [ ] `~/AGENTS.next.md` is installed and consistent across hosts in use.
 - [ ] Issues not to be tackled immediately next time are separated into `backlog.md`.
 - [ ] Lasting decisions, rationale, specifications, and constraints are saved in `DECISIONS.md`.
-- [ ] Completion history and validation results have a traceable location.
+- [ ] The document or commit with the details of completed work has been checked. The handoff includes the conclusion needed to resume and a reference to that record.
 - [ ] Cross-file references are correct.
 - [ ] No information was deleted solely because of age.
 - [ ] Existing uncommitted changes and unrelated files were not changed.

@@ -1,5 +1,7 @@
 # Work Templates
 
+[PDF guide](USER_GUIDE.en.pdf)
+
 This directory contains document templates for starting new work or projects.
 They separate information needed to resume work, long-term outstanding tasks,
 and design decisions to keep `NEXT.md` manageable and prevent important decisions
@@ -128,6 +130,14 @@ unresolved design decisions.
 
 Do not use it to store completion history, verification logs, or design decisions.
 
+## Applying the Updated Rules to an Existing Project
+
+Install the latest shared rules from the repository as `~/AGENTS.next.md` on each host. Your project's existing `NEXT.md` keeps its contents until you ask the AI to update it. If past work has buried the next steps, ask the AI to organize it once:
+
+> Please organize the existing NEXT.md using the new rules. Put the next steps at the top, including what needs to happen before each waiting task can resume. For completed work, check that the details are available in a verification record or a Git commit, then keep the conclusion and a reference in NEXT.md.
+
+After that, or if the next steps are already clear at the top, “Please update NEXT.md” is enough. Summarizing completed work at each update keeps the file short enough to scan when you return.
+
 ## Updating After Work
 
 Ask Codex to update `NEXT.md` to reflect the current state. The referenced
@@ -137,10 +147,10 @@ review Git changes, recent commits, and related documents, and update all three 
 The normal update flow is:
 
 1. Reflect completed work in source, README, CHANGELOG, Git commits, or similar records.
-2. Update the current state and immediate work in `NEXT.md`.
+2. At the start of `NEXT.md`, state where work stands and what to do next. If a task is waiting, say what must happen before it can resume.
 3. Record new design decisions in `DECISIONS.md`.
 4. Move outstanding or deferred work outside the immediate scope to `backlog.md`.
-5. Check diffs and references, and run `git diff --check` if possible.
+5. When a version, schedule, or completion status changes, check Next Actions and Incomplete Items and correct any outdated instructions. Review the diff and references, and run `git diff --check` if possible.
 
 ## Major Reorganization
 

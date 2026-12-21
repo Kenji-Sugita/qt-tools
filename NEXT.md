@@ -9,16 +9,43 @@
 
 - 2026-12-21、Sites の配布資料を GitHub の `main`（`4d7e168`）と照合した。仕様先行型AI活用法、ChatInstructor 初版、Work Templates の12月9日版、Bruce Lee Quotes 1.1.0 は公開済み。マルチAIコーディネーターの外部公開は当面見送りとする。
   - 文書更新候補 `0.1.0-38bf9bfd88d1-001` は Sites の `b70cb5a` に収録済み。社内サーバーへの反映は利用者報告で確認した。配布URLからの取得・ハッシュ・アクセス範囲の確認結果は Sites の記録上、受領待ち。配布と検証の経緯は Sites の `reports/multi-ai-coordinator-docs-20261219/README.md` を参照する。
-  - このチェックアウトには共同編集者の権限確認を記録した `19bf026` がある。次に GitHub へ反映する作業では、リモートを取得し、双方の記録を保って履歴を統合する。
+  - pooh.local で、共同編集者の権限確認（`19bf026`）を含むローカルの `main`（`ee88c32`）と `origin/main`（`4d7e168`）を統合した。GitHub への push は未実施。
+
+- 2026-12-19、SitesからBruce Lee Quotes 1.1.0（`51a878b`）とChatInstructor初版（`1151749`）を取り込んだ。日英のツール索引と公開先対応表を更新した。
+  - Bruce Lee QuotesはソースとmacOSユニバーサルDMG、Windows x64・ARM64 ZIP、日英の利用ガイドを収録した。[Bruce Lee Quotes](tools/brucelee/README.md)
+  - ChatInstructorはプロトタイプのソース、操作画面2枚、日英の利用ガイドを収録した。[ChatInstructor](tools/chatinstructor/README.md)
+  - 配布物5点をSitesと全バイト照合した。papi3のmacOS arm64・Qt 6.12.1で両ツールをビルドし、offscreenで起動を確認した。ChatInstructorのMOCが `/tmp` 経由で失敗する場合は、チェックアウトの近くにビルド先を置く。[検証記録](verification/sites-sync-20261219/README.md)
+
+- 2026-12-11: papi3 で genpdf形式の公開原稿と既存PDFを調査し、単独PDFが未収録だった25件（計247ページ）をgenpdfで生成した。日英の利用ガイド等と索引を更新し、[日英の資料一覧](verification/english-publications/README.md) は190件となった。
+  - Markdown702件のうちgenpdf形式181件を分類した。既存の単独・結合PDF、ZIP内PDFは保持し、雛形2件と記法検証用サンプル5件は配布物に追加しない。正本Sites・既存PDF・ZIP・原稿本文・実装は変更していない。
+  - 既存PDF158件とZIP内の重複を除く34件をテキスト抽出で調査し、docs配下46件の表紙・冒頭92ページを描画確認した。利用者もデスクトップで全PDFを確認し、問題なしと報告した。既存PDFを再生成する必要はない。iPadで一時的に見えたフロントマターは再現できず、キャッシュの可能性はあるが原因は未確定。
+  - 新規PDF全ページの描画・一覧確認、表紙のフロントマター非表示、追加リンク110件、差分の空白を確認した。生成・調査結果とSHA-256の一覧は [検証記録](verification/genpdf-audit-20261211/README.md) を参照する。
+  - PDF・索引・検証記録・管理記録をコミット `cb6f11d` に保存した。12月19日にGitHubの `main` への反映を確認した。iPadで同じ表示が再発した場合は対象ファイルまたはURLを照合する。
+
+- 2026-12-09、[Work Templates の12月9日版](https://github.com/Kenji-Sugita/qt-tools/tree/151d5a315b6a899cc4daf3cfbf983e78b2834920/workflows/work-templates) をコミット `151d5a3` で GitHub の `main` に公開した。ログインせずに取得した全17ファイルが公開コミットとバイト単位で一致し、日英のREADMEと利用ガイドで、既存案件を初めて整理する依頼例と以後の通常更新の方法が表示されることを確認した。
+  - 次の改訂は、Sites の正本に変更が入ったときに [PUBLICATION_MAP.md](PUBLICATION_MAP.md) の対応表から再開する。今回の説明は[日本語の利用ガイド](workflows/work-templates/USER_GUIDE.md)と[英語の利用ガイド](workflows/work-templates/USER_GUIDE.en.md)を参照する。
+  - 日英のテンプレート・改善履歴・README・利用ガイド・実践ガイドに、着手待ちの再開条件、版や日程が変わった際の旧指示の照合、検証詳細の参照方法を反映した。日本語の共通ルール・NEXTテンプレート・改善履歴と実践ガイドPDFは Sites の正本・配布版とバイト単位で一致した。実践ガイドは日英とも全22ページで、改訂箇所は9ページ。[テンプレートの改善履歴](workflows/work-templates/NEXT_HISTORY.md)
 
 - 2026-12-09: GitHubの [Collaborators（Manage access）](https://github.com/Kenji-Sugita/qt-tools/settings/access) を所有者のログイン後に確認した。公開リポジトリーであり、直接アクセス権を持つ共同編集者は0人。一般利用者は閲覧・clone・Fork・Pull Requestによる変更提案ができるが、元のリポジトリーへ直接pushする権限は持たない。利用者も確認結果を了承した。
   - アクセス設定は変更していない。今回の確認は共同編集者の権限を対象とし、アプリ・デプロイキー等の別の認証経路の監査や実際の第三者によるpush試験は行っていない。必要になったときは同じ設定画面で最新状態を確認する。今回の確認に未完了の作業はない。
+
+- 2026-12-08: papi3 で Sites 正本 `a8e9680` の新規資料 [未決事項を解消してから実行する――仕様先行型AI活用法](docs/development/spec-first-ai-workflow/README.md) を利用者の依頼により収録した。
+  - 日本語PDFはSites配布版、日本語Markdownは制作元 `~/prj/ai/Human-in-the-loop/` から収録し、Sitesの検証記録のSHA-256と一致することを確認した。英語本文・PDFと日英READMEを追加し、文書一覧・開発カテゴリーの日英索引、PUBLICATION_MAP、英語版一覧（180件）を更新した。
+  - 日英各13ページを全ページ描画・一覧確認し、英語版の図2件は拡大確認した。10章・表・図・プロンプトテンプレートの構成を照合し、追加リンクと差分の空白を確認した。詳細は [同期検証記録](verification/sites-sync-20261208/README.md)。Sites自体は変更していない。
+  - GitHub の12月7日同期済みコミットと papi3 の移行記録をマージコミット `3fcfba3` に統合した。新規資料と管理記録は `a27dff4` に収録し、12月9日に GitHub の `main` がこのコミットを指すことを確認した。
+  - Sitesの `102faf4` から `a8e9680` までの配布資料の更新は今回の新規資料のみで、既公開資料の追加同期は不要。未追跡 `release-order.txt` は対象外として保持する。
 
 - 2026-12-07: Sites正本 `102faf4`（配布物の更新は `5c894d4`）から Work Templates の既公開資料を同期し、コミット `e2e0ad7` で GitHub の `main` へ反映した。
   - [work-templates](workflows/work-templates/README.md) の日英テンプレート・README・利用ガイド・改善履歴と、実践ガイドの英語原稿・日英PDFを更新した。複数ホスト間の引き継ぎで実機のホスト名を記録・照合し、バックアップの保存先・対象ホスト・確認日時を記録するルールを反映した。
   - 公開用の汎用コピー手順、既存の英訳・補足を保持した。実践ガイドの日本語PDFは正本からコピー、英語PDFは既存の生成手順で再生成した。未収録の利用ガイドPDF・ZIPやSitesのHTML・検索索引は追加していない。
   - pooh.local で正本との6ファイルの全バイト一致、ローカルリンク10件、日英PDF各22ページの全ページ描画・一覧確認と変更箇所（8ページ）の拡大確認、英語版の目次ページ番号、差分の空白を確認した。文書のみの更新のためツールの再ビルド・実機試験は行っていない。
   - push後にリモートの `main` とコミットの一致、およびログインせず取得した日英の共通ルール・NEXTテンプレート・実践ガイドPDFの計6ファイルの全バイト一致を確認した。公開済み資料の今回の同期に未完了はない。詳細は [同期検証記録](verification/sites-sync-20261207/README.md) と [PUBLICATION_MAP.md](PUBLICATION_MAP.md) を参照する。
+
+- 2026-12-01: papi3 の作業場所を `~/prj/zenn/qt-tools` から `~/prj/qt-tools` へ移動した。今後は新しい場所から再開する。
+  - `.git` を含めて移動し、Git管理データを除く3,625ファイルのSHA-256一致、HEAD `6140976` と未追跡 `release-order.txt` の保持を確認した。
+  - 2つの既存worktreeは `git worktree repair` で参照を修復し、それぞれの共通Gitディレクトリーが移動先を指すことを確認した。
+  - 親 `~/prj` の除外設定を移動先へ変更し、コミット `dcbbd3315` に保存した。Codexのプロジェクト設定、定期調査 `qt-ai` の参照先、シェルのPATHも更新した。PATHは現在の内部配置 `~/prj/qt-tools/tools/markdown/bin` を使う。
+  - 設定のTOML解析、シェル構文、Gitの除外状態、差分の空白を確認した。ホーム配下の設定は今回の2リポジトリーのコミットには含まれない。移動だけでGitHubのURLや公開内容は変わらない。
 
 - 2026-12-01 に英語版179件をコミット `22c96fb` で GitHub に公開し、リモートの `main` と一致することを確認した。両言語のトップ README から[日英の資料一覧](verification/english-publications/README.md)を開ける。
   - [NEXT.md 実践ガイドの英語原稿](workflows/work-templates/next_md_practice_guide.en.md)と[英語 PDF](workflows/work-templates/next_md_practice_guide.en.pdf)を追加した。英語 PDF は全体で74タイトル・77ファイル。Whiteboard とアプリ生成ワークフローが共有する3タイトルは両方の配布先に置いた。
@@ -68,7 +95,7 @@
   - 移動した3,090ファイル中3,088件はGitの内容が同一。残る2件は参照修正のみで、実装・CMake・PDF・ZIPは保持した。正本は移動せず、対応は `PUBLICATION_MAP.md` に記録した。
   - 日英の一覧（18ツール・3ワークフロー）、新規案内のローカルリンク・見出し参照、既存ファイルの保持を確認した。既存の未解決Markdownリンク70件は増えていない。
   - macOS arm64 / Qt 6.11.2でAnker Layoutとicppを新配置からビルド。Anker Layoutのoffscreen CTest 1件、icppの統合・MCP・ソース構成CTest 3件がすべて成功した。全ツール・別OS・手動GUIを再検証したものではない。
-  - 利用者からコミット・pushまで依頼された。今回の構成変更と本管理記録を同じコミットで扱い、反映先はGitHubの `main` とする。既存の未追跡 `release-order.txt` は対象外として保持する。
+  - 利用者からコミット・pushまで依頼された。構成変更と管理記録を `53da469` に保存し、GitHubの `main` へ反映した。既存の未追跡 `release-order.txt` は対象外として保持する。
 
 - 2026-11-12: `work-templates` のトップ紹介と Anker Layout の公開を完了した。
   - トップの日英READMEへ「Featured: Work Templates」を追加し、3ファイルの役割、開始・更新・再開の流れ、人とAIの役割を説明した。コピー手順は既存ファイルを上書きしない案内を日英で揃えた。`c867697` でコミット・push済みで、SafariのGitHub画面でも追加節の表示を確認した。
@@ -124,15 +151,19 @@
 
 ## 次にやること
 
-- マルチAIコーディネーターは、社内配布の確認結果と試用で見つかった課題がそろった段階で、外部公開の準備を再検討する。判断基準は `DECISIONS.md` 第16項、確認項目は `backlog.md` の保留事項を参照する。
+- マルチAIコーディネーターは、社内配布の確認結果と試用で見つかった課題がそろった段階で、外部公開の準備を再検討する。判断基準は `DECISIONS.md` 第18項、確認項目は `backlog.md` の保留事項を参照する。
+- Bruce Lee QuotesとChatInstructorは、公開先の配布リンクと配布物のハッシュを照合する。
+- Work Templatesの次の改訂では、[公開中の版](https://github.com/Kenji-Sugita/qt-tools/tree/main/workflows/work-templates)とSitesの正本を照合し、日英のガイド・テンプレートへ更新内容を反映する。
+- pooh.local では `~/prj/qt-tools` に移行済み。2026-12-21 に worktree の参照と親リポジトリーの除外設定を確認した。PATH・Codex 設定などに旧パスが残っていないかは未確認。
+
 - ROOT Forumの承認後、利用者の依頼に応じてログイン・返信可否を確認し、juangburgos向け下書きを公開返信用に短縮する。実際の投稿は対象と文面に対する利用者の指示に従う。
-- アプリ生成ワークフローと `work-templates` のREADME紹介、Anker Layoutの公開はGitHubへ反映済み。今回の公開依頼に追加作業はない。
+- アプリ生成ワークフローと `work-templates` のトップREADMEでの紹介、Anker Layoutの公開はGitHubへ反映済み。
 - 次の依頼時はGitの状態と該当ツールのSites正本を確認する。追加の実機・環境別検証を行う場合は `backlog.md` の条件を参照する。
 
 ## 未完了
 
 - ROOT Forumへの紹介は承認待ちで未投稿。メール2通も宛先未確認のため未送信。YouTubeへの今回の紹介は完了。
-- 構成変更の実装・検証は完了。GitHubへの反映結果は今回のコミットとリモートの `main` で確認する。未解決リンクなど既存の課題は `backlog.md` を参照する。
+- 未解決リンクなど既存の課題は [backlog.md](backlog.md) を参照する。
 
 ## 触るファイル
 

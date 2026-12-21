@@ -41,11 +41,11 @@ $ ./build/qeyes
 
 ## 関連文書
 
-- 現行の利用ガイド: [USER_GUIDE.md](USER_GUIDE.md)
+- 現行の利用ガイド: [USER_GUIDE.md](USER_GUIDE.md) · [PDF](USER_GUIDE.pdf)
 - docs の案内: `docs/README.md`
-- 利用ガイド 1.0: `docs/guides/USER_GUIDE-1.0.md`
-- 利用ガイド 1.1: `docs/guides/USER_GUIDE-1.1.md`
-- 利用ガイド 1.2: `docs/guides/USER_GUIDE-1.2.md`
+- 利用ガイド 1.0: [Markdown](docs/guides/USER_GUIDE-1.0.md) · [PDF](docs/pdf/USER_GUIDE-1.0.pdf)
+- 利用ガイド 1.1: [Markdown](docs/guides/USER_GUIDE-1.1.md) · [PDF](docs/pdf/USER_GUIDE-1.1.pdf)
+- 利用ガイド 1.2: [Markdown](docs/guides/USER_GUIDE-1.2.md) · [PDF](docs/pdf/USER_GUIDE-1.2.pdf)
 - リリースノート 1.0: `docs/releases/ReleaseNote-1.0.md`
 - リリースノート 1.1: `docs/releases/ReleaseNote-1.1.md`
 - リリースノート 1.2: `docs/releases/ReleaseNote-1.2.md`

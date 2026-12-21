@@ -11,8 +11,8 @@ Relative paths in this index start from this directory. Run individual builds fr
 | Directory | Tool | Description |
 |---|---|---|
 | [app-generation-workflow](app-generation-workflow/app-generation-workflow/README.en.md) | App generation workflow | A document-driven AI development harness focused on GUI applications. It uses documents to connect requirements gathering, specification, implementation, testing, and review. |
-| [ai-cmake](ai-cmake/USER_GUIDE.en.md) | AI CMake instructions | Instructions and a validation environment for generative AI to create and modify Qt 6 `CMakeLists.txt` files. |
-| [work-templates](work-templates/README.en.md) | Work context templates | Manage work status, long-term tasks, and design decisions separately in Markdown so work can resume when the person, host, or AI session changes. |
+| [ai-cmake](ai-cmake/USER_GUIDE.en.md) | AI CMake instructions | Instructions and a validation environment for generative AI to create and modify Qt 6 `CMakeLists.txt` files. [PDF guide](ai-cmake/USER_GUIDE.en.pdf) |
+| [work-templates](work-templates/README.en.md) | Work context templates | Manage work status, long-term tasks, and design decisions separately in Markdown so work can resume when the person, host, or AI session changes. [PDF guide](work-templates/USER_GUIDE.en.pdf) |
 
 These resources support the development process (`app-generation-workflow`),
 the creation of build definitions (`ai-cmake`), and continuity of work

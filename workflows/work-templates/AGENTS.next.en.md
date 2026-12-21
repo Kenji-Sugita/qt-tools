@@ -44,6 +44,12 @@ Otherwise, additions, item moves, and corrections to reflect the current state a
 
 ## Validation and Reporting After Updating
 
+Reread the updated `NEXT.md` and check the following points.
+
+- Can the reader tell from the opening where work stands and what to do next? If a task is waiting, say what must happen before it can resume.
+- Do Next Actions and Incomplete Items reflect the versions, dates, or completion status that changed in this update? Correct any outdated instructions in the same update.
+- If a tracked document or an identifiable Git commit contains the details of completed work, keep the conclusion needed to resume and a reference to the record. If you find material from another project or lengthy repetition, follow “Protecting Information” when organizing it.
+
 Review the diff after updating and run `git diff --check` if possible.
 Finally, report the changes and validation results separately for `NEXT.md`, `DECISIONS.md`, and `backlog.md`.
 

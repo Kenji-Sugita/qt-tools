@@ -4,6 +4,8 @@
 
 ## Published Materials
 
+- [Resolve Open Questions Before Execution: A Specification-First Approach to Using AI](spec-first-ai-workflow/README.en.md)
+
 - [QStringView and Related Views](qstringview/README.en.md) — A guide with Qt 6 examples on string and byte views, the lifetime of the underlying data, and the choice of API parameter types.
 
 - [Qt Creator MCP Server: Installation, Setup and Use](qtcreator-mcp/README.en.md)

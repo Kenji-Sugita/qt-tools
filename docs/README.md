@@ -16,6 +16,8 @@
 
 ## 新しく収録した資料
 
+- [未決事項を解消してから実行する――仕様先行型AI活用法](development/spec-first-ai-workflow/README.md)
+
 - [QStringView と関連ビュー（章別サンプル付き）](development/qstringview/README.md)
 
 - [AI時代、プログラマーの価値はどこへ移るか](perspectives/programmer-value/README.md)
