@@ -7,7 +7,7 @@ genpdf:
     Basic and advanced practice
   author: Kenji Sugita
   version: 0.1
-  date: 2026-12-09
+  date: 2026-12-27
   font_size: 11pt
   page_numbers: true
   table:
@@ -217,7 +217,7 @@ The AI checks the repository root and commits the relevant deliverables and reco
 
 ## Recover the current state in a new conversation
 
-The following day, open the same workspace in a new AI session.
+At a stopping point, update the records. Next time, start a new session in the same workspace.
 
 **User request**
 
@@ -241,13 +241,13 @@ For a discussion or preliminary investigation, you can read the background and l
 
 The AI reads the background and discusses the issue without saving this exchange to the work records or memory. This request does not change the service's settings for conversation history or logs.
 
-## Resume a conversation when useful
+## Use resume to check missing details
 
-A session's resume function can help when earlier conversation details were never written to a file. Use it to continue a conversation, use the work records for ongoing state and decisions, and check both against the current files.
+In a long conversation, earlier instructions can still influence decisions. If a session ended unexpectedly or you need to check why you made a decision, use resume to reopen the conversation. Check the details against the files, update the records, and start a new session.
 
-## Reread after context compaction
+## If you stay in the same session after compaction
 
-If the interface indicates compaction, ask “Read NEXT.md” before continuing. Compaction shortens the context in use. It is distinct from deleting stored history. A reason that was never recorded may be impossible to recover. Save important information at stopping points or soon after major decisions, rather than trying to catch the moment before compaction.
+Compaction shortens the context the AI uses. The saved history remains. Ask the AI to read NEXT.md again. It can only recover what you recorded there, so save important decisions as you make them. If the AI keeps making the same mistake, check the records and start a new session.
 
 <div class="page-break"></div>
 

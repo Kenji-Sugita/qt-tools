@@ -4,8 +4,8 @@ genpdf:
   title: 作業コンテキスト管理と NEXT.md
   subtitle: スライド説明書
   author: 杉田研治
-  version: 1.0
-  date: 2026-11-10
+  version: 1.1
+  date: 2026-12-27
   font_size: 11pt
   page_numbers: true
   table:
@@ -27,7 +27,7 @@ genpdf:
 
 この文書は、セミナー「作業コンテキスト管理と NEXT.md」のスライドを後から読み返すための補助資料です。スライドだけでは省略されている背景、表の読み方、ページ間のつながりを説明します。前回セミナーへの参加は前提としません。
 
-本文の「PDF ○ページ」は、本編 `seminar_slides.pdf` のページ番号です。本書は本編Version 1.0・全29ページに対応します。本書のPDFページ番号とは異なります。資料作成途中の記載例や、説明用の架空例は、現在の準備状況や実装実績と区別して読みます。
+本文の「PDF ○ページ」は、本編 `seminar_slides.pdf` のページ番号です。本書は本編Version 1.1・全29ページに対応します。本書のPDFページ番号とは異なります。資料作成途中の記載例や、説明用の架空例は、現在の準備状況や実装実績と区別して読みます。
 
 本書は正式な利用手順書ではありません。導入・更新・整理の手順は、配布物のREADME、`AGENTS.next.md`、[作業コンテキスト管理利用ガイド](https://github.com/Kenji-Sugita/qt-tools/tree/main/workflows/work-templates)を参照してください。更新を促す案内と、利用時の注意点は25ページの説明に記載します。
 
@@ -83,7 +83,7 @@ NEXT.mdは、特定のAIエージェントに依存しないMarkdownの記録で
 
 既存事例の欄は役割の近さを示します。Cline Memory Bankは作業状態、ADRは判断と理由、GitHubのbacklogは残作業の管理に対応します。既存事例を模倣したという成立経緯や、本構成の効果を実証する比較実験とは区別します。
 
-resumeも、記録にない直近のやり取りや細かな検討を利用できる場合があるため併用します。過去の詳細を全て参照できるとは限らず、継続して必要な情報はファイルにも残します。
+新しいセッションでNEXT.mdを読みます。異常終了などで記録できなかった判断は、resumeで以前の会話を開き、実ファイルと照合して記録します。
 
 ## PDF 6ページ: NEXT.md が今の形になるまで
 
@@ -109,7 +109,7 @@ resumeも、記録にない直近のやり取りや細かな検討を利用で�
 
 NEXT.mdなどに記録してあれば、圧縮後も読み直す根拠が残ります。ただし、未記録の内容は読み直しだけでは補えません。作業の区切りで更新し、再開時に実際の状態と照合することが前提です。
 
-「Compacting context」の後に「NEXT.md を読んでください」と依頼するのは、共通ルールと作業管理3ファイルから現在地・判断・制約を確認し直すためです。読み直しによって全ての見落としを防げると保証するものではありません。
+「Compacting context」の後に「NEXT.md を読んでください」と依頼するのは、共通ルールと作業管理3ファイルから現在地・判断・制約を確認し直すためです。同じ取り違えが続くときは、記録を確認し、新しいセッションで再開します。
 
 ## PDF 9ページ: resume の失敗と、環境・担当者をまたぐ引き継ぎ
 
@@ -242,7 +242,7 @@ todo.txtは簡易な管理方法の一例です。既存のタスク管理・ス
 
 ## PDF 23ページ: 共通運用ルールと3ファイルの配置
 
-配布ZIPからAGENTS.next.mdを各ホストの `~/AGENTS.next.md` へ、NEXT.md・DECISIONS.md・backlog.mdを対象プロジェクトへ配置します。配置後はテンプレートの説明用項目を、そのプロジェクトの状態と次の作業へ置き換えます。
+テンプレートのフォルダーからAGENTS.next.mdを各ホストの `~/AGENTS.next.md` へ、NEXT.md・DECISIONS.md・backlog.mdを対象プロジェクトへ配置します。配置後はテンプレートの説明用項目を、そのプロジェクトの状態と次の作業へ置き換えます。
 
 すでに運用中のファイルをテンプレートで上書きする必要はありません。新規分と更新の機会がある既存分へ段階的に取り入れます。NEXT.md冒頭には共通ルールを先に読む指示と、ルールがない場合の保護条件があります。見つからなければ整理・削除せず利用者へ確認し、冒頭ルールは明示的な指示なしに変更しません。
 
@@ -309,7 +309,7 @@ Gitは、成果物と作業管理3ファイルの変更を追跡し、別ホス�
 
 # 参照資料
 
-- 本編：`seminar_slides.pdf`（Version 1.0、全29ページ）
+- 本編：`seminar_slides.pdf`（Version 1.1、全29ページ）
 - [テンプレートと正式な利用ガイド](https://github.com/Kenji-Sugita/qt-tools/tree/main/workflows/work-templates)
 - [共同作業の同時更新に関する補足資料](https://github.com/Kenji-Sugita/qt-tools/blob/main/docs/seminars/next-md/next-md-concurrency-slides.pdf)
 - 5ページの類似事例：[Cline Memory Bank](https://cline.bot/blog/memory-bank-how-to-make-cline-an-ai-agent-that-never-forgets)、[ADR](https://adr.github.io/)、[GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)

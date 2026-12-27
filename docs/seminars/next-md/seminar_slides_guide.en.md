@@ -4,8 +4,8 @@ genpdf:
   title: Work Context Management and NEXT.md
   subtitle: Slide Guide
   author: Kenji Sugita
-  version: 1.0
-  date: 2026-11-10
+  version: 1.1
+  date: 2026-12-27
   font_size: 11pt
   page_numbers: true
   table:
@@ -35,7 +35,7 @@ body table td, body table th { overflow-wrap: anywhere; }
 
 This guide is a companion for revisiting the slides from the seminar “Work Context Management and NEXT.md.” It provides background omitted from the slides, explains how to read the tables, and shows how the slides relate to one another. You can use it without having attended the previous seminar.
 
-“PDF Page N” refers to the page number in the main slide deck, [main slide deck (PDF)](seminar_slides.en.pdf). This guide covers all 29 pages of Version 1.0 of that deck. The guide’s own PDF uses a separate set of page numbers. Some examples show what a record might look like while the materials are still being prepared, and others are fictional. Neither kind should be taken as a report of current preparations or actual implementation results.
+“PDF Page N” refers to the page number in the main slide deck, [main slide deck (PDF)](https://github.com/Kenji-Sugita/qt-tools/blob/main/docs/seminars/next-md/seminar_slides.en.pdf). This guide covers all 29 pages of Version 1.1 of that deck. The guide’s own PDF uses a separate set of page numbers. Some examples show what a record might look like while the materials are still being prepared, and others are fictional. Neither kind should be taken as a report of current preparations or actual implementation results.
 
 This guide serves as a companion to the slides. For the official procedures for setup, updates, and organizing records, see the README included in the distribution, `AGENTS.next.md`, and the [Work Context Management User Guide](https://github.com/Kenji-Sugita/qt-tools/blob/main/workflows/work-templates/USER_GUIDE.en.md). The notes for PDF page 25 cover a notice encouraging updates and precautions for use.
 
@@ -91,7 +91,7 @@ NEXT.md is a Markdown record that works independently of any particular AI agent
 
 The column with existing examples shows similarities in purpose. Cline Memory Bank tracks work state, ADRs capture decisions and their rationale, and GitHub backlogs track remaining work. These parallels imply neither that the workflow was modeled on those examples nor that a comparative study demonstrated its effectiveness.
 
-You can also use resume alongside these files. It may give you access to recent exchanges and detailed deliberations that are missing from the records. Access to every past detail is uncertain, so also save information you will continue to need in files.
+Start a new session and ask the AI to read NEXT.md. If a crash left a decision unrecorded, use resume to check the earlier discussion. Verify the details against the files and record them before starting fresh.
 
 ## PDF Page 6: How NEXT.md Evolved into Its Current Form
 
@@ -117,7 +117,7 @@ This slide distinguishes the context the AI is currently using from the original
 
 Saving information in NEXT.md or similar files gives the AI a source it can reread after compaction. Rereading can only recover information that was recorded. Update the records at stopping points and check them against the actual state of the work when you resume.
 
-Asking “Please read NEXT.md” after “Compacting context” prompts the AI to check the current state, decisions, and constraints again using the shared rules and the three work management files. Rereading the records offers no guarantee that every detail will be caught.
+Asking “Please read NEXT.md” after “Compacting context” prompts the AI to check the current state, decisions, and constraints again using the shared rules and the three work management files. If the same mistake recurs, check the records and start a new session.
 
 ## PDF Page 9: Resume Failures and Handoffs Across Environments or People
 
@@ -317,7 +317,7 @@ The templates and official user guide are available on the [distribution page](h
 
 # References
 
-- Main presentation — [main slide deck (PDF)](seminar_slides.en.pdf) (Version 1.0, 29 pages)
+- Main presentation — [main slide deck (PDF)](https://github.com/Kenji-Sugita/qt-tools/blob/main/docs/seminars/next-md/seminar_slides.en.pdf) (Version 1.1, 29 pages)
 - [Templates and official user guide](https://github.com/Kenji-Sugita/qt-tools/blob/main/workflows/work-templates/README.en.md)
 - [Supplementary material on concurrent updates in collaborative work](https://github.com/Kenji-Sugita/qt-tools/blob/main/docs/seminars/next-md/next-md-concurrency-slides.en.pdf)
 - Related examples on page 5 — [Cline Memory Bank](https://cline.bot/blog/memory-bank-how-to-make-cline-an-ai-agent-that-never-forgets), [ADR](https://adr.github.io/), [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)

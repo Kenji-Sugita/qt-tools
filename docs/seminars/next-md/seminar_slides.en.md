@@ -5,7 +5,7 @@ genpdf:
   subtitle: |-
     Resuming work, recording decisions, and sharing context
   author: Kenji Sugita
-  version: 1.0
+  version: 1.1
   font_size: 20px
   page_numbers: true
   background:
@@ -121,7 +121,7 @@ If the information you need fails to carry forward, you may have to repeat expla
 
 <p style="margin-top: 6px; margin-bottom: 6px; line-height: 1.3;"><strong>Markdown records are independent of the AI agent.</strong> Another AI can take over if it can read and write the records and access the rules and references.</p>
 
-<p style="margin-top: 6px; margin-bottom: 6px; line-height: 1.3;"><strong>Resume</strong> can recover recent discussion omitted from the files. Save lasting state, decisions, and constraints in the records.</p>
+<p style="margin-top: 6px; margin-bottom: 6px; line-height: 1.3;"><strong>Start a new session and read NEXT.md.</strong> Use resume to check decisions missing from the records.</p>
 
 <div class="page-break"></div>
 
@@ -186,7 +186,7 @@ Even if compaction drops some information, you still have a record to consult. K
 
 
 **When “Compacting context” appears, ask “Please read NEXT.md” before continuing the work.**
-Reread the current state, decisions, and constraints to reestablish the work context after compaction.
+If the same mistake recurs, check the records and start a new session.
 
 <div class="page-break"></div>
 
