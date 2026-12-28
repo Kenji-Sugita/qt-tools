@@ -7,7 +7,7 @@ genpdf:
     Basic and advanced practice
   author: Kenji Sugita
   version: 0.1
-  date: 2026-12-27
+  date: 2026-12-28
   font_size: 11pt
   page_numbers: true
   table:
@@ -231,23 +231,23 @@ At a stopping point, update the records. Next time, start a new session in the s
 
 > Use a CSV containing a row with an invalid date and check that the tool reports the row number and reason.
 
-**A request to read the records does not authorize implementation or external transmission.** Once you have the report, ask for the work you want. You can give a different task priority over the recorded next step.
+**Reading the records does not authorize implementation or sending data.** You decide what to do next.
 
-## Consult without making a record
+## Ask for advice without recording the discussion
 
-For a discussion or preliminary investigation, you can read the background and leave the exchange unrecorded. Say this at the start and do not ask for an update.
+> Read NEXT.md. This is just a discussion. Please do not record it.
 
-> Read NEXT.md. This is only a consultation. Please do not record the contents.
+Say this up front and skip the update request. This covers the work records and AI memory. It does not change the service’s history or log settings.
 
-The AI reads the background and discusses the issue without saving this exchange to the work records or memory. This request does not change the service's settings for conversation history or logs.
+## If the same mistake keeps happening, start a new conversation
 
-## Use resume to check missing details
+**NEXT.md lets you change conversations without losing your place.** While I was editing a web page, the AI repeatedly confused the reference page with the one to edit. Restarting Codex CLI and using resume brought back the same mistake. In a fresh session, the same model read NEXT.md and made the intended changes. I don’t know whether session length or context compaction caused the problem.
 
-In a long conversation, earlier instructions can still influence decisions. If a session ended unexpectedly or you need to check why you made a decision, use resume to reopen the conversation. Check the details against the files, update the records, and start a new session.
+Check the record before switching. In the new session, ask “Read NEXT.md. Which page is the reference and which should you edit?” Check the answer before requesting changes.
 
-## If you stay in the same session after compaction
+## When to revisit the conversation
 
-Compaction shortens the context the AI uses. The saved history remains. Ask the AI to read NEXT.md again. It can only recover what you recorded there, so save important decisions as you make them. If the AI keeps making the same mistake, check the records and start a new session.
+Use resume to recover missing details. Check them against the files and record them. If you stay in the same session, record decisions as you make them and ask the AI to reread NEXT.md after compaction.
 
 <div class="page-break"></div>
 
