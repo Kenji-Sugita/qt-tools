@@ -4,10 +4,10 @@ genpdf:
   title: A Practical Guide to NEXT.md
   subtitle: |-
     Starting, recording, and resuming work
-    Basic and advanced practice
+    From your first task to managing multiple projects
   author: Kenji Sugita
   version: 0.1
-  date: 2026-12-28
+  date: 2027-01-02
   font_size: 11pt
   page_numbers: true
   table:
@@ -34,6 +34,13 @@ body pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 # Contents
 
+<style>
+.contents-table table :is(td,th) {padding: 0.16em 0.4em !important;}
+</style>
+
+<div class="contents-table">
+
+
 | Section | Topic | Page |
 |---|---|---:|
 | Introduction | What you can do with NEXT.md | 3 |
@@ -51,15 +58,22 @@ body pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
 | 10 | Track development and distribution separately | 13 |
 | 10, worked example | Publish from Sites to GitHub and record progress on both sides | 14–15 |
 | 11 | Share operating rules across workspaces | 16 |
+| **Part III** | **Putting your records to work** |  |
+| 12 | Check which records need updating | 17 |
+| 13 | Review the records you have accumulated | 18 |
+| 14 | Decide what to work on first | 19 |
+| 15 | Learn from past work records | 20 |
 | **Appendices** | **Reference and practice** |  |
-| A | Requests for common situations | 17 |
-| B | Example layouts and file trees | 18 |
-| C | Sample entries for NEXT.md, DECISIONS.md, and backlog.md | 19–20 |
-| D | Further reading and templates | 20 |
-| E | A short record-and-resume exercise | 21 |
-| F | Terms used in Part II | 22 |
+| A | Requests for common situations | 21 |
+| B | Example layouts and file trees | 22 |
+| C | Sample entries for NEXT.md, DECISIONS.md, and backlog.md | 23–24 |
+| D | Further reading and templates | 24 |
+| E | A short record-and-resume exercise | 25 |
+| F | Terms used in Part II | 26 |
 
-For a first reading, start with Chapters 1–4. To try the method straight away, turn to Appendix E. Part II will be useful once you have several projects or publish material elsewhere.
+</div>
+
+For a first reading, start with Chapters 1–4. To try the method straight away, turn to Appendix E. Part II will be useful once you have several projects or publish material elsewhere. Part III covers reviews, priorities, and lessons from past work.
 
 Read the conversations in this order: **what the user asks → what the AI reports → what the user decides next**. The examples focus on the requests and decisions that move everyday work forward.
 
@@ -588,6 +602,130 @@ Replace the distributed NEXT.md template's working sections with the purpose and
 
 <div class="page-break"></div>
 
+# Part III — 12. Check which records need updating
+
+## Agree on the scope before editing
+
+Return to the weekly report in Chapter 8. You have verified that the tool shows the row number and the reason for an invalid date. The operator's guide does not yet explain that message. What will the person writing the guide need tomorrow?
+
+**User**
+
+> Which NEXT.md files need updating after today's work? List their locations and what you would put in each. Leave the files unchanged for now.
+
+**Example AI report**
+
+| Record | What to include |
+|---|---|
+| weekly-report/NEXT.md | The message you verified and the test conditions |
+| operations-guide/NEXT.md | A task to explain how to read the row number and reason |
+| Parent NEXT.md | The check is complete. The guide still needs an update. Link to the task. |
+
+**User's next decision**
+
+> Update those three records. Leave the actual edits to the operator's guide for next time.
+
+## Read the result as the next person would
+
+“Which NEXT.md files did you update?” gives you a list. Now compare what each file says with the plan. An omitted detail can be hard to spot from the list alone.
+
+> Read the three records again. Can you follow the link from the parent record to the task for the guide? Does the tool's record still tell someone to repeat the check we just finished?
+
+If the writer can follow the link and see exactly what to explain, they can start writing without repeating the investigation.
+
+<div class="page-break"></div>
+
+# 13. Review the records you have accumulated
+
+## Are the next steps still current?
+
+You return to a project and find that the next step is to distribute a version you have already released. Other records may be out of date, too. Start by defining the scope of the review.
+
+**User**
+
+> List the NEXT.md files in active use under the team folder. List templates for distribution separately. Flag instructions that may be outdated and links that may be broken. Explain the evidence for each finding. Leave the files unchanged for now.
+
+**Example AI report**
+
+| Instruction | Evidence and suggested action |
+|---|---|
+| Distribute the new version | The release record and download check cover this version. Mark it complete. |
+| Open the guide in its old folder | I found the same guide in its new location. Update the link. |
+| Publish after approval | I found no record of approval. Keep the condition and ask the person responsible. |
+
+**User's next decision**
+
+> Correct the first two items. Open the updated link and check whether any completed work still appears on the list of unfinished tasks.
+
+A file missing on this computer may exist on another one or in a repository you have yet to download. Ask for a list of what could not be checked and why.
+
+## A review from my own work
+
+On December 21, 2026, I reviewed **203 records and updated 56** across several workspaces. I checked for instructions to repeat completed work, links to old locations, and conditions for resuming edits. For a first review, try a folder you recently moved or a project you just released.
+
+<div class="page-break"></div>
+
+# 14. Decide what to work on first
+
+## Where should you start this morning?
+
+In my home directory, NEXT.md names the lists to read and explains how to choose tasks. When I ask the AI to read NEXT.md there, it can look across projects and suggest work for the day.
+
+**Example instructions for your home NEXT.md**
+
+> When resuming work, compare open tasks in todo.txt with the publication schedule. Regardless of priority, list everything overdue and every preparation target, deadline, or publication date through my next working day, inclusive. For items awaiting a reply, say what would let work resume. From all open tasks, suggest up to three I can start now. Rank them by priority, breaking ties by the earlier deadline.
+
+Give paths such as `todo.txt` and `prj/team/post-schedule.txt` relative to your home directory. An item on the schedule but missing from the task list may have slipped through. If the AI lacks your holiday or leave dates, add “Today is Friday. My next working day is Tuesday.”
+
+## Separate upcoming deadlines from work you can start
+
+Suppose you have Monday off. Testing the reporting tool is your top priority. You also have an article scheduled for Wednesday.
+
+**Example AI report**
+
+| Due soon or overdue | Status |
+|---|---|
+| Announcement due Thursday | Overdue. Publish once the reviewer approves it. |
+| Article scheduled for Wednesday | Aim to have the draft ready by Tuesday. Proofreading can start today. |
+
+> I suggest testing the reporting tool first and proofreading the article second. The announcement is waiting for approval.
+
+**User's next decision**
+
+> Proofreading takes a full day, so I'll start there. Check whether postponing the tests until Tuesday would delay anything else.
+
+<div class="page-break"></div>
+
+# 15. Learn from past work records
+
+## Where does work keep getting held up?
+
+The weekly report takes longer than you expect. Before optimizing the calculation, find out where work has stalled. NEXT.md changes over time, so you need records from the periods you want to compare.
+
+**User**
+
+> For the last four weekly reports, use the Git history of NEXT.md and the verification notes to identify what held up the work. Cite the evidence for each week and tell me what the records leave unclear.
+
+**Example AI report**
+
+| Run | Evidence | What we can tell |
+|---|---|---|
+| 1 | Work log says “waiting for input” | The reason for the wait is unclear. |
+| 2 | Check found a blank date | The team asked the data provider to clarify. |
+| 3 | Only the totals are available | We cannot tell whether work stopped. |
+| 4 | Log mentions a query about a blank date | The same question came up as in run 2. |
+
+Blank dates prompted at least two requests for clarification. Without timings for each run, we cannot tell whether this caused the longest delays.
+
+**User's next decision**
+
+> Next time, I'll check for blank dates as soon as the file arrives. Record whether we had to ask for clarification and how long we waited. Let's review this after four more runs.
+
+## Look at how your own work has changed
+
+I used records from several workspaces to review what I had delegated to AI and how I had checked the results. Try asking, “Compare one earlier task with one recent task. What did I decide myself, and what did I leave to the AI?” Limit the comparison to work covered by the records.
+
+<div class="page-break"></div>
+
 # Appendix A. Requests for common situations
 
 | Situation | Example request |
@@ -604,6 +742,13 @@ Replace the distributed NEXT.md template's working sections with the purpose and
 | Inconsistent state | Check the files and Git diff and report any differences from the record. |
 | Individual task completed | Mark the task complete in its own record and in the overall list. |
 | Update a distribution | Update the distribution, verify that you can retrieve it, and update its NEXT.md as well. |
+
+## Requests for Part III
+
+- **Scope** — Before editing, tell me what belongs in each NEXT.md.
+- **Review** — Are any completed tasks still listed as next steps?
+- **Priorities** — List all deadlines coming up and up to three tasks I can start now.
+- **Reflection** — Did the same problem arise last time? Show me the evidence.
 
 ## What to learn from the AI's report
 
